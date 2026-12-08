@@ -221,7 +221,7 @@ for i, (key, lab) in enumerate(COMP):
     sig = p < 0.05
     ax.plot([lo, hi], [y, y], color=PROPOSED if sig else GREY, lw=1.6, zorder=2)
     ax.scatter(md, y, s=36, color=PROPOSED if sig else "white", edgecolor=PROPOSED if sig else GREY, linewidth=1.2, zorder=3)
-    ax.text(0.0035, y, f"W/L {x['win']}/{x['loss']}, Holm p = {p:.2g}", va="center", fontsize=7, color=INK)
+    ax.text(0.0035, y, f"W/L/T {x['win']}/{x['loss']}/{x['tie']}, Holm p = {p:.2g}", va="center", fontsize=7, color=INK)
     tab.append([key, f"{md:.6f}", f"{lo:.6f}", f"{hi:.6f}", x["win"], x["loss"], x["tie"], f"{p:.6g}"])
 ax.axvline(0, color=MUTED, lw=0.8)
 ax.set_yticks(range(len(COMP)))
