@@ -1,0 +1,708 @@
+{
+ "schema": "vgfu-bench-config-v1",
+ "config_name": "bench_dev_v1",
+ "purpose": "development",
+ "allowed_seed_sets": [
+  "development"
+ ],
+ "note": "F10.7 development timing and benchmarking protocol (final design Revision 2.2, approved 9 Nov 2026). Engineering cost measurement on the unmarked F7 fixture with provisional settings; not evidence of unlearning. Tolerances are constants in src/bench_timing.py, not configuration.",
+ "manifest_path": "outputs/partitions/cifar10_alpha0.5_seed42.json",
+ "m0": {
+  "frozen_root_prefix": "outputs/runs/f7/",
+  "file": "checkpoints/round_0012.pt"
+ },
+ "cfu_config": "configs/cfu_dev.json",
+ "retrain_config": "configs/retrain_dev.json",
+ "device": "cuda",
+ "rounds": {
+  "cfu": 3,
+  "retrain": 3
+ },
+ "cooldown_s": 10,
+ "timeouts_s": {
+  "child": 1800,
+  "cli": 3600
+ },
+ "flags": {
+  "shared_component_ratio": [
+   0.8,
+   1.25
+  ]
+ },
+ "cli_profiles": [
+  "paired",
+  "durable"
+ ],
+ "profiles": {
+  "paired": [
+   {
+    "index": 0,
+    "kind": "oracle",
+    "method": "retrain",
+    "role": "oracle",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 1,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "warmup",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 2,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "warmup",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 3,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 1,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 4,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 1,
+    "position": "second",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 5,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 2,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 6,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 2,
+    "position": "second",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 7,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 3,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 8,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 3,
+    "position": "second",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 9,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 4,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 10,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 4,
+    "position": "second",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 11,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 5,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 12,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 5,
+    "position": "second",
+    "rep": null,
+    "target": null
+   }
+  ],
+  "durable": [
+   {
+    "index": 0,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 1,
+    "kind": "durable",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 2,
+    "kind": "verify",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 3,
+    "kind": "audit",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 4,
+    "kind": "stop_resume",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 5,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 6,
+    "kind": "durable",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 7,
+    "kind": "verify",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 6
+   },
+   {
+    "index": 8,
+    "kind": "audit",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 6
+   },
+   {
+    "index": 9,
+    "kind": "stop_resume",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 10,
+    "kind": "durable",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 11,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 12,
+    "kind": "verify",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": 10
+   },
+   {
+    "index": 13,
+    "kind": "audit",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": 10
+   },
+   {
+    "index": 14,
+    "kind": "stop_resume",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 15,
+    "kind": "durable",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 16,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 17,
+    "kind": "verify",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": 15
+   },
+   {
+    "index": 18,
+    "kind": "audit",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": 15
+   },
+   {
+    "index": 19,
+    "kind": "stop_resume",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 2,
+    "target": null
+   },
+   {
+    "index": 20,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   },
+   {
+    "index": 21,
+    "kind": "durable",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   },
+   {
+    "index": 22,
+    "kind": "verify",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": 21
+   },
+   {
+    "index": 23,
+    "kind": "audit",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": 21
+   },
+   {
+    "index": 24,
+    "kind": "stop_resume",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   },
+   {
+    "index": 25,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   },
+   {
+    "index": 26,
+    "kind": "durable",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   },
+   {
+    "index": 27,
+    "kind": "verify",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": 26
+   },
+   {
+    "index": 28,
+    "kind": "audit",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": 26
+   },
+   {
+    "index": 29,
+    "kind": "stop_resume",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 3,
+    "target": null
+   }
+  ],
+  "mini-paired": [
+   {
+    "index": 0,
+    "kind": "oracle",
+    "method": "retrain",
+    "role": "oracle",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 1,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "warmup",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 2,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "warmup",
+    "pair": null,
+    "position": null,
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 3,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": 1,
+    "position": "first",
+    "rep": null,
+    "target": null
+   },
+   {
+    "index": 4,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": 1,
+    "position": "second",
+    "rep": null,
+    "target": null
+   }
+  ],
+  "mini-durable-cfu": [
+   {
+    "index": 0,
+    "kind": "trial",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 1,
+    "kind": "durable",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 2,
+    "kind": "verify",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 3,
+    "kind": "audit",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 4,
+    "kind": "stop_resume",
+    "method": "cfu",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   }
+  ],
+  "mini-durable-retrain": [
+   {
+    "index": 0,
+    "kind": "trial",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 1,
+    "kind": "durable",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   },
+   {
+    "index": 2,
+    "kind": "verify",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 3,
+    "kind": "audit",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": 1
+   },
+   {
+    "index": 4,
+    "kind": "stop_resume",
+    "method": "retrain",
+    "role": "measured",
+    "pair": null,
+    "position": null,
+    "rep": 1,
+    "target": null
+   }
+  ]
+ },
+ "reference_pin": {
+  "status": "confirmed 9 Nov 2026 from read-only workstation extraction",
+  "report": {
+   "path": "outputs/runs/f10_6/20261109T193453Z/f10_6_report.json",
+   "sha256": "f73c4c6eebc92fff15a45f5bea32eef93efca4fabe34f30ca83842fec77bb9a9",
+   "chain_path": [
+    "results",
+    "test_g01_reference_run_oracle_and_audit",
+    "chain"
+   ]
+  },
+  "run_json": {
+   "dir": "outputs/runs/f10_6/20261109T193453Z/runs/cfu/development/a500_s42__cfu_dev_v1__c77df0d8d7315__m9d643865f5cc__Tl12__U3__cuda",
+   "sha256": "4c17d1f24232c22f316f94257cfee80e0bf1063d2efd0adb8fc96ddd61b8f0cd"
+  },
+  "chain": [
+   {
+    "t": 1,
+    "pre_sha256": "e3dfa6924404c61aedc410e9c30a57f46afd4624886ebee87faf335e2b3f93f2",
+    "post_sha256": "b90da8218b2e70c19cff3c03b60f06edb8aeae940c6bb3192dee6263d8478d94"
+   },
+   {
+    "t": 2,
+    "pre_sha256": "6d7eedd69c1c54d2792af319917c97c833503c104a3f5f3d83f3e6eebb128774",
+    "post_sha256": "38926b82f5eaa8c135c510f7c6bd04c773b95c15737a3028b65d55fdfa34eaa8"
+   },
+   {
+    "t": 3,
+    "pre_sha256": "38f88d8d54d941e1766b950bc2b6dea705eac19f3aaacdc27cb3dcd18bea258f",
+    "post_sha256": "58ec18b9965ef3089c18ee14cb570c4cd7a36a04b3b20bb7d82e45d81aa5bd26"
+   }
+  ],
+  "applicability": {
+   "env": {
+    "python": "3.14.5",
+    "numpy": "2.5.2",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "cublas_workspace_config": ":4096:8",
+    "deterministic_algorithms": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "float32_matmul_precision": "highest"
+   },
+   "device": {
+    "type": "cuda",
+    "name": "NVIDIA RTX A4500",
+    "capability": [
+     8,
+     6
+    ],
+    "nvidia_smi": "NVIDIA RTX A4500, 597.30, 20470 MiB"
+   },
+   "identity": {
+    "seed": 42,
+    "manifest_sha256": "780c6be099ece315dacfb69460f35fd291d3372910c3a1cfaf67d6dfd8fd5324",
+    "cfu_config_sha256": "77df0d8d7315b2c51f58f05ebd5fa6f69ab1753fea5703586a9fad220da24326",
+    "cfu_recipe_sha256": "9d96ee0a86615956ef15c59730df975226f863f4751229f47f25b01dd2ddc82a",
+    "fedavg_recipe_sha256": "45dbb4a00a3e00e1dafe866792978e21dcff102761e11223692cd3fb6896c661",
+    "m0_file_sha256": "ae03a7ffc054b54749cbc1bb897c8b8927c9d1e35b4657e81c4b81d0120e26b4",
+    "m0_weights_sha256": "9d643865f5cc2c432710cf8297b71103f8c333bd731305ce27fc9d7b926be8c5",
+    "t_l": 12,
+    "omega_pre_sha256": "9d643865f5cc2c432710cf8297b71103f8c333bd731305ce27fc9d7b926be8c5",
+    "omega_ran_sha256": "f2912c3e2a65e0f20b79768cf2f65589f10af0ae1e0536003218061591ba0ae6",
+    "device_type": "cuda",
+    "data_path": "loader"
+   }
+  },
+  "provenance": {
+   "parent_commit": "baa7e1cabaf90ab668d7453709bf5182fb4c14ba",
+   "git_dirty": true,
+   "source_snapshot_sha256": "18cc8157709fd50abd17aea455bf7779cc90e4d134dc212c3d163d78fcbd52a8",
+   "run_id": "a500_s42__cfu_dev_v1__c77df0d8d7315__m9d643865f5cc__Tl12__U3__cuda",
+   "manifest_path": "outputs/partitions/cifar10_alpha0.5_seed42.json",
+   "note": "provenance only; not compared"
+  }
+ }
+}

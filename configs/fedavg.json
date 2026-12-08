@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "config_name": "fedavg_pilot_v1",
+  "purpose": "calibration_pilot",
+  "allowed_seed_sets": ["development", "calibration"],
+  "decisions": ["D5", "D6", "D7", "D8", "D8.1"],
+
+  "data": {
+    "dataset": "CIFAR-10",
+    "num_clients": 10,
+    "val_fraction": 0.1,
+    "augmentation": false,
+    "normalization": "cifar10_train_mean_std"
+  },
+
+  "model": {
+    "arch": "cnn3",
+    "norm": "groupnorm",
+    "feature_dim": 256,
+    "init_stream": "init"
+  },
+
+  "federation": {
+    "participation": "full",
+    "clients_per_round": 10,
+    "client_order": "ascending_id",
+    "aggregation": "fedavg_num_train_weighted",
+    "aggregation_dtype": "float64"
+  },
+
+  "local_training": {
+    "epochs": 1,
+    "batch_size": 64,
+    "drop_last": false,
+    "batch_order": "D8.1",
+    "optimizer": "sgd",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "dampening": 0.0,
+    "nesterov": false,
+    "weight_decay": 0.0,
+    "lr_schedule": "constant",
+    "optimizer_state": "reset_each_round",
+    "loss": "cross_entropy_mean",
+    "grad_clip": null,
+    "precision": "float32",
+    "amp": false
+  },
+
+  "rounds": {
+    "pilot_rounds": 200,
+    "t_l": null,
+    "t_l_candidates": [100, 150, 200],
+    "t_l_rule": {
+      "metric": "weighted_val_acc_all_clients",
+      "moving_average": 5,
+      "lookback": 20,
+      "threshold_pp": 1.0,
+      "must_hold_in_every_pilot": true
+    },
+    "pilots": {"seeds": [101, 102], "alphas": [0.5, 0.1]}
+  },
+
+  "evaluation": {
+    "batch_size": 1000,
+    "val_every": 1,
+    "test_every": 1,
+    "decision_metric": "weighted_val_acc_all_clients",
+    "also_logged": ["per_client_val_acc", "retained_val_acc", "train_loss_running"],
+    "test_set_use": "report_only"
+  },
+
+  "checkpoints": {
+    "save_round_0": true,
+    "every": 10,
+    "save_final": true,
+    "contents": "state_dict_cpu_only"
+  },
+
+  "provenance": {
+    "t_l_cfu": "CFU states T_l = 100 (explicit, plan Section 1); our T_l is chosen from the pilots by the pre-registered rule and recorded as D9",
+    "local_training": "Reconstruction choices (plan C35, config fl section): CFU does not state optimizer, batch size, local steps or momentum",
+    "weight_decay": "Not specified by CFU or the plan; 0.0 is our reconstruction choice",
+    "evaluation": "Decisions use validation data only; test accuracy is reported, never used to choose anything"
+  }
+}

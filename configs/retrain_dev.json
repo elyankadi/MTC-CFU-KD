@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "config_name": "retrain_dev_v1",
+  "purpose": "development",
+  "allowed_seed_sets": ["development"],
+  "engine": "fedavg_retrain_reference",
+  "fedavg_config": "configs/fedavg.json",
+  "fedavg_recipe_sha256": "45dbb4a00a3e00e1dafe866792978e21dcff102761e11223692cd3fb6896c661",
+  "participants": "manifest_retained_clients",
+  "excluded": "manifest_leaver",
+  "aggregation_weights": "num_train_over_participants",
+  "initialization": "build_model_manifest_seed_init_stream",
+  "batch_order": "d8_1_original_client_ids",
+  "per_round_evaluation": "retained_val_only_rounds_0_to_R",
+  "data_path": "loader",
+  "max_rounds": 200,
+  "t_l": null,
+  "decision_status": {"D9": "reserved", "D10": "reserved", "D11": "proposed"},
+  "note": "F11.1 development-only retraining configuration (F11 proposal Revision 2, approved 8 Nov 2026). Seed 42 only. decision_status copies spec/decisions.md as recorded on 8 Nov 2026 and changes no decision. t_l stays null until D9 is written and approved; a calibration configuration is a separate, later approval."
+}

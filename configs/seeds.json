@@ -1,0 +1,7 @@
+{
+  "alphas": [1.0, 0.5, 0.1],
+  "calibration": [101, 102, 103, 104, 105],
+  "evaluation": [201, 202, 203, 204, 205, 206, 207, 208, 209, 210],
+  "development": [42],
+  "note": "Calibration and evaluation seeds are disjoint (Prop. 8.5.3). Evaluation manifests may be generated now but no run may use them before frozen config exists (Gate C). Seed 42 is development only."
+}

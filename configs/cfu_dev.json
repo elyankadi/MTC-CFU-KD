@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "config_name": "cfu_dev_v1",
+  "purpose": "development",
+  "engine": "cfu_paper_reconstruction",
+  "allowed_seed_sets": [
+    "development"
+  ],
+  "decisions": [
+    "D2",
+    "D3",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D8.1",
+    "D11",
+    "D12 (PROPOSED)"
+  ],
+  "fedavg_config": "configs/fedavg.json",
+  "fedavg_recipe_sha256": "45dbb4a00a3e00e1dafe866792978e21dcff102761e11223692cd3fb6896c661",
+  "params": {
+    "federation.num_clients": {
+      "value": 10,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (N = 10); also D11"
+    },
+    "unlearning.rounds": {
+      "value": 20,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (T_u = 20)"
+    },
+    "contrastive.loss": {
+      "value": "eq7_model_contrastive",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. IV-C, Eq. 7"
+    },
+    "contrastive.tau": {
+      "value": 0.07,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (tau = 0.07)"
+    },
+    "leaver.start_model": {
+      "value": "previous_global",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Alg. 1 line 7 (plan C14)"
+    },
+    "leaver.lr": {
+      "value": 0.001,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (eta = 0.001, contrastive unlearning; plan C15)"
+    },
+    "aggregation.rule": {
+      "value": "fedavg_num_train_weighted",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Eq. 1, Alg. 1 line 21"
+    },
+    "generator.family": {
+      "value": "two_layer_mlp",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A1 ('lightweight two-layer MLP'); DF-KD of ref. [32]"
+    },
+    "generator.objective": {
+      "value": "eq5_ce_of_group_head_ensemble",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. III-C, Eqs. 4-6, 10"
+    },
+    "generator.noise_distribution": {
+      "value": "standard_normal",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Eq. 4 (eps ~ N(0, I))"
+    },
+    "generator.lr": {
+      "value": 0.001,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (eta_g = 0.001, DF-KD)"
+    },
+    "prior.initial": {
+      "value": "uniform",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. IV-C, Eq. 11 (uniform p-bar at initialization)"
+    },
+    "calibration.enabled": {
+      "value": true,
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Alg. 1 lines 22-27 (full CFU; CFU-W is a separate ablation config)"
+    },
+    "calibration.loss": {
+      "value": "eq13",
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Eq. 13"
+    },
+    "calibration.gamma_grid": {
+      "value": [
+        0.2,
+        0.5,
+        0.8
+      ],
+      "status": "paper",
+      "source": "CFU paper (TMC 2026.3725778) Sec. VI-A5 (gamma from {0.2, 0.5, 0.8})"
+    },
+    "references.omega_pre": {
+      "value": "M0",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C5; during F10 M0 is the unmarked FedAvg model (development only)"
+    },
+    "references.omega_ran": {
+      "value": "drawn_once_per_run",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C6"
+    },
+    "contrastive.similarity": {
+      "value": "cosine",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C8 (as in MOON)"
+    },
+    "contrastive.mu": {
+      "value": 1.0,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C12"
+    },
+    "leaver.loss": {
+      "value": "mu_times_lcon_lce_zero",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C10, C11 (client-level, L_ce = 0)"
+    },
+    "leaver.uses_labels": {
+      "value": false,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C13"
+    },
+    "leaver.data_split": {
+      "value": "train",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C4 (D_u = the leaver's training split)"
+    },
+    "leaver.optimizer": {
+      "value": "sgd",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C16 ('plain SGD')"
+    },
+    "leaver.batch_size": {
+      "value": 64,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C16"
+    },
+    "leaver.local_steps": {
+      "value": "one_pass",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C16 (K_max = one pass over D_u)"
+    },
+    "retained.recipe": {
+      "value": "fedavg_local_training",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C17 (learning-phase recipe, configs/fedavg.json)"
+    },
+    "aggregation.include_leaver": {
+      "value": true,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C18 (weight p_u = n_u/n)"
+    },
+    "generator.every_round": {
+      "value": true,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C19"
+    },
+    "generator.teachers": {
+      "value": "uploaded_heads_of_group",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C20"
+    },
+    "generator.label_prior": {
+      "value": "uniform",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C21"
+    },
+    "prior.mapping": {
+      "value": "softmax_over_features_mean_over_k_then_kl",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C24 and the mapping text below the C-table"
+    },
+    "prior.t_z": {
+      "value": 1.0,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C24 ('Tz = 1 and k = 64 are fixed before the pilot')"
+    },
+    "prior.k": {
+      "value": 64,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C24 ('Tz = 1 and k = 64 are fixed before the pilot')"
+    },
+    "prior.sign": {
+      "value": "plus",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C24; D2 primary (+KL)"
+    },
+    "prior.sensitivity_sign": {
+      "value": "minus",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C24; D2 pre-registered sensitivity (-KL)"
+    },
+    "calibration.params": {
+      "value": "head_only",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C27"
+    },
+    "calibration.fixed_steps_and_lr": {
+      "value": true,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C28 ('Fixed steps and learning rate')"
+    },
+    "calibration.grad_clip": {
+      "value": true,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C28 ('clip gradients')"
+    },
+    "calibration.log_head_norm": {
+      "value": true,
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C28 ('log head-norm growth')"
+    },
+    "calibration.next_round_from": {
+      "value": "post_calibration",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C30"
+    },
+    "metrics.acc_u": {
+      "value": "leaver_train_split",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C4, C36"
+    },
+    "metrics.acc_r": {
+      "value": "retained_train_splits",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C36"
+    },
+    "metrics.test": {
+      "value": "report_only",
+      "status": "plan",
+      "source": "Methodology plan 27 Oct 2026 C36"
+    },
+    "model.arch": {
+      "value": "cnn3_groupnorm",
+      "status": "decision",
+      "source": "spec/decisions.md D5 (GroupNorm), plan C34"
+    },
+    "model.representation": {
+      "value": "relu_projection_256",
+      "status": "decision",
+      "source": "spec/decisions.md D8 (z = ReLU(projection(encoder(x))), 256-d)"
+    },
+    "data.augmentation": {
+      "value": false,
+      "status": "decision",
+      "source": "spec/decisions.md D7"
+    },
+    "numerics.precision": {
+      "value": "float32_no_amp_deterministic",
+      "status": "decision",
+      "source": "spec/decisions.md D6"
+    },
+    "seeds.omega_ran_stream": {
+      "value": "omega_ran",
+      "status": "decision",
+      "source": "spec/decisions.md D8 (reserved stream)"
+    },
+    "seeds.generator_stream": {
+      "value": "generator",
+      "status": "decision",
+      "source": "spec/decisions.md D8 (reserved stream)"
+    },
+    "data.path": {
+      "value": "loader",
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 9 (AP-F100); D10 addendum default"
+    },
+    "leaver.batch_order": {
+      "value": "d8_1_permutation_at_round_t_l_plus_t",
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 9 (AP-F100); D8.1"
+    },
+    "retained.round_index": {
+      "value": "t_l_plus_t",
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 9 (AP-F100)"
+    },
+    "checkpoints.pre_calibration_every_round": {
+      "value": true,
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 6 (AP-CKPT)"
+    },
+    "checkpoints.post_calibration_every_round": {
+      "value": true,
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 6 (AP-CKPT)"
+    },
+    "checkpoints.disk_preflight_factor": {
+      "value": 1.5,
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 6 (AP-CKPT)"
+    },
+    "checkpoints.extractor_invariant": {
+      "value": "fail_closed",
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 6 (AP-CKPT)"
+    },
+    "checkpoints.automatic_deletion": {
+      "value": false,
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 Sec. 6 (AP-CKPT)"
+    },
+    "fixture.m0": {
+      "value": "f7_smoke_checkpoint_seed42_unmarked",
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 (AP-FIX; unmarked M0 for engineering validation only)"
+    },
+    "fixture.rounds": {
+      "value": 3,
+      "status": "approved",
+      "source": "F10 proposal Rev. 2, approved 6 Nov 2026 (AP-FIX)"
+    },
+    "leaver.momentum": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U6 ('plain SGD' read as momentum 0)"
+    },
+    "leaver.dampening": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U6"
+    },
+    "leaver.nesterov": {
+      "value": false,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U6"
+    },
+    "leaver.weight_decay": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U6 (also a condition of the head-unchanged property)"
+    },
+    "generator.architecture": {
+      "value": "concat_noise_onehot__linear_relu__linear_relu",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3"
+    },
+    "generator.noise_dim": {
+      "value": 64,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3; plan schema illustrative value"
+    },
+    "generator.hidden_dim": {
+      "value": 256,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3; plan schema illustrative value"
+    },
+    "generator.output_activation": {
+      "value": "relu",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3 (keeps generated z >= 0, as CNN3's z)"
+    },
+    "generator.optimizer": {
+      "value": "adam",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3 (plan states no optimizer)"
+    },
+    "generator.adam_betas": {
+      "value": [
+        0.9,
+        0.999
+      ],
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3"
+    },
+    "generator.adam_eps": {
+      "value": 1e-08,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3"
+    },
+    "generator.weight_decay": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3"
+    },
+    "generator.steps": {
+      "value": 200,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3; plan schema illustrative; plan C23: chosen on calibration seeds later"
+    },
+    "generator.batch_size": {
+      "value": 128,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U3; plan schema illustrative; plan C23: chosen on calibration seeds later"
+    },
+    "generator.init": {
+      "value": "fresh_each_round",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U4"
+    },
+    "generator.ensemble": {
+      "value": "mean_logits_unweighted",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U5 (literal reading of Eq. 5)"
+    },
+    "calibration.optimizer": {
+      "value": "sgd",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2"
+    },
+    "calibration.momentum": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2"
+    },
+    "calibration.weight_decay": {
+      "value": 0.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2"
+    },
+    "calibration.lr": {
+      "value": 0.001,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2; plan schema illustrative value"
+    },
+    "calibration.steps": {
+      "value": 50,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2; plan schema illustrative value"
+    },
+    "calibration.batch_size": {
+      "value": 128,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U2"
+    },
+    "calibration.clip_type": {
+      "value": "total_l2_norm",
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U1 (plan C28 does not state the type)"
+    },
+    "calibration.clip_max_norm": {
+      "value": 5.0,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, U1; plan schema illustrative value"
+    },
+    "calibration.gamma": {
+      "value": 0.5,
+      "status": "provisional",
+      "source": "DEVELOPMENT ONLY, not from the paper; F10 proposal Rev. 2, approved 6 Nov 2026, AP-G; plan schema illustrative; final gamma chosen later on calibration seeds (C29)"
+    }
+  },
+  "provisional_keys": [
+    "calibration.batch_size",
+    "calibration.clip_max_norm",
+    "calibration.clip_type",
+    "calibration.gamma",
+    "calibration.lr",
+    "calibration.momentum",
+    "calibration.optimizer",
+    "calibration.steps",
+    "calibration.weight_decay",
+    "generator.adam_betas",
+    "generator.adam_eps",
+    "generator.architecture",
+    "generator.batch_size",
+    "generator.ensemble",
+    "generator.hidden_dim",
+    "generator.init",
+    "generator.noise_dim",
+    "generator.optimizer",
+    "generator.output_activation",
+    "generator.steps",
+    "generator.weight_decay",
+    "leaver.dampening",
+    "leaver.momentum",
+    "leaver.nesterov",
+    "leaver.weight_decay"
+  ],
+  "note": "Development-only CFU configuration (F10). Values with status 'provisional' are placeholders for engineering validation on development seed 42; they are not experimental settings and are not from the CFU paper. Calibration and evaluation seeds are refused. Final generator, calibration and gamma settings are selected later under a separately approved configuration (D12, PROPOSED)."
+}

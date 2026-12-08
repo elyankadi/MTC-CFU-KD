@@ -1,0 +1,181 @@
+{
+ "datasets": {
+  "emnist": {
+   "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/emnist-batches-py",
+   "files_sha256": {
+    "data_batch_1": "219aa4328fa2e372912f89f811b3ef08a54d1674ce709d710dec5e038287b1ac",
+    "data_batch_2": "37c7e2eb6335d30f60d7f2be0ef0bf4cdb9ee928285eceb6af764490f86cfae0",
+    "data_batch_3": "f9987e3118e50f3884b339e7f68712d29d0b74d60d3c426d5182389893ed47ef",
+    "data_batch_4": "d19d22b9767d381c5354de3bad0b80656e1d60b5925c11bb3df40be89f14d23c",
+    "data_batch_5": "24256f1b6a21bb80603f00ccd7004098cde4ae951a6b64d4f695cd6019a121ac",
+    "test_batch": "25fad38e95955a5e6387f9b221774735ed8673c504c0b1b0e82290c36565224a"
+   },
+   "raw_sha256": {
+    "gzip.zip": "fb9bb67e33772a9cc0b895e4ecf36d2cf35be8b709693c3564cea2a019fcda8e"
+   },
+   "train_kept_sha256": "293fd8e693cb59495faf0547bef90b30f0678f0ab9c62a101c094decc7f02311",
+   "test_kept_sha256": "86a20254f1817e2517a43a3f31124894b0525114137efdf8d61a1eb4f5a9a08b",
+   "train_per_class": [
+    1924,
+    1924,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923,
+    1923
+   ],
+   "test_per_class": [
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    385,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384
+   ]
+  },
+  "fmnist_full": {
+   "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/fmnist_full",
+   "files_sha256": {
+    "test.npz": "f5152f96907ff959fe3f0b132a9ebba46c50337023750a67e6551d08496e4c8d",
+    "train.npz": "1b0e94f13d6af30104563134a73de353e55d5fb19ba5ed328a710bd0cf21558b"
+   },
+   "format": "npz_native",
+   "train_per_class": [
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000
+   ],
+   "test_per_class": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "raw_sha256": {
+    "train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+    "train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9",
+    "t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+    "t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34"
+   }
+  },
+  "emnist_full": {
+   "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/emnist_full",
+   "files_sha256": {
+    "test.npz": "67f7adbbc49cfd0c317776030eed40c19cca05e6ee2d5a18e4d7d6d4a4de348f",
+    "train.npz": "39a86b01e8c069a18b2d52097a9e813d34a70d852805dd45d8c5de37ba9edc5b"
+   },
+   "format": "npz_native",
+   "train_per_class": [
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800,
+    4800
+   ],
+   "test_per_class": [
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800,
+    800
+   ],
+   "raw_sha256": {
+    "gzip.zip": "fb9bb67e33772a9cc0b895e4ecf36d2cf35be8b709693c3564cea2a019fcda8e"
+   }
+  }
+ }
+}

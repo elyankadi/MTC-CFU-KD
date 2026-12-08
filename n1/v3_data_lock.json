@@ -1,0 +1,46 @@
+{
+  "datasets": {
+    "cifar100": {
+      "dir": "<USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py",
+      "files_sha256": {
+        "data_batch_1": "af47ed3a3d24246653b770512c610ebc03d74bb0e114b503ba0b67af6510ad8c",
+        "data_batch_2": "aed763d133a1816a3088ce22b9e65846317110d8d9c93fda36f103483ae4f276",
+        "data_batch_3": "7e51666b9f3c1d5315500cf8e3092df30039f07cfdb0e776ac28cc30da541c81",
+        "data_batch_4": "482c1583fe2e81b55c954bcfa1b002417a2bb46242910e488e964bd7919ee7bd",
+        "data_batch_5": "cdb1217653f362c7f27e5b58980a94cb89508959c1a9fc35533879b0a3fd2f9f",
+        "test_batch": "e7f59d940dae02607786d66986325b26bfa5387f4a496623b9c9386e98f66a87"
+      },
+      "raw_sha256": {
+        "cifar-100-python.tar.gz": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+        "cifar-100-python/file.txt~": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cifar-100-python/meta": "a5d4786345c961390f865e93b434dbd5c6904ce880667e0cb888c97d449f28b9",
+        "cifar-100-python/test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864",
+        "cifar-100-python/train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b"
+      }
+    },
+    "fmnist": {
+      "dir": "<USER_HOME>/Desktop/FU-WATFA/data_v3/fmnist-batches-py",
+      "files_sha256": {
+        "data_batch_1": "ec35cbeb7bf1b3ea2e936bfa27d4eac811c41abd7f58aa5ad7f42d7486f8a08a",
+        "data_batch_2": "0a6c0c96baa04f36f1ff6ca8f70a50a7e7a312f939328a6b1975409e6ef2663f",
+        "data_batch_3": "687f7866465ee7c003dd7e8dec18fb68de4160462b27f3a407e221aa489fcc2d",
+        "data_batch_4": "88ce4ca70ef2e512e3c543193de568cabf5cc88817d4d70005a18d22d86f0477",
+        "data_batch_5": "ae59a4f83a8373a9a4fc225e6e4129de1b9be0e80dcf806580b1d0df659c921b",
+        "test_batch": "e8eadce4a4d7e7a19ff49d80b937959a6ce3fbc74a8a80520638783b8d709046"
+      },
+      "raw_sha256": {
+        "FashionMNIST/raw/t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+        "FashionMNIST/raw/t10k-images-idx3-ubyte.gz": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073",
+        "FashionMNIST/raw/t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34",
+        "FashionMNIST/raw/t10k-labels-idx1-ubyte.gz": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5",
+        "FashionMNIST/raw/train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+        "FashionMNIST/raw/train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+        "FashionMNIST/raw/train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9",
+        "FashionMNIST/raw/train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845"
+      },
+      "train_kept_indices_sha256": "04186cae8a904af6b576ee4ab5314d3788746ee6f19716cb1acbfd6e7b2f7bad"
+    }
+  },
+  "kind": "n1_v3_data_lock",
+  "schema": 1
+}
