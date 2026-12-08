@@ -1,7 +1,13 @@
 __pycache__/
 *.py[cod]
 .venv/
-data/
+# downloaded datasets (data/cifar-10-batches-py etc.) are never committed; the released result data in data/ are
+/data/*
+!/data/README.md
+!/data/stage_manifest.csv
+!/data/release_v11_additions.json
+!/data/prototype/
+!/data/development/
 out/
 *.pt
 *.pth

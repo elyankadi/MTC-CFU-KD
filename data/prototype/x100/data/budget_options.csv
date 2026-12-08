@@ -1,0 +1,5 @@
+option,new_cells,cifar100_cells,cifar10_cells,M0_jobs,retraining_jobs_A100_B100_C100,unlearning_jobs_6_methods,ablation_jobs_4AB_plus_A2,gpu_h_principal,gpu_h_with_ablations,gpu_h_with_ablations_plus10pct_contingency,wall_h_estimate,storage_GB
+A,10,10,0,10,30,60,50,5.08,6.29,6.92,7.1,0.6
+B,16,16,0,16,48,96,80,8.12,10.06,11.07,11.3,0.96
+C,25,25,0,25,75,150,125,12.69,15.72,17.29,17.6,1.5
+C+ (balanced 2x3x10),37,25,12,37,111,222,185,18.08,22.55,24.81,25.3,2.22

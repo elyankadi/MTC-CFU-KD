@@ -77,6 +77,6 @@ The procedure is implemented in `src/partition.py` (generator) and applied to al
 - **When they were made:** they were generated and locked after the freeze (commit `ba87ed3` of the development
   repository, which changed no frozen file).
 - **Timing benchmark:** the CIFAR-10 development configuration (seed 434) comes from the earlier N1 evaluation pool;
-  its manifest is released in `n1/partitions_mtc/` (since v1.1.0).
-- **Prototype stage (since v1.1.0):** manifests of the N1 evaluation and the X100 study are in `n1/partitions_mtc`,
+  its manifest is released in `n1/partitions_mtc/` (since v1.1.1).
+- **Prototype stage (since v1.1.1):** manifests of the N1 evaluation and the X100 study are in `n1/partitions_mtc`,
   `n1/partitions_val`, `n1/partitions_v3` and `n1/partitions_x100`, locked in `n1/*_partition_lock.json`.

@@ -1,0 +1,23 @@
+n,family,wins_needed,p_at_threshold,power_pwin_0.7,power_pwin_0.8,power_pwin_0.9,power_pwin_0.95
+5,single test (alpha 0.05),5,0.0312,0.168,0.328,0.59,0.774
+5,"Holm, 2 configurations (first step 0.025)",,,0.0,0.0,0.0,0.0
+6,single test (alpha 0.05),6,0.0156,0.118,0.262,0.531,0.735
+6,"Holm, 2 configurations (first step 0.025)",6,0.0156,0.118,0.262,0.531,0.735
+7,single test (alpha 0.05),7,0.0078,0.082,0.21,0.478,0.698
+7,"Holm, 2 configurations (first step 0.025)",7,0.0078,0.082,0.21,0.478,0.698
+8,single test (alpha 0.05),7,0.0352,0.255,0.503,0.813,0.943
+8,"Holm, 2 configurations (first step 0.025)",8,0.0039,0.058,0.168,0.43,0.663
+9,single test (alpha 0.05),8,0.0195,0.196,0.436,0.775,0.929
+9,"Holm, 2 configurations (first step 0.025)",8,0.0195,0.196,0.436,0.775,0.929
+10,single test (alpha 0.05),9,0.0107,0.149,0.376,0.736,0.914
+10,"Holm, 2 configurations (first step 0.025)",9,0.0107,0.149,0.376,0.736,0.914
+11,single test (alpha 0.05),9,0.0327,0.313,0.617,0.91,0.985
+11,"Holm, 2 configurations (first step 0.025)",10,0.0059,0.113,0.322,0.697,0.898
+12,single test (alpha 0.05),10,0.0193,0.253,0.558,0.889,0.98
+12,"Holm, 2 configurations (first step 0.025)",10,0.0193,0.253,0.558,0.889,0.98
+13,single test (alpha 0.05),10,0.0461,0.421,0.747,0.966,0.997
+13,"Holm, 2 configurations (first step 0.025)",11,0.0112,0.202,0.502,0.866,0.975
+14,single test (alpha 0.05),11,0.0287,0.355,0.698,0.956,0.996
+14,"Holm, 2 configurations (first step 0.025)",12,0.0065,0.161,0.448,0.842,0.97
+15,single test (alpha 0.05),12,0.0176,0.297,0.648,0.944,0.995
+15,"Holm, 2 configurations (first step 0.025)",12,0.0176,0.297,0.648,0.944,0.995

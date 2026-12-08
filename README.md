@@ -44,9 +44,10 @@ confirmatory protocol is `n2/N2_CONFIRM_PROTOCOL.md`.
   because it contains personal and internal material. `docs/PROVENANCE.md` explains the mapping.
 - **Releases:**
   - `v1.0.0-manuscript` contains the confirmatory study.
-  - `v1.1.0` adds the prototype, development and exploratory result data, the data dictionary, the manuscript tables
-    as CSV and `tools/verify_prestudy.py`. Its code, frozen files and confirmatory results are unchanged.
-  - The manuscript cites `v1.1.0`.
+  - `v1.1.1` adds the prototype, development and exploratory result data, the data dictionary, the manuscript
+    tables as CSV and `tools/verify_prestudy.py`. Its code, frozen files and confirmatory results are unchanged.
+  - The manuscript cites `v1.1.1`.
+  - `v1.1.0` is incomplete and superseded: its `data/` folder was excluded by an ignore rule.
 
 ## 4. Repository layout
 
@@ -204,7 +205,7 @@ driver versions is not guaranteed.
 
 ## 14. Citation
 
-See `CITATION.cff`. Cite release `v1.1.0` together with the article. The bibliographic entry will be updated once the manuscript is published.
+See `CITATION.cff`. Cite release `v1.1.1` together with the article. The bibliographic entry will be updated once the manuscript is published.
 
 ## 15. License
 

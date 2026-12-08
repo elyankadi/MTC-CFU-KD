@@ -1,0 +1,26 @@
+{
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) w3-2435 (8 cores / 16 threads)",
+    "gpu": "NVIDIA RTX A4500, 20,470 MiB, driver 597.30",
+    "ram_gb": 31.6,
+    "os": "Microsoft Windows 11 Pro 10.0.26200"
+  },
+  "software": {
+    "python": "3.14.5",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "analysis_extras": "matplotlib 3.11.2, python-docx 1.1.2, python-pptx 1.0.2, openpyxl 3.1.5 (session scratch library)"
+  },
+  "simulation": "Federated learning simulated on one workstation (sequential client training on one GPU); no physical client devices.",
+  "code": {
+    "frozen_algorithm_commit": "00fe0b8458ce2efebdbf75a94dd40610c85207d1",
+    "validation_branch_head": "e5c0c677c2a35c56c65e922dc80ec1b99c92696b",
+    "v3_branch_head": "e78534f00b9dec7ac6330e45ecc07ae6ebe9bcf1",
+    "src_snapshot_sha256_all_independent_cells": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "determinism": "configure_determinism(); results deterministic for a given device and driver; CPU and GPU runs are not bit-identical"
+}

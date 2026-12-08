@@ -11,7 +11,7 @@ python tools/verify_release.py
 This checks the frozen hashes and the module imports, and recomputes all statistics and manuscript numbers from the
 44 released per-configuration result files. Expected output: seven `[PASS]` lines.
 
-## Level 1b: verify the prototype and development summaries (validated for release v1.1.0)
+## Level 1b: verify the prototype and development summaries (validated for release v1.1.1)
 
 ```
 python tools/verify_prestudy.py
