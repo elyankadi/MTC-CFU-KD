@@ -1,0 +1,8 @@
+{
+  "arm": "M0",
+  "dataset": "fmnist_full",
+  "file": "M0.pt",
+  "file_sha256": "82147be78c3e17b31e5222a015b7a0043998d190d44032012af507a9833b7140",
+  "seed": 837,
+  "weights_sha256": "9916e71cfae8fc0d4cc54eb51600de5b828d80a07914309aeffe37830af577c9"
+}

@@ -1,0 +1,8 @@
+{
+  "arm": "RO_T20",
+  "dataset": "fmnist_full",
+  "file": "RO.pt",
+  "file_sha256": "cbe45000dd0ac9b8cbab334377a6a7d2a5e7dc9ee50e5d34b591f312eca67afd",
+  "seed": 841,
+  "weights_sha256": "bc67aabe49a4ec61fe54931c723b9a459a1c93dacade1cc05066909699c5b3df"
+}

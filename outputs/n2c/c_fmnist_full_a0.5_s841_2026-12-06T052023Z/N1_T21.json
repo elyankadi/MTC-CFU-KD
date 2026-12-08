@@ -1,0 +1,8 @@
+{
+  "arm": "N1_T21",
+  "dataset": "fmnist_full",
+  "file": "N1_T21.pt",
+  "file_sha256": "ef01fc44d11702f8fbf9ee6a95a6be31a647065d2874825b042aae4191068ef5",
+  "seed": 841,
+  "weights_sha256": "21103ea24fde9fc6e984edec26c3de440997bc540de60eb1f8a58d267bbe9d98"
+}

@@ -1,0 +1,8 @@
+{
+  "arm": "KD_T1",
+  "dataset": "emnist_full",
+  "file": "KD_T1.pt",
+  "file_sha256": "313a7c6cc8adf471f74abb2c08d5f14e887090b4ad0ee4e507a8e6303ba1707a",
+  "seed": 847,
+  "weights_sha256": "9f0056345ae0a98a18d82358f25bc98472705fd3e6aab8cb81ce8471c82b30c3"
+}

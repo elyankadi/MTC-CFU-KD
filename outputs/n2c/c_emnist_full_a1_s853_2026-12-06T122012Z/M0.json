@@ -1,0 +1,8 @@
+{
+  "arm": "M0",
+  "dataset": "emnist_full",
+  "file": "M0.pt",
+  "file_sha256": "70cf1e3b2a71ed15562e388404ac60ca5274d6e1d3b8b0246c3a748d78d7fdab",
+  "seed": 853,
+  "weights_sha256": "0dcfb4dd010f7fdb1952ef8ee190aa16afed83821a99e18be2189585f00b93fa"
+}

@@ -1,0 +1,8 @@
+{
+  "arm": "N1_T21",
+  "dataset": "cifar100",
+  "file": "N1_T21.pt",
+  "file_sha256": "876c7ed769e68ab9e7156b3e373045ecb7a095577bf9b063f32737aa425305c7",
+  "seed": 823,
+  "weights_sha256": "9d40026ced692d61152a78e2f2ced8d1f2b128eb3a9c1e55163092106509a0cc"
+}

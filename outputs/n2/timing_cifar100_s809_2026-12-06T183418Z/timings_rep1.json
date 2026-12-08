@@ -1,0 +1,279 @@
+{
+  "CFU_c01_s": 109.47646989999339,
+  "RO_s": 64.53070920001483,
+  "arms": {
+    "DC": {
+      "components": {
+        "leaver": 2.653058800002327,
+        "plan": 0.1311324000125751,
+        "recovery": 0.0,
+        "uploads": 3.7865213000040967
+      },
+      "k": [
+        2724
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.69279150001239
+    },
+    "DMP": {
+      "components": {
+        "leaver": 2.6087939999997616,
+        "plan": 0.17064909997861832,
+        "recovery": 0.0,
+        "uploads": 3.852767300006235
+      },
+      "k": [
+        2409
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.745402800006559
+    },
+    "DMP_FL": {
+      "components": {
+        "leaver": 2.4943440000060946,
+        "plan": 0.18031229998450726,
+        "recovery": 0.0,
+        "uploads": 3.2866943000117317
+      },
+      "k": [
+        2409
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.069744599983096
+    },
+    "FL": {
+      "components": {
+        "leaver": 2.593134700000519,
+        "plan": 0.04418110000551678,
+        "recovery": 0.0,
+        "uploads": 3.8730707000067923
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.640300099999877
+    },
+    "NOPRES": {
+      "components": {
+        "leaver": 1.5852458000008482,
+        "plan": 0.04241540000657551,
+        "recovery": 0.0,
+        "uploads": 3.6123018999933265
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 5.355994799989276
+    },
+    "NOPRES_DMP": {
+      "components": {
+        "leaver": 1.404035500017926,
+        "plan": 0.166219499980798,
+        "recovery": 0.0,
+        "uploads": 3.742024900013348
+      },
+      "k": [
+        2409
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 5.460149100021226
+    },
+    "PKD": {
+      "components": {
+        "leaver": 2.5454469000105746,
+        "plan": 0.04439819999970496,
+        "recovery": 0.0,
+        "uploads": 3.417400699981954
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.15402929999982
+    },
+    "PKD_DMP": {
+      "components": {
+        "leaver": 2.697813499980839,
+        "plan": 0.17519839998567477,
+        "recovery": 0.0,
+        "uploads": 3.586260999989463
+      },
+      "k": [
+        2409
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.598060300020734
+    },
+    "PKD_DMP_FL": {
+      "components": {
+        "leaver": 2.601719900005264,
+        "plan": 0.17004160000942647,
+        "recovery": 0.0,
+        "uploads": 3.3299370000022464
+      },
+      "k": [
+        2409
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.275143899983959
+    },
+    "PKD_FL": {
+      "components": {
+        "leaver": 2.59396930001094,
+        "plan": 0.04533610001089983,
+        "recovery": 0.0,
+        "uploads": 3.6077404000097886
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.401342400000431
+    },
+    "PKD_SRAND": {
+      "components": {
+        "leaver": 2.5533027999917977,
+        "plan": 0.09152600000379607,
+        "recovery": 0.0,
+        "uploads": 3.773379799997201
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.584138400008669
+    },
+    "R1": {
+      "components": {
+        "leaver": 2.7829654999950435,
+        "plan": 0.04816690000006929,
+        "recovery": 0.0,
+        "uploads": 3.9294855000043754
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.8999581999960355
+    },
+    "R1_K800": {
+      "components": {
+        "leaver": 5.2944317999936175,
+        "plan": 0.04297080001560971,
+        "recovery": 0.0,
+        "uploads": 3.718181900010677
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        800
+      ],
+      "wall_s": 9.163968400011072
+    },
+    "R2_DOUBLE": {
+      "components": {
+        "leaver": 4.868753200018546,
+        "plan": 0.09621980000520125,
+        "recovery": 0.0,
+        "uploads": 7.556664599978831
+      },
+      "k": [
+        2094,
+        2094
+      ],
+      "last_leaver_round": 2,
+      "leaver_rounds": 2,
+      "steps": [
+        400,
+        400
+      ],
+      "wall_s": 12.702871099987533
+    },
+    "SRAND": {
+      "components": {
+        "leaver": 2.5469979000044987,
+        "plan": 0.07793310002307408,
+        "recovery": 0.0,
+        "uploads": 3.70951350001269
+      },
+      "k": [
+        2094
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 6.462211200007005
+    }
+  },
+  "e2e": {
+    "KD_T1": 6.741506299993489,
+    "KD_T3": 13.170787800016114,
+    "N1_T21": 70.32643159999861
+  },
+  "gpu_apps": [
+    "17992, <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
+  "prerequest": {
+    "M0_train_est_s": 497.08183000038844,
+    "fedavg_round_s": 4.970818300003884,
+    "history_all_clients_s": 6.185134300001664,
+    "history_bytes_all_clients": 359992,
+    "history_fraction_of_M0": 0.01244288953389592,
+    "n_train_all_clients": 44999
+  }
+}

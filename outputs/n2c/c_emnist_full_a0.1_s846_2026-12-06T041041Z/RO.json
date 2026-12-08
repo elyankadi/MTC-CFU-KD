@@ -1,0 +1,8 @@
+{
+  "arm": "RO_T20",
+  "dataset": "emnist_full",
+  "file": "RO.pt",
+  "file_sha256": "e90483225d74f1cfd5f6cdc7712d634da0e5914dbe9401002b3116d3e2d3f414",
+  "seed": 846,
+  "weights_sha256": "3ac6229a1e65f119cfe64bcdc6a03e2dff7fffcc2c3e5881c610b1fa6bc01256"
+}

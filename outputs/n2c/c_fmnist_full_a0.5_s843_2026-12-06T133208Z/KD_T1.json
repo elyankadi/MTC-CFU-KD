@@ -1,0 +1,8 @@
+{
+  "arm": "KD_T1",
+  "dataset": "fmnist_full",
+  "file": "KD_T1.pt",
+  "file_sha256": "3cd2bcf531c799f6ea5b623eded09ca4ca9e24d83233995429f6fc958669389b",
+  "seed": 843,
+  "weights_sha256": "86343971aa7a6b0f44a07145e4360549861ebcc782062dc03529d984b6645f27"
+}

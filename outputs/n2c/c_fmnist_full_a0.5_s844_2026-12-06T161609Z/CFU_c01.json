@@ -1,0 +1,8 @@
+{
+  "arm": "CFU_c01",
+  "dataset": "fmnist_full",
+  "file": "CFU_c01.pt",
+  "file_sha256": "9acd4738e858adb58ab5cf336b887afea32e3d38b619f1eccf043e89d531f7b5",
+  "seed": 844,
+  "weights_sha256": "305f05c20b51f7f27e349a6d9a20f2c9102eb11b420ef3c45e17f37b38bc5b50"
+}

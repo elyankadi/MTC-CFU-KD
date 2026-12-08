@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "R1",
+    "FL",
+    "PKD",
+    "DMP",
+    "PKD_DMP",
+    "PKD_FL",
+    "DMP_FL",
+    "PKD_DMP_FL",
+    "DC",
+    "SRAND",
+    "R1_K800",
+    "R2_DOUBLE",
+    "PKD_SRAND",
+    "NOPRES",
+    "NOPRES_DMP"
+  ],
+  "code": {
+    "git_commit": "8cc10ce19a580ca1624c940eee4de0187ca53b54",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar100",
+  "gpu": "NVIDIA RTX A4500",
+  "gpu_apps_at_start": [
+    "17992, <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
+  "model_bytes": 2575760,
+  "n_clients": 10,
+  "own_pid": 17992,
+  "repeats": 3,
+  "seed": 809,
+  "source": "outputs/n2c/SMOKE_c_cifar100_a0.5_s809_2026-12-06T173235Z",
+  "started_utc": "2026-12-06T18:34:18Z"
+}

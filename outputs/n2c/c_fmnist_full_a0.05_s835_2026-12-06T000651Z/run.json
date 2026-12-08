@@ -1,0 +1,79 @@
+{
+  "adapter": {
+    "classes": 10,
+    "data_sha256": {
+      "test.npz": "f5152f96907ff959fe3f0b132a9ebba46c50337023750a67e6551d08496e4c8d",
+      "train.npz": "1b0e94f13d6af30104563134a73de353e55d5fb19ba5ed328a710bd0cf21558b"
+    },
+    "dataset": "fmnist_full",
+    "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/fmnist_full",
+    "model": "two_layer_native",
+    "n_test": 10000,
+    "n_train": 60000,
+    "normalization": [
+      0.2860405969887955,
+      0.35302424451492254
+    ]
+  },
+  "alpha": 0.05,
+  "code": {
+    "git_commit": "5790a8c3667d5ebf4ffa2e90e1ecc7726482b082",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "fmnist_full",
+  "freeze": {
+    "authorised_by": "user instruction of 5 Dec 2026 (overnight finalisation)",
+    "confirmatory_seeds": "811-854 (table in n2/confirm.py)",
+    "frozen_utc": "2026-12-05T22:00:36Z",
+    "name": "MTC-CFU-KD",
+    "primary": "KD-3R (PKD_DMP, T=3)",
+    "secondary": [
+      "KD-1R (T=1)",
+      "KD-AS (AS0.05)"
+    ],
+    "sha256": {
+      "configs/cfu_dev.json": "a3b8fd327c31d4081a3153d19d93329ee7da181677f42072758577631943646f",
+      "configs/fedavg.json": "f8efd04dda13ee2f95b715081bfdcac9df7f4d7a1fab967edebf3db21b33d9e9",
+      "configs/retrain_dev.json": "b7f884d26f56c7fbe82a05310a888ad8cd41f898662f72dd713bcb8c31afb014",
+      "n1/mcgr.py": "4a9cf7a6315bba800d5cdc63b0212210e9b0b55e532cd7c0f7fb045f90628bab",
+      "n1/mcgr_prelim.py": "40abdf3579a25f6e3100f76c393aef7651500e62d273c867bf643b2cb426bbfa",
+      "n1/mtc_cfu.py": "869526affba28e9163869fe169c01602b7a059576850f9b2042016bdabe7b1e3",
+      "n1/mtc_dc.py": "b195b7d34f281c1b23f1b9834f8873f671e7bf7a8dc11b4489502d451f593e10",
+      "n1/mtc_eval.py": "96635217e3f774febae0de7d9089cb42e16d17e099d4eebca162daa9957acd64",
+      "n1/pga.py": "157c5c221e08ef04a99fa16fddeecb38e5acd2d4455e172477c40e5e54c55240",
+      "n1/recovery_baselines.py": "b6c05c0b6b0d9cea1778fabd9f0ad2bee4c671e61b92c8c94ddb54e778617912",
+      "n1/stage2.py": "63d7e1f2482df02e43562942c4a5b6c8047ec871662c62cd0f63c71d5dd955c0",
+      "n2/N2_CONFIRM_PROTOCOL.md": "564283aae23df85442d57a4a8f799d0c11502bb3927dd718bb947f9f038a5e49",
+      "n2/N2_SPEC.md": "45a740fea688dd895252f291fafded24adb85cceae8fe9a2cb9307eb31a64f73",
+      "n2/adapter.py": "25736a82b078fedccb877410611aa26aaf1f8b884cd95fb31c8613291debe090",
+      "n2/confirm.py": "39b212663abb5bdb0d4d87492ddb67f510fc6a3ae1db5b4ec8a9d5d5b2784542",
+      "n2/eval2.py": "dc305cb4d2d4a0c727c124a1f109f200e2c703296b074d2d499b092c9c56b38d",
+      "n2/mtc2.py": "cd1214d8586834fb4c5dc2e460b2e0bfac5e0a7d504c45ca1ac6525731eae0d9",
+      "n2/phase3.py": "63bab8a9e3593f21f2ca94c25b01d0e8c3712c9efaae79e6c87ebc5b2b30b4af",
+      "n2/pilot.py": "ef8b53aa02effc7041c62a0b7e050a77781b59677756c599aa8715e2ff747056",
+      "rc1/cells.py": "9bf0ac443238a990e06ec1001b1f1f0b037a35f4a7e6ddce92c218502f74f0b4",
+      "rc1/trajectories.py": "5ee2bf0fcc28dab48835744e1557567348a9c4dc49593b73da91dec535caaacb",
+      "src/fedavg.py": "c0f450b39d38ec7bf36d2074131c16c225b92f79f66f71f8b929b37efca36b1b",
+      "src/model.py": "92deb30fae8ccb5f4721aa5d537c1d5addcce0c86e53b150ec83b2273557bc4e",
+      "src/retrain.py": "950d8f36f2fda2a5e145911a3e2b3eff573377b291097e7012e07592f8bfaed5"
+    },
+    "smoke_tests": [
+      "SMOKE 809 cifar100 dev",
+      "SMOKE 810 cifar10 dev"
+    ],
+    "spec_commit": "5c0b0ab83f17b211a4df0804dbcc375021329fdb",
+    "tag": "n2-freeze-v1",
+    "version": "v1"
+  },
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.05,
+    "dataset": "fmnist_full",
+    "manifest_sha256": "e9e76bcde7c06f567ee29cb01405f19a73986ea1e49ed077d940f2cbecdac5f5",
+    "path": "n2/partitions/fmnist_full_alpha0.05_seed835.json"
+  },
+  "seed": 835,
+  "started_utc": "2026-12-06T00:06:51Z"
+}

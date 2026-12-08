@@ -1,0 +1,8 @@
+{
+  "arm": "KD_T1",
+  "dataset": "cifar10",
+  "file": "KD_T1.pt",
+  "file_sha256": "5b42806b4a4470f59ce3e737fb3dffdd682f970a558fd28fd7fef643c063b717",
+  "seed": 812,
+  "weights_sha256": "b7d34a0516e9ffdefd663d0f4da46dff7c35054a6c43a7d62efbcce9a110d054"
+}

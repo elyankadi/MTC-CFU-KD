@@ -1,0 +1,8 @@
+{
+  "arm": "N1_T21",
+  "dataset": "emnist_full",
+  "file": "N1_T21.pt",
+  "file_sha256": "bbed8c272ec998502fa63704197036a57be05e9376057c449de9f82d0534b2e7",
+  "seed": 854,
+  "weights_sha256": "aa145e3075acdea5b9d63ccee259bcf26e5afb29536c8d895ccbadc8f8ae60c1"
+}

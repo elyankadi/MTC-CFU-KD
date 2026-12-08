@@ -1,0 +1,8 @@
+{
+  "arm": "M0",
+  "dataset": "cifar100",
+  "file": "M0.pt",
+  "file_sha256": "83f7da9b845aa0b3aec6e5870161e064a578831cffd17f966751488d0fe5a623",
+  "seed": 823,
+  "weights_sha256": "55d6df89a27de9a7e8ed2218554f1343369a8356faa0a5db62744466386c4813"
+}

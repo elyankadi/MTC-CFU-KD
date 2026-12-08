@@ -1,0 +1,8 @@
+{
+  "arm": "C100",
+  "dataset": "fmnist_full",
+  "file": "C100.pt",
+  "file_sha256": "057b4effb44f4f232ec23321a527c47671b954286ec1924cbbc4720d9227d96e",
+  "seed": 835,
+  "weights_sha256": "d9712566f80d3a1536ce8ecbe26a198a773d86fe2d043186f7c2db5396b1f9da"
+}

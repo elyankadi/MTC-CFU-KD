@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "R1",
+    "FL",
+    "PKD",
+    "DMP",
+    "PKD_DMP",
+    "PKD_FL",
+    "DMP_FL",
+    "PKD_DMP_FL",
+    "DC",
+    "SRAND",
+    "R1_K800",
+    "R2_DOUBLE",
+    "PKD_SRAND",
+    "NOPRES",
+    "NOPRES_DMP"
+  ],
+  "code": {
+    "git_commit": "8cc10ce19a580ca1624c940eee4de0187ca53b54",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar10",
+  "gpu": "NVIDIA RTX A4500",
+  "gpu_apps_at_start": [
+    "20000, <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
+  "model_bytes": 2483240,
+  "n_clients": 10,
+  "own_pid": 20000,
+  "repeats": 3,
+  "seed": 434,
+  "source": "<USER_HOME>/Desktop/FU-WATFA-n1/outputs/n1/mtc_eval_s434_2026-11-27T233155Z/a0.5_s434",
+  "started_utc": "2026-12-06T18:08:49Z"
+}

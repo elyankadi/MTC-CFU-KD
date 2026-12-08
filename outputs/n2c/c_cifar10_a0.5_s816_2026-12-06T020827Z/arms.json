@@ -1,0 +1,304 @@
+{
+  "CE": {
+    "dev_arm": "DMP",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 2022,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 3.6038827896118164,
+        "loss_last": 0.15919941663742065,
+        "n_selected": 2022,
+        "plan": "mix",
+        "plan_s": 0.7795448999968357,
+        "selected_sha": "90a95815d3053cfc15086fe36a1f85055be92b005233960b1507310eb1af5ddf",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.317119200000889,
+      "peak_gpu_gb": 0.827033088,
+      "plan": 0.7795448999968357,
+      "recovery": 10.755876600000192,
+      "uploads": 6.406075999999302
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "DMP",
+      "note": "damped estimator k_mix",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 3
+    }
+  },
+  "KD": {
+    "T_AS": 12,
+    "dev_arm": "PKD_DMP",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 2022,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 3.5845117568969727,
+        "loss_last": 0.14623907208442688,
+        "n_selected": 2022,
+        "plan": "mix",
+        "plan_s": 0.7795448999968357,
+        "selected_sha": "90a95815d3053cfc15086fe36a1f85055be92b005233960b1507310eb1af5ddf",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.468372500006808,
+      "peak_gpu_gb": 0.867766272,
+      "plan": 0.7795448999968357,
+      "recovery": 109.96639509999659,
+      "uploads": 6.446416599996155
+    },
+    "signals_s": 18.500841100001708,
+    "variant": {
+      "beta": 1.0,
+      "name": "PKD_DMP",
+      "note": "",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "KDk": {
+    "dev_arm": "PKD",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 1828,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 3.6175312995910645,
+        "loss_last": 0.13181456923484802,
+        "n_selected": 1828,
+        "plan": "m0",
+        "plan_s": 0.19985499999893364,
+        "selected_sha": "239cb6df934ee8f4f55af75d06a717940065d5fe6ef8ec35c9ee3de1f30277a5",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.32176310000068,
+      "peak_gpu_gb": 1.323283968,
+      "plan": 0.19985499999893364,
+      "recovery": 10.660444799999823,
+      "uploads": 6.3825117999949725
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "PKD",
+      "note": "KD preservation",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 3
+    }
+  },
+  "N1": {
+    "dev_arm": "R1",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 1828,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 3.657179355621338,
+        "loss_last": 0.13300296664237976,
+        "n_selected": 1828,
+        "plan": "m0",
+        "plan_s": 0.19985499999893364,
+        "selected_sha": "239cb6df934ee8f4f55af75d06a717940065d5fe6ef8ec35c9ee3de1f30277a5",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.3526235000026645,
+      "peak_gpu_gb": 1.325769728,
+      "plan": 0.19985499999893364,
+      "recovery": 107.28964730000007,
+      "uploads": 6.485027499991702
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R1",
+      "note": "frozen MTC-CFU",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "NOA": {
+    "dev_arm": "NOPRES_DMP",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 2022,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 3.5845117568969727,
+        "loss_last": 0.1337442696094513,
+        "n_selected": 2022,
+        "plan": "mix",
+        "plan_s": 0.7795448999968357,
+        "selected_sha": "90a95815d3053cfc15086fe36a1f85055be92b005233960b1507310eb1af5ddf",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": false
+      }
+    ],
+    "seconds": {
+      "leaver": 3.857868099992629,
+      "peak_gpu_gb": 0.715346944,
+      "plan": 0.7795448999968357,
+      "recovery": 10.73744810000062,
+      "uploads": 6.384371299995109
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "NOPRES_DMP",
+      "note": "ablation: no preservation, damped estimator",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "none",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 3
+    }
+  },
+  "PGA": {
+    "info": {
+      "batch_size": 128,
+      "clip": 5.0,
+      "d0": 0.8046892160414558,
+      "delta": 9.07962958803663,
+      "epochs_started": 1,
+      "final_dist_leaver": 1.7359766141321529,
+      "final_dist_ref": 1.3063515531240604,
+      "first_batch_ce": 0.12815091013908386,
+      "last_batch_ce": 38.95355987548828,
+      "lr": 0.01,
+      "max_epochs": 5,
+      "momentum": 0.9,
+      "projected_steps": 0,
+      "steps": 9,
+      "stop": "tau",
+      "tau": 1.609378432082514
+    },
+    "setup": {
+      "d0": 0.804689216041257,
+      "delta_C": 15.726394563688496,
+      "delta_P": 9.07962958803663,
+      "leaver": "1",
+      "p_u": 0.1722482721838263,
+      "ref_vs_direct_rel_l2": 5.24585253888578e-08,
+      "w_ref_sha256": "f1049d3c363da36f080f4a437809b2318311d141bfee788904a9f4bc98e95a75",
+      "w_u_sha256": "6b7ce8d085b4e852f68dba9e33d100f146249ec8176e56b5fa005d64b3b286c2"
+    }
+  },
+  "RND": {
+    "dev_arm": "PKD_SRAND",
+    "rounds_log": [
+      {
+        "acc_D": 0.9802606115339956,
+        "acc_V": 0.7444831591173054,
+        "k_hat": 1828,
+        "k_raw": 1827.5110336817652,
+        "loss_first": 7.86961555480957,
+        "loss_last": 0.8238678574562073,
+        "n_selected": 1828,
+        "plan": "random",
+        "plan_s": 0.3772586999984924,
+        "selected_sha": "ea38907028d430868f2e28ca8b2fb2dcf7e49b0a8e69e6420d15c4378db34a2f",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.356667500003823,
+      "peak_gpu_gb": 1.325769728,
+      "plan": 0.3772586999984924,
+      "recovery": 10.824065599997994,
+      "uploads": 6.424038000011933
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "PKD_SRAND",
+      "note": "ablation: random selection under KD preservation",
+      "plans": [
+        "random"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 3
+    }
+  }
+}

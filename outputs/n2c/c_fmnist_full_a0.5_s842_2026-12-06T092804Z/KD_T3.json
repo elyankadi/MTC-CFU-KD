@@ -1,0 +1,8 @@
+{
+  "arm": "KD_T3",
+  "dataset": "fmnist_full",
+  "file": "KD_T3.pt",
+  "file_sha256": "f467701d750727496ce6e81ebb68349e32fbf11621d113043f143d3ace35061a",
+  "seed": 842,
+  "weights_sha256": "338508686e37c50ac00a6e2b1df83b02c0be4d9a93245cc1378c5549655692d5"
+}

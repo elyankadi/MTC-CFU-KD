@@ -1,0 +1,8 @@
+{
+  "arm": "B100",
+  "dataset": "emnist_full",
+  "file": "B100.pt",
+  "file_sha256": "f9d46a604e3391f3e6f7b5b2b93c91c526a0d74e748ba72e82540bc026afad1e",
+  "seed": 847,
+  "weights_sha256": "306b2f2875bbc4af0fdc24c8dfc684077ca9bf474cb3d790c41981b8de2a53bb"
+}

@@ -1,0 +1,8 @@
+{
+  "arm": "B100",
+  "dataset": "cifar10",
+  "file": "B100.pt",
+  "file_sha256": "ae1199ded92fded69acb99248634115c68e7664c2cee0d9f32e84d89b22a54c6",
+  "seed": 820,
+  "weights_sha256": "bfdcad9a156a4a55653d529cda91a931fa56e74531d8754be06ab9b198c6f78c"
+}

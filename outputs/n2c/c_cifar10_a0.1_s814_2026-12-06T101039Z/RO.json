@@ -1,0 +1,8 @@
+{
+  "arm": "RO_T20",
+  "dataset": "cifar10",
+  "file": "RO.pt",
+  "file_sha256": "5dc2f94905c7510ce165e83cafe8ae6487d928e67348757b454bd9d2566e7bb9",
+  "seed": 814,
+  "weights_sha256": "8857b6920ebef82584d4bf129f4cae6e3dee1fc91a5884699e71ed2a2401dd60"
+}

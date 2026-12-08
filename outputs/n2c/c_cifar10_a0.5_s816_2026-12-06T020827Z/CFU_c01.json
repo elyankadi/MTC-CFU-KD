@@ -1,0 +1,8 @@
+{
+  "arm": "CFU_c01",
+  "dataset": "cifar10",
+  "file": "CFU_c01.pt",
+  "file_sha256": "5b7feef86cf363a828ca37c3beeccdad0081af7498268f30a565242b4aef9c63",
+  "seed": 816,
+  "weights_sha256": "13af57870cd844f7669b02e91d4d28b5b5def789f03460236600f131be6a9cb8"
+}
