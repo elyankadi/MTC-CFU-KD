@@ -1,0 +1,21 @@
+dataset,method,seconds_median_of_3_repeats_or_single
+cifar10,"MTC-CFU-KD, 1 round",6.552
+cifar100,"MTC-CFU-KD, 1 round",6.742
+fmnist_full,"MTC-CFU-KD, 1 round",6.444
+emnist_full,"MTC-CFU-KD, 1 round",10.387
+cifar10,"MTC-CFU-KD, 3 rounds",14.213
+cifar100,"MTC-CFU-KD, 3 rounds",13.171
+fmnist_full,"MTC-CFU-KD, 3 rounds",14.095
+emnist_full,"MTC-CFU-KD, 3 rounds",23.427
+cifar10,"N1, 21 rounds",76.027
+cifar100,"N1, 21 rounds",70.326
+fmnist_full,"N1, 21 rounds",76.646
+emnist_full,"N1, 21 rounds",144.828
+cifar10,"CFU (reconstructed), 20 rounds",106.783
+cifar100,"CFU (reconstructed), 20 rounds",109.476
+fmnist_full,"CFU (reconstructed), 20 rounds",111.630
+emnist_full,"CFU (reconstructed), 20 rounds",194.215
+cifar10,"Exact retraining, 100 rounds",343.927
+cifar100,"Exact retraining, 100 rounds",323.442
+fmnist_full,"Exact retraining, 100 rounds",337.940
+emnist_full,"Exact retraining, 100 rounds",666.262

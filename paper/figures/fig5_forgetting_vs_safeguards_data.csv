@@ -1,0 +1,10 @@
+arm,median_absg,configs_any_S2_failure,configs_hard_S2_failure
+KD_T3,0.055368,7,3
+KD_T1,0.016115,37,29
+N1_T21,0.072609,2,0
+RO_T3,0.122682,4,3
+RO_T20,0.104243,3,1
+CFU_c01,0.089199,2,0
+PGA_r20,0.057157,14,12
+FedOSD,0.042316,23,21
+FedMemPrune,0.086410,5,3

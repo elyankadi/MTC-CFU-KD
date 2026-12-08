@@ -1,0 +1,5 @@
+comparison,median_diff,ci95_low,ci95_high,wins,losses,ties,holm_p
+select_KD_vs_RND,-0.025652,-0.049853,-0.013877,34,8,2,6.4996e-05
+estimator_KD_vs_KDk,-0.004918,-0.010423,-0.001324,32,10,2,0.00449637
+anchor_KD_vs_CE,-0.002893,-0.009764,-0.000574,31,12,1,0.0819202
+anchor_KD_vs_NOA,-0.004169,-0.017279,-0.000724,29,15,0,0.484786

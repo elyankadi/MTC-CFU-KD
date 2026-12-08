@@ -1,0 +1,10 @@
+method,arm,T,median_absg,configs_any_S2_failure
+MTC-CFU-KD,KD_T1,1,0.016115,37
+MTC-CFU-KD,KD_T3,3,0.055368,7
+MTC-CFU-KD,KD_T21,21,0.055731,2
+N1,N1_T1,1,0.088225,40
+N1,N1_T3,3,0.084555,7
+N1,N1_T21,21,0.072609,2
+Retained-only,RO_T1,1,0.119112,4
+Retained-only,RO_T3,3,0.122682,4
+Retained-only,RO_T20,20,0.104243,3

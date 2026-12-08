@@ -1,0 +1,42 @@
+{
+ "cifar10": {
+  "MTC-CFU-KD, 1 round": 6.55210870000883,
+  "MTC-CFU-KD, 3 rounds": 14.213476000004448,
+  "N1, 21 rounds": 76.0265214999963,
+  "CFU (reconstructed), 20 rounds": 106.78283129999181,
+  "Exact retraining, 100 rounds": 343.92653920000885,
+  "_prereq_frac": 0.012316336783801575,
+  "_prereq_s": 6.178185299999313,
+  "_model_bytes": 2483240
+ },
+ "cifar100": {
+  "MTC-CFU-KD, 1 round": 6.741506299993489,
+  "MTC-CFU-KD, 3 rounds": 13.170787800016114,
+  "N1, 21 rounds": 70.32643159999861,
+  "CFU (reconstructed), 20 rounds": 109.47646989999339,
+  "Exact retraining, 100 rounds": 323.4419568000012,
+  "_prereq_frac": 0.01244288953389592,
+  "_prereq_s": 6.185763599991333,
+  "_model_bytes": 2575760
+ },
+ "fmnist_full": {
+  "MTC-CFU-KD, 1 round": 6.443651100009447,
+  "MTC-CFU-KD, 3 rounds": 14.094661899987841,
+  "N1, 21 rounds": 76.64559329999611,
+  "CFU (reconstructed), 20 rounds": 111.62980119997519,
+  "Exact retraining, 100 rounds": 337.94048710001516,
+  "_prereq_frac": 0.01115496618619286,
+  "_prereq_s": 5.340419899992412,
+  "_model_bytes": 3431720
+ },
+ "emnist_full": {
+  "MTC-CFU-KD, 1 round": 10.386898900003871,
+  "MTC-CFU-KD, 3 rounds": 23.4266630000202,
+  "N1, 21 rounds": 144.82766880001873,
+  "CFU (reconstructed), 20 rounds": 194.21523549998528,
+  "Exact retraining, 100 rounds": 666.2619159999886,
+  "_prereq_frac": 0.012349846886974781,
+  "_prereq_s": 11.091909500013571,
+  "_model_bytes": 3448168
+ }
+}
