@@ -1,0 +1,9 @@
+# Figure generation only (paper/figures/make_results_figures_v2.py); versions used for the manuscript figures.
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4

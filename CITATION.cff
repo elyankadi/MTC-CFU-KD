@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below once it is published."
+title: "MTC-CFU-KD: reproducibility release"
+type: software
+version: "1.0.0-manuscript"
+authors:
+  - family-names: "Al Kadi"
+    given-names: "Elyan"
+    affiliation: "Lebanese American University"
+  - family-names: "Darwich"
+    given-names: "Aya"
+    affiliation: "Lebanese American University"
+  - family-names: "Watfa"
+    given-names: "Mohamed"
+    affiliation: "Lebanese American University"
+keywords:
+  - federated unlearning
+  - federated learning
+  - knowledge distillation
+  - data heterogeneity
+preferred-citation:
+  type: article
+  title: "MTC-CFU-KD: Efficient Memorization-Targeted Counterfactual Federated Unlearning with Knowledge Distillation under Data Heterogeneity"
+  authors:
+    - family-names: "Al Kadi"
+      given-names: "Elyan"
+    - family-names: "Darwich"
+      given-names: "Aya"
+    - family-names: "Watfa"
+      given-names: "Mohamed"
+  status: submitted

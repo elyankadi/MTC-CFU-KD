@@ -1,0 +1,55 @@
+# Data availability and preparation
+
+None of the four datasets is redistributed in this repository. All are publicly available from their original
+sources:
+
+| Dataset | Source | Used split | Classes | Input |
+|---|---|---|---|---|
+| CIFAR-10 | https://www.cs.toronto.edu/~kriz/cifar.html (Python version) | official 50,000 train / 10,000 test | 10 | 3 × 32 × 32 |
+| CIFAR-100 | same page (Python version, fine labels) | official 50,000 / 10,000 | 100 | 3 × 32 × 32 |
+| Fashion-MNIST | https://github.com/zalandoresearch/fashion-mnist (also via torchvision) | official 60,000 / 10,000 | 10 | 1 × 28 × 28 |
+| EMNIST Letters | https://www.nist.gov/itl/products-and-services/emnist-dataset (gzip archive) | official 124,800 / 20,800 | 26 (labels 1 to 26 mapped to 0 to 25) | 1 × 28 × 28, transposed to upright |
+
+## Preparation commands
+
+These are the commands used to produce the prepared files; they were not re-executed during the release validation.
+
+| Data | Command | Location the code expects |
+|---|---|---|
+| CIFAR-10 | Extract `cifar-10-python.tar.gz` | `data/cifar-10-batches-py`, inside the directory named `VALIDATED_REPO` in `rc1/integrity.py` (an absolute path of the original workstation, see below) |
+| CIFAR-100 | `python -m n1.v3_prepare <raw_root> <out_root>` | `<out_root>/cifar100-batches-py`; also writes `n1/v3_data_lock.json` |
+| Fashion-MNIST (full, native) | `python -m n2.data_prep fmnist_full <raw_dir> <out_dir>` | written to `<out_dir>`; recorded in `n2/data_lock.json` |
+| EMNIST Letters (full, native) | `python -m n2.data_prep emnist_full <raw_dir> <out_dir>` | written to `<out_dir>`; recorded in `n2/data_lock.json` |
+
+`raw_root` and `raw_dir` hold the downloaded archives in the torchvision layout.
+
+## Hashes and dataset directories
+
+- **Hash checks:** `n2/data_lock.json` and `n1/v3_data_lock.json` record the SHA-256 of every raw archive and every
+  prepared file. The code verifies these hashes before training and refuses to run on different data.
+- **Redacted `dir` fields:** in this release, the `dir` field of each dataset is shown with the workstation's home
+  directory replaced by `<USER_HOME>`. Set each `dir` to the location of your prepared files before running a
+  configuration. `release_manifest.json` lists the SHA-256 of the original lock files.
+
+## Absolute paths in the code
+
+Three code files contain absolute paths of the original workstation:
+
+- `rc1/integrity.py`: `VALIDATED_REPO`, the location of CIFAR-10;
+- `n1/stage2.py`: development log and sealed-run directories;
+- `n1/mtc_eval.py`: a development trajectory directory.
+
+Two of these files belong to the frozen file set, so they are released unchanged in order to keep the recorded
+hashes valid. Only `VALIDATED_REPO` matters for rerunning confirmatory configurations. Set it locally, or recreate
+that directory layout. The other paths are used only by development entry points that are not part of the
+confirmatory study.
+
+## Partitions
+
+- **Released manifests:** the Dirichlet partitions of all 44 confirmatory configurations and of the development
+  configurations 805 to 810 are released in `n2/partitions/`, with SHA-256 in `n2/partition_lock.json`.
+- **What each manifest gives:** the training and held-out indices of every client and the departing client.
+- **When they were made:** they were generated and locked after the freeze (commit `ba87ed3` of the development
+  repository, which changed no frozen file).
+- **Timing benchmark:** the CIFAR-10 development configuration (seed 434) comes from the earlier N1 evaluation pool,
+  and its manifest is not part of this release.
