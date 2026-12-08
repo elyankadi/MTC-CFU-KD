@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "AB_NOSEL_r10",
+  "code": {
+    "git_commit": "00fe0b8458ce2efebdbf75a94dd40610c85207d1",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "AB_NOSEL_r10.pt",
+  "file_sha256": "647ee3f6284f5eebfe602bca96b956430e9ec0b9544fce6d31f47dc3cc407079",
+  "manifest_sha256": "0a3929b4ef8c365a3dbd78763e213cc6defdc550375a38f733e73a215c009839",
+  "seed": 437,
+  "weights_sha256": "d935d335557aee0d03c0d761f29df0bf0895b6a474cf55fc0b2bf3225dd06163"
+}

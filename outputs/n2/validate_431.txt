@@ -1,0 +1,19 @@
+N2 PILOT STOPPED: StoreError: <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s431_2026-12-04T150901Z\variants.json exists; RC-1 never overwrites a file
+Traceback (most recent call last):
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 258, in <module>
+    main()
+    ~~~~^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 253, in main
+    print("done", r.main(names))
+                  ~~~~~~^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 234, in main
+    store.write_json(run_dir / "variants.json", out)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\rc1\store.py", line 61, in write_json
+    _atomic_write_bytes(path, data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\rc1\store.py", line 47, in _atomic_write_bytes
+    raise StoreError(f"{path} exists; RC-1 never overwrites a file")
+rc1.store.StoreError: <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s431_2026-12-04T150901Z\variants.json exists; RC-1 never overwrites a file
+
+EXIT 3

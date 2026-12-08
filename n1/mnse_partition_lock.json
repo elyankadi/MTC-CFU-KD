@@ -1,0 +1,27 @@
+{
+  "kind": "n1_mnse_partition_lock",
+  "manifests": {
+    "406": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-25T17:48:16Z",
+      "file_sha256": "ca8d6fcef8a4876f91172b0570789dfbbb356811de25e374d790a4d90bef760e",
+      "leaver": "2",
+      "leaver_num_train": 7317,
+      "manifest_sha256": "34bae20b47abbc0b4d359f954ac23e43647437ac1f93002b94e32e61ccd23871",
+      "p_u": 0.1626,
+      "path": "n1/partitions_mnse/cifar10_alpha0.5_seed406.json"
+    },
+    "407": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-25T17:48:16Z",
+      "file_sha256": "453178d48bbad6748f8e4a32a71e3f323cd37d96e7f652a90acddfe9ea94d92e",
+      "leaver": "7",
+      "leaver_num_train": 6928,
+      "manifest_sha256": "a059fd3a1bb3bd6bfbdb86a561409cdae33cc0b0057f8ca935c2fc73b4e4af2e",
+      "p_u": 0.15396239832881461,
+      "path": "n1/partitions_mnse/cifar10_alpha1.0_seed407.json"
+    }
+  },
+  "registry_sha256": "ced67f36e7a2633322369e462d6f7c15e9dc6bc52af0eeb5a257f99555d5ddec",
+  "schema": 1
+}

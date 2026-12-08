@@ -1,0 +1,14 @@
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s444_2026-12-05T161228Z
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s446_2026-12-05T162039Z
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s448_2026-12-05T162849Z
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done outputs\n2\cfu_s437_2026-12-05T163650Z
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done outputs\n2\cfu_s438_2026-12-05T175718Z

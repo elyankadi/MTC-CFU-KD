@@ -1,0 +1,108 @@
+2026-12-04T17:06:21Z START -m n2.cfu_variants 431
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+N2 CFU STOPPED: CalibrationError: head moved 152.49796556718908 > bound 25.0: implementation error
+Traceback (most recent call last):
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\cfu_variants.py", line 175, in <module>
+    run(s, sys.argv[2:] or list(ARMS))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\cfu_variants.py", line 142, in run
+    res, dt = r.item(f"CFU_{a}", lambda: tj.cfu_trajectory(
+              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        r.st["M0"], pilot.T_L, 20, tj.make_refs(r.st["M0"], f"n2/cfu/s{s}/M0", r.m, r.dev), r.train, r.m, cfg,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        r.fed_cfg, r.dev))
+        ^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 115, in item
+    r = fn()
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\cfu_variants.py", line 142, in <lambda>
+    res, dt = r.item(f"CFU_{a}", lambda: tj.cfu_trajectory(
+                                         ~~~~~~~~~~~~~~~~~^
+        r.st["M0"], pilot.T_L, 20, tj.make_refs(r.st["M0"], f"n2/cfu/s{s}/M0", r.m, r.dev), r.train, r.m, cfg,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        r.fed_cfg, r.dev))
+        ^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\rc1\trajectories.py", line 244, in cfu_trajectory
+    out = cr.cfu_round(state, t, t_l, refs, dataset, manifest, cfg, fed_cfg,
+                       device=device, expected_prev_sha256=prev_sha)
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\src\cfu_round.py", line 304, in cfu_round
+    state_post, cal_stats = calibrate_head(state_pre, pair, prior, cfg, seed, t, device=dev,
+                            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           expected_pre_sha256=pre_sha)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py", line 283, in calibrate_head
+    raise CalibrationError(f"head moved {delta} > bound {bound}: implementation error")
+src.calibrate.CalibrationError: head moved 152.49796556718908 > bound 25.0: implementation error
+
+2026-12-04T17:14:00Z EXIT 3 -m n2.cfu_variants 431
+2026-12-04T17:14:00Z START -m n2.cfu_variants 436
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+2026-12-04T17:14:38Z EXIT 127 -m n2.cfu_variants 436
+2026-12-04T17:14:38Z START -m n2.cfu_variants 441
+2026-12-04T17:15:20Z RELAUNCH after cX fix (commit c28988f); the 17:06 cfu 431 run (EXIT 3) and the killed 436/441 runs are superseded
+2026-12-04T17:15:26Z START -m n2.cfu_variants 431
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done outputs\n2\cfu_s431_2026-12-04T171531Z
+2026-12-04T17:38:46Z EXIT 0 -m n2.cfu_variants 431
+2026-12-04T17:38:46Z START -m n2.cfu_variants 436
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done outputs\n2\cfu_s436_2026-12-04T173850Z
+2026-12-04T18:03:09Z EXIT 0 -m n2.cfu_variants 436
+2026-12-04T18:03:09Z START -m n2.cfu_variants 441
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done outputs\n2\cfu_s441_2026-12-04T180314Z
+2026-12-04T18:31:12Z EXIT 0 -m n2.cfu_variants 441
+2026-12-04T18:31:12Z START -m n2.cell run fmnist_full 805 R1 R1_K800 R2_SPLIT R2_DOUBLE R2_REPLAN R2_LATE R3_SPLIT DC PKD SRAND
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\cell_fmnist_full_s805_2026-12-04T183117Z 3473 GPU-s
+_laneB.sh + queue_laneC.sh (logs queue_log_B/C.txt). Clean timing benchmark to follow when all lanes finish.
+2026-12-04T19:29:15Z EXIT 0 -m n2.cell run fmnist_full 805 R1 R1_K800 R2_SPLIT R2_DOUBLE R2_REPLAN R2_LATE R3_SPLIT DC PKD SRAND
+2026-12-04T19:29:15Z START -m n2.cell run emnist_full 807 R1 R1_K800 R2_SPLIT R2_DOUBLE R2_REPLAN R2_LATE R3_SPLIT DC PKD SRAND
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\cell_emnist_full_s807_2026-12-04T192920Z 14832 GPU-s
+
+2026-12-04T23:11:32Z [E] EXIT 0 -m n2.p3_ro_traj c10 434
+2026-12-04T23:11:32Z [E] START -m n2.p3_ro_traj c10 435
+2026-12-04T23:17:16Z [E] EXIT 0 -m n2.p3_ro_traj c10 435
+2026-12-04T23:17:16Z [E] START -m n2.p3_ro_traj c10 439
+2026-12-04T23:23:10Z [E] EXIT 0 -m n2.p3_ro_traj c10 439
+2026-12-04T23:23:10Z [E] START -m n2.p3_ro_traj c10 440
+2026-12-04T23:29:10Z [E] EXIT 0 -m n2.p3_ro_traj c10 440
+2026-12-04T23:29:10Z [E] START -m n2.p3_ro_traj c10 444
+2026-12-04T23:34:59Z [E] EXIT 0 -m n2.p3_ro_traj c10 444
+2026-12-04T23:34:59Z [E] START -m n2.p3_ro_traj c10 445
+2026-12-04T23:40:48Z [E] EXIT 0 -m n2.p3_ro_traj c10 445
+2026-12-04T23:40:48Z [E] START -m n2.p3_ro_traj c10 446
+2026-12-04T23:46:33Z [E] EXIT 0 -m n2.p3_ro_traj c10 446
+2026-12-04T23:46:34Z [E] START -m n2.p3_ro_traj c10 447
+2026-12-04T23:52:33Z [E] EXIT 0 -m n2.p3_ro_traj c10 447
+2026-12-04T23:52:33Z [E] START -m n2.p3_ro_traj c10 448
+2026-12-04T23:58:18Z [E] EXIT 0 -m n2.p3_ro_traj c10 448
+2026-12-04T23:58:18Z [E] START -m n2.p3_ro_traj cell outputs/n2/cell_fmnist_full_s805_2026-12-04T183117Z
+2026-12-05T00:02:16Z [F] START -m n2.phase3 c10 434 PKD_SRAND
+2026-12-05T00:04:19Z [E] EXIT 0 -m n2.p3_ro_traj cell outputs/n2/cell_fmnist_full_s805_2026-12-04T183117Z
+2026-12-05T00:04:19Z [E] START -m n2.p3_ro_traj cell outputs/n2/cell_emnist_full_s807_2026-12-04T192920Z
+2026-12-05T00:10:19Z [F] EXIT 0 -m n2.phase3 c10 434 PKD_SRAND
+2026-12-05T00:10:19Z [F] START -m n2.phase3 c10 435 PKD_SRAND
+2026-12-05T00:10:50Z [A2] EXIT 0 -m n2.cell run fmnist_full 806 R1 R1_K800 R2_SPLIT R2_DOUBLE R2_REPLAN R2_LATE R3_SPLIT DC PKD SRAND
+2026-12-05T00:10:50Z [A2] START -m n2.cfu_variants 432
+2026-12-05T00:16:55Z [E] EXIT 0 -m n2.p3_ro_traj cell outputs/n2/cell_emnist_full_s807_2026-12-04T192920Z
+2026-12-05T00:16:56Z [E] START -m n2.p3_ro_traj cell outputs/n2/cell_fmnist_full_s806_2026-12-04T214046Z
+2026-12-05T00:18:29Z [F] EXIT 0 -m n2.phase3 c10 435 PKD_SRAND
+2026-12-05T00:18:29Z [F] START -m n2.phase3 c10 439 PKD_SRAND
+2026-12-05T00:23:16Z [E] EXIT 0 -m n2.p3_ro_traj cell outputs/n2/cell_fmnist_full_s806_2026-12-04T214046Z
+2026-12-05T00:25:54Z [F] EXIT 0 -m n2.phase3 c10 439 PKD_SRAND
+2026-12-05T00:25:54Z [F] START -m n2.phase3 c10 440 PKD_SRAND

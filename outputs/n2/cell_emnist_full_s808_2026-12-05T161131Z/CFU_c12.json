@@ -1,0 +1,8 @@
+{
+  "arm": "CFU_c12",
+  "dataset": "emnist_full",
+  "file": "CFU_c12.pt",
+  "file_sha256": "59b367be61e34e1e6b8f47693fac991ce495e57554d999595f6c99bf9305eb40",
+  "seed": 808,
+  "weights_sha256": "2761c40983fd225d812595396d8b32a3a53c13746e52b3841d2f29ccc4e4b76c"
+}

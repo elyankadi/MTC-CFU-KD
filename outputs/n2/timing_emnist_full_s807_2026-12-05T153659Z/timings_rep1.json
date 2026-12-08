@@ -1,0 +1,274 @@
+{
+  "CFU_c01_s": 179.30422499999986,
+  "RO_s": 126.30603059999703,
+  "arms": {
+    "DC": {
+      "components": {
+        "leaver": 2.071798899996793,
+        "plan": 0.22491370000352617,
+        "recovery": 0.0,
+        "uploads": 7.020504100000835
+      },
+      "k": [
+        2559
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.422614000002795
+    },
+    "DMP": {
+      "components": {
+        "leaver": 2.1747022999988985,
+        "plan": 0.29122990000178106,
+        "recovery": 0.0,
+        "uploads": 6.901663100004953
+      },
+      "k": [
+        1370
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.476863799995044
+    },
+    "DMP_FL": {
+      "components": {
+        "leaver": 2.0417033999983687,
+        "plan": 0.2877119999975548,
+        "recovery": 0.0,
+        "uploads": 7.017658200005826
+      },
+      "k": [
+        1370
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.455299900000682
+    },
+    "FL": {
+      "components": {
+        "leaver": 2.108211899998423,
+        "plan": 0.07651170000463026,
+        "recovery": 0.0,
+        "uploads": 7.255073700005596
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.542701699996542
+    },
+    "NOPRES": {
+      "components": {
+        "leaver": 1.2311447000029148,
+        "plan": 0.07223599999997532,
+        "recovery": 0.0,
+        "uploads": 7.065592900005868
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 8.473854600000777
+    },
+    "NOPRES_DMP": {
+      "components": {
+        "leaver": 1.1637664000008954,
+        "plan": 0.2912586000020383,
+        "recovery": 0.0,
+        "uploads": 6.985757899994496
+      },
+      "k": [
+        1370
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 8.540890900003433
+    },
+    "PKD": {
+      "components": {
+        "leaver": 2.2043286000043736,
+        "plan": 0.07772729999851435,
+        "recovery": 0.0,
+        "uploads": 7.055166799997096
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.520649400001275
+    },
+    "PKD_DMP": {
+      "components": {
+        "leaver": 2.1006869999982882,
+        "plan": 0.29228600000351435,
+        "recovery": 0.0,
+        "uploads": 7.169119999998657
+      },
+      "k": [
+        1370
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.742849499998556
+    },
+    "PKD_DMP_FL": {
+      "components": {
+        "leaver": 2.185443700000178,
+        "plan": 0.29125940000085393,
+        "recovery": 0.0,
+        "uploads": 7.229180199996335
+      },
+      "k": [
+        1370
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.886303999999654
+    },
+    "PKD_FL": {
+      "components": {
+        "leaver": 2.118694199998572,
+        "plan": 0.07289070000115316,
+        "recovery": 0.0,
+        "uploads": 7.059819300004165
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.449439999996684
+    },
+    "PKD_SRAND": {
+      "components": {
+        "leaver": 2.1018828000014764,
+        "plan": 0.14062510000076145,
+        "recovery": 0.0,
+        "uploads": 7.1134126000033575
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.537631300001522
+    },
+    "R1": {
+      "components": {
+        "leaver": 2.0796539999937522,
+        "plan": 0.07156660000327975,
+        "recovery": 0.0,
+        "uploads": 7.023482700002205
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.285845700003847
+    },
+    "R1_K800": {
+      "components": {
+        "leaver": 4.092335600005754,
+        "plan": 0.07220899999811081,
+        "recovery": 0.0,
+        "uploads": 7.003293299996585
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        800
+      ],
+      "wall_s": 11.280792899997323
+    },
+    "R2_DOUBLE": {
+      "components": {
+        "leaver": 4.2333562999920105,
+        "plan": 0.1432496000052197,
+        "recovery": 0.0,
+        "uploads": 13.817579000009573
+      },
+      "k": [
+        180,
+        180
+      ],
+      "last_leaver_round": 2,
+      "leaver_rounds": 2,
+      "steps": [
+        400,
+        400
+      ],
+      "wall_s": 18.32363649999752
+    },
+    "SRAND": {
+      "components": {
+        "leaver": 2.118904900002235,
+        "plan": 0.13477509999938775,
+        "recovery": 0.0,
+        "uploads": 7.193081299999903
+      },
+      "k": [
+        180
+      ],
+      "last_leaver_round": 1,
+      "leaver_rounds": 1,
+      "steps": [
+        400
+      ],
+      "wall_s": 9.566785600000003
+    }
+  },
+  "gpu_apps": [
+    "22164, <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
+  "prerequest": {
+    "M0_train_est_s": 800.6571700003406,
+    "fedavg_round_s": 8.006571700003406,
+    "history_all_clients_s": 11.088052099999913,
+    "history_bytes_all_clients": 898568,
+    "history_fraction_of_M0": 0.013848688946350406,
+    "n_train_all_clients": 112321
+  }
+}

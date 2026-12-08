@@ -11,6 +11,16 @@ python tools/verify_release.py
 This checks the frozen hashes and the module imports, and recomputes all statistics and manuscript numbers from the
 44 released per-configuration result files. Expected output: seven `[PASS]` lines.
 
+## Level 1b: verify the prototype and development summaries (validated for release v1.1.0)
+
+```
+python tools/verify_prestudy.py
+```
+
+Reruns the X100 statistics, the development phase-3 analysis, the development sensitivity tables and the CFU
+calibration study on the released raw outputs, and compares each with the released summary. The phase-3 timing
+columns are excluded, because they pool all timing runs present (see the script's docstring).
+
 ## Level 2: regenerate the analysis, tables and figures (validated for this release)
 
 ```

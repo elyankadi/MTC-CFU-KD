@@ -1,0 +1,9 @@
+{
+  "alpha": 1.0,
+  "arm": "B_FEDCARE",
+  "file": "B_FEDCARE.pt",
+  "file_sha256": "dc0d4957cb911b35f5a610cac2c68ad7f393613f36d60bff1b9a03dd4b8d2c59",
+  "manifest_sha256": "4ee5fdc29f4b245108b2e84989aab3b25a21e5dd0ee7216cd18d8b1b1e3e2af1",
+  "seed": 426,
+  "weights_sha256": "472246bf519743ce1772836746e8b1f8d629e9221b7ecdefb84b0a512e5b2c33"
+}

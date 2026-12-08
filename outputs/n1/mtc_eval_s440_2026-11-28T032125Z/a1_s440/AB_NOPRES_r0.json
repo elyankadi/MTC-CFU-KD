@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "AB_NOPRES_r0",
+  "code": {
+    "git_commit": "00fe0b8458ce2efebdbf75a94dd40610c85207d1",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "AB_NOPRES_r0.pt",
+  "file_sha256": "78aa8c29ac2190855be7a488be70cfac297f0826aa9f9c8f5bcb8a3cd0ad4146",
+  "manifest_sha256": "b94caf898cf666ffc3787d631466dcc3422ce55771881491d58eb036e4af22f7",
+  "seed": 440,
+  "weights_sha256": "b6e2ff6f7adf8ce4795bf7791c494628846b1c98261b631fc3fd22b141646530"
+}

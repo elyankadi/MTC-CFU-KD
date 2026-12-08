@@ -1,0 +1,12 @@
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s434_2026-12-04T230555Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s435_2026-12-04T231137Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s439_2026-12-04T231721Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s440_2026-12-04T232317Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s444_2026-12-04T232914Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s445_2026-12-04T233503Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s446_2026-12-04T234052Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s447_2026-12-04T234638Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_cifar10_s448_2026-12-04T235238Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_fmnist_full_s805_2026-12-04T235823Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_emnist_full_s807_2026-12-05T000425Z matches stored RO at 20: True
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3ro_fmnist_full_s806_2026-12-05T001700Z matches stored RO at 20: True

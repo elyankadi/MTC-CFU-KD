@@ -1,0 +1,81 @@
+{
+  "arm": "PLAIN",
+  "config": {
+    "bounded": true,
+    "class_reweight": true,
+    "direction": "orth",
+    "eta_c": 0.05,
+    "gate": false,
+    "guard": 0.02,
+    "halvings": 2,
+    "k_max": 3,
+    "n_boot": 200,
+    "restore": false,
+    "s": 0.1,
+    "z": 2.0
+  },
+  "kind": "mcgr",
+  "rounds": [
+    {
+      "round": 101
+    },
+    {
+      "round": 102
+    },
+    {
+      "round": 103
+    },
+    {
+      "round": 104
+    },
+    {
+      "round": 105
+    },
+    {
+      "round": 106
+    },
+    {
+      "round": 107
+    },
+    {
+      "round": 108
+    },
+    {
+      "round": 109
+    },
+    {
+      "round": 110
+    },
+    {
+      "round": 111
+    },
+    {
+      "round": 112
+    },
+    {
+      "round": 113
+    },
+    {
+      "round": 114
+    },
+    {
+      "round": 115
+    },
+    {
+      "round": 116
+    },
+    {
+      "round": 117
+    },
+    {
+      "round": 118
+    },
+    {
+      "round": 119
+    },
+    {
+      "round": 120
+    }
+  ],
+  "start": "PGA_r0"
+}

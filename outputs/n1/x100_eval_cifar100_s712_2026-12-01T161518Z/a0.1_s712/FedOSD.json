@@ -1,0 +1,15 @@
+{
+  "alpha": 0.1,
+  "arm": "FedOSD",
+  "code": {
+    "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "FedOSD.pt",
+  "file_sha256": "7281658c47217b89342ec7bedcbafca8bba3155d7b62b99b97d73c6c3cda4932",
+  "manifest_sha256": "30a5e1a2d0f846341ce22ea0b4a3199c8838c911c8300b66a3de64534c0f2e85",
+  "seed": 712,
+  "weights_sha256": "7a04d1eddeea5705948f48db9b96a70710a149e6d74d4fdd316e8c5b1261f10f"
+}

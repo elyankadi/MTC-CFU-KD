@@ -1,0 +1,15 @@
+{
+  "alpha": 0.5,
+  "arm": "AB_DILUTED_r10",
+  "code": {
+    "git_commit": "00fe0b8458ce2efebdbf75a94dd40610c85207d1",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "AB_DILUTED_r10.pt",
+  "file_sha256": "302d8f3b2bba6a8a628b42f4f83aa3006fd3fc3b55c2b6618760447b5662fd27",
+  "manifest_sha256": "39baca6df86a354c461973974a07926ced7dbb08af8338b93812203d99722f3c",
+  "seed": 431,
+  "weights_sha256": "d922af93dd076493218612736891a7090b8f44dd5f0f8ffa65980b3eb9b93e34"
+}

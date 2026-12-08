@@ -1,0 +1,15 @@
+Method,Seed,Dataset,α,Metric,Value,Replicate mean,τ,Shortfall
+MTC-CFU-KD,813,CIFAR-10,0.1,class-matched retained held-out,0.4685,0.5291,0.0298,0.0308
+MTC-CFU-KD,814,CIFAR-10,0.1,class-matched retained held-out,0.6176,0.6583,0.0298,0.0110
+MTC-CFU-KD,835,Fashion-MNIST,0.05,class-matched retained held-out,0.5963,0.6904,0.0860,0.0080
+MTC-CFU-KD,835,Fashion-MNIST,0.05,departing held-out,0.5205,0.6511,0.0582,0.0724
+MTC-CFU-KD,836,Fashion-MNIST,0.05,test (hard),0.7868,0.8113,0.0185,0.0060
+MTC-CFU-KD,836,Fashion-MNIST,0.05,class-matched retained held-out,0.5381,0.8323,0.0860,0.2082
+MTC-CFU-KD,836,Fashion-MNIST,0.05,departing held-out,0.7025,0.8576,0.0582,0.0969
+MTC-CFU-KD,836,Fashion-MNIST,0.05,typical examples,0.7430,0.8969,0.0760,0.0779
+MTC-CFU-KD,847,EMNIST Letters,0.1,class-matched retained held-out,0.9092,0.9414,0.0171,0.0151
+MTC-CFU-KD,848,EMNIST Letters,0.1,retained held-out (hard),0.9270,0.9329,0.0029,0.0030
+MTC-CFU-KD,849,EMNIST Letters,0.1,retained held-out (hard),0.9268,0.9312,0.0029,0.0015
+MTC-CFU-KD,849,EMNIST Letters,0.1,test (hard),0.9275,0.9321,0.0038,0.0008
+N1,812,CIFAR-10,0.1,class-matched retained held-out,0.7415,0.7733,0.0298,0.0020
+N1,837,Fashion-MNIST,0.05,class-matched retained held-out,0.7778,0.8790,0.0860,0.0152

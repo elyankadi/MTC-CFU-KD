@@ -1,0 +1,73 @@
+{
+  "alpha": 0.1,
+  "base_cfu_config": {
+    "cfu_config_sha256": "77df0d8d7315b2c51f58f05ebd5fa6f69ab1753fea5703586a9fad220da24326",
+    "cfu_recipe_sha256": "9d96ee0a86615956ef15c59730df975226f863f4751229f47f25b01dd2ddc82a",
+    "file_sha256": "a3b8fd327c31d4081a3153d19d93329ee7da181677f42072758577631943646f",
+    "path": "configs/cfu_dev.json"
+  },
+  "block": "B",
+  "budget": {
+    "block_cap_s": 9900.0,
+    "block_projection_s": 9170.0,
+    "earlier_stage2_runs_s": 4688.401696199842,
+    "total_cap_s": 27000.0
+  },
+  "cfu_config": {
+    "calibration.gamma": 0.2,
+    "calibration.lr": 0.001,
+    "calibration.steps": 50,
+    "cfu_config_sha256": "b164237619358cdcab766109e6608dd3d594929ecab88aacbf662161bdd9dc28",
+    "cfu_recipe_sha256": "2d88850f9f3999d64b1926e7b23cd2dc48a01cb4635f3d2f44023d325378bf59",
+    "config_name": "rc1_c01",
+    "generator.steps": 200
+  },
+  "gpu": "NVIDIA RTX A4500",
+  "n1_registry_sha256": "4f4f1d635febf0c6a0c830c84d48dbd6d877444ace21f2803129b7ec83855e60",
+  "preflight": {
+    "authorization": {
+      "authorized_by": "Elyan Al Kadi (project lead), explicit approval in session",
+      "authorized_on": "2026-11-24",
+      "block": "B",
+      "file": "<USER_HOME>/Desktop/FU-WATFA-n1/n1/authorizations/stage2_B.json",
+      "note": "Block B (alpha 0.1, seeds 421-425, 2.75 GPU-h block cap), frozen kappa* = 2 from Block A. Block C is authorized separately and only if Block B completes with all integrity checks passing. Preregistration unchanged; Stage 3 seeds 441-460 stay reserved.",
+      "prereg_sha256": "567902f1e0cb7925dea70f0fe07cebef74c454e586e6f126eab44c8d1791cb22",
+      "schema": 1,
+      "sha256": "009df22b840918643e00c804cbc3414250c4825dc60b524f32f8226638e18e89",
+      "stage": "N1-stage2"
+    },
+    "checks": {
+      "data": "{'data_batch_1': 'c99cafc152244af753f735de768cd75f', 'data_batch_2': 'd4bba439e000b95fd0a9bffe97cbabec', 'data_batch_3': '54ebc095f3ab1f0389bbae665268c751', 'data_batch_4': '634d18415352ddfa80567beed471001a', 'data_batch_5': '482c414d41f54cd18b22e5b47cb7c3cb', 'test_batch': '40351d587109b95175f43aff81a1287e', 'batches.meta': '5ff9c542aee3614f3951f8cda6e48888'}",
+      "free_gb": 897.5,
+      "gpu": {
+        "gpu": "NVIDIA RTX A4500",
+        "memory_used_mib": 758
+      },
+      "reboot": {
+        "checked": true
+      }
+    },
+    "code": {
+      "git_commit": "a3c7a1bc368a1ad547e93d744efd5320bf5a63b4",
+      "git_dirty": false,
+      "snapshot_scope": "src/**/*.py + configs/*.json",
+      "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+    },
+    "order": {
+      "A": "stage2_A_2026-11-24T115820Z",
+      "kappa_selection_sha256": "7ae25e5520d7a3a0fae75338b345b5639c54aa4eeae8c2ca22e288ad018cd997",
+      "kappa_star": 2.0
+    },
+    "prereg_sha256": "567902f1e0cb7925dea70f0fe07cebef74c454e586e6f126eab44c8d1791cb22"
+  },
+  "seeds": [
+    421,
+    422,
+    423,
+    424,
+    425
+  ],
+  "stage": "N1-stage2",
+  "started_utc": "2026-11-24T14:46:17Z",
+  "torch": "2.10.0+cu128"
+}

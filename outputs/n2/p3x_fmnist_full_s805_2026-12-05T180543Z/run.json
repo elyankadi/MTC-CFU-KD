@@ -1,0 +1,69 @@
+{
+  "arms": {
+    "NOPRES": {
+      "beta": 1.0,
+      "name": "NOPRES",
+      "note": "ablation: no preservation term (forget term only)",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "none",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "NOPRES_DMP": {
+      "beta": 1.0,
+      "name": "NOPRES_DMP",
+      "note": "ablation: no preservation, damped estimator",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "none",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "PKD_SRAND": {
+      "beta": 1.0,
+      "name": "PKD_SRAND",
+      "note": "ablation: random selection under KD preservation",
+      "plans": [
+        "random"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "code": {
+    "git_commit": "e680d19d348bf157621eb47737e7b9cfec9716dc",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "fmnist_full",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.05,
+    "dataset": "fmnist_full",
+    "manifest_sha256": "deeb381809fdb4035e100ed51ccfe6137c9543a42ae0f42c4c2d84c6a8872d81",
+    "path": "n2/partitions/fmnist_full_alpha0.05_seed805.json"
+  },
+  "seed": 805,
+  "source": "outputs/n2/cell_fmnist_full_s805_2026-12-04T183117Z",
+  "started_utc": "2026-12-05T18:05:43Z"
+}

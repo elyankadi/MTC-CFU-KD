@@ -1,0 +1,53 @@
+{
+  "rounds_log": [
+    {
+      "acc_D": 0.46646717127266324,
+      "acc_V": 0.42630744849445323,
+      "k_hat": 228,
+      "k_raw": 228.14738510301103,
+      "loss_first": 3.0653507709503174,
+      "loss_last": 0.028425810858607292,
+      "n_selected": 228,
+      "plan": "m0",
+      "plan_s": 0.04518470005132258,
+      "selected_sha": "d12563f46bec40351591edfdb0a538fede3417bde56082b37bb2be1d046ef49d",
+      "skipped": false,
+      "steps": 800,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 8.858054100070149,
+    "peak_gpu_gb": 0.471801344,
+    "plan": 0.04518470005132258,
+    "recovery": 52.684492599917576,
+    "uploads": 0.0
+  },
+  "state_sha256": {
+    "1": "b0d457134f3ff11d2fe5983c23778161d41d9e434def3d99a7f2ce8b583278c6",
+    "2": "fe76673e34b5dd3680bf0d7810fd1cb100f9c6cbb9c5a8f81f600b16768ea7cb",
+    "3": "bb1c7c96c70b09bbfee899cbc073b9d1cd10701af809e32ae861deba47f223b4",
+    "6": "8b94b60ebddd48a54410ed408d658ef0630e7b0ebd1a2028d0b173063f1f5313",
+    "11": "8b49ff592ff4db927c3742647b1e492c4b7c7477d6bd357bd782517b31689af3",
+    "16": "a893a3bb868e094b76bc81373a64734d650acd891a1bc261bf6ef84223b9b224",
+    "21": "99eea5a216e5a4f83a020f2071f8f42871db07fd7bb042b664f69fb3933294e9"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "R1_K800",
+    "note": "1 round, doubled local steps (compute control for R2_DOUBLE)",
+    "plans": [
+      "m0"
+    ],
+    "preserve": "ce",
+    "rounds": [
+      1
+    ],
+    "steps": [
+      800
+    ],
+    "total": 21
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alpha": 0.5,
+  "arm": "ORIG_s402_M0m",
+  "code": {
+    "git_commit": "c6361f0adb904b6a5bc33cb4b38041a904aece94",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "ORIG_s402_M0m.pt",
+  "file_sha256": "a75a713d0f3dd3629f29f2df6be0170f564897248ff1698dc5e06ebe458ff061",
+  "global_round": 100,
+  "manifest_sha256": "c7d3b905d62e315cfa4d995f33b11ec1ffa0a08cb2edb313f403cb3448e63286",
+  "seed": 402,
+  "weights_sha256": "c95a14f7bd9b6d2e9157e6105ebf4beb84695fba905300e081ed9ebc21816bcb"
+}

@@ -1,0 +1,42 @@
+{
+  "base_cfu_config": {
+    "cfu_config_sha256": "77df0d8d7315b2c51f58f05ebd5fa6f69ab1753fea5703586a9fad220da24326",
+    "cfu_recipe_sha256": "9d96ee0a86615956ef15c59730df975226f863f4751229f47f25b01dd2ddc82a",
+    "file_sha256": "a3b8fd327c31d4081a3153d19d93329ee7da181677f42072758577631943646f",
+    "path": "configs/cfu_dev.json"
+  },
+  "budget_s": 1800.0,
+  "cell": "c01",
+  "cfu_config": {
+    "calibration.gamma": 0.2,
+    "calibration.lr": 0.001,
+    "calibration.steps": 50,
+    "cfu_config_sha256": "b164237619358cdcab766109e6608dd3d594929ecab88aacbf662161bdd9dc28",
+    "cfu_recipe_sha256": "2d88850f9f3999d64b1926e7b23cd2dc48a01cb4635f3d2f44023d325378bf59",
+    "config_name": "rc1_c01",
+    "generator.steps": 200
+  },
+  "code": {
+    "git_commit": "bcaec67c17bd685786f7a4335f5650867d5a54ae",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "gpu": "NVIDIA RTX A4500",
+  "prereg_sha256": "dc1b9ad09c16919d0d444c8ee47abf033c51eefee889da2eb8f9b84b10664bc6",
+  "sealed_S_dir": "<USER_HOME>\\Desktop\\FU-WATFA-rc1\\outputs\\rc1\\runs\\S_2026-11-20T214408Z",
+  "seeds": [
+    401,
+    402,
+    403,
+    404,
+    405
+  ],
+  "stage": "N1-stage1",
+  "started_utc": "2026-11-23T14:55:40Z",
+  "t_forget": 10,
+  "t_l": 100,
+  "t_recover": 10,
+  "t_u": 20,
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "AB_FINALLOSS_r0",
+  "code": {
+    "git_commit": "00fe0b8458ce2efebdbf75a94dd40610c85207d1",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "AB_FINALLOSS_r0.pt",
+  "file_sha256": "f4d916ec1c170c88551a09768daf738e82e2e92867c72b34725d0ef2ee564517",
+  "manifest_sha256": "755f47903a7a4e114833f6e8da8fd16b642e4096a8ddd8705e749f1a924824ed",
+  "seed": 436,
+  "weights_sha256": "ea5dc4fc7d05a20d7be7505cc839f72e4fd29a648259e49474eebad0279d1e55"
+}

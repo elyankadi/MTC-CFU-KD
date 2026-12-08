@@ -1,0 +1,15 @@
+{
+  "alpha": 0.1,
+  "arm": "MTC_r5",
+  "code": {
+    "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "MTC_r5.pt",
+  "file_sha256": "c55ebc286f929026ed237b6bea4251c9ddac87c4032337931bf977184e26805f",
+  "manifest_sha256": "1d5e03eb0361a60f26b280f9aecd83f3c3112d4e3a1d8c2cbe2a4374390fb72c",
+  "seed": 717,
+  "weights_sha256": "3bb5905ffd94f730659a5eeda9ad3773ef788827e59ee680808f16a14c553fb7"
+}

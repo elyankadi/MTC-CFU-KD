@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "ALL": {
+      "cell": "c12",
+      "epochs": 5,
+      "label_prior": true,
+      "reinit_pre": true
+    },
+    "E5": {
+      "cell": "c12",
+      "epochs": 5
+    },
+    "LP": {
+      "cell": "c12",
+      "label_prior": true
+    },
+    "RI": {
+      "cell": "c12",
+      "reinit_pre": true
+    },
+    "c01": {
+      "cell": "c01"
+    },
+    "c10": {
+      "cell": "c10"
+    },
+    "c12": {
+      "cell": "c12"
+    },
+    "cX": {
+      "cal_lr": 0.1,
+      "cell": "c12"
+    }
+  },
+  "code": {
+    "git_commit": "e680d19d348bf157621eb47737e7b9cfec9716dc",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "seed": 442,
+  "source_cell": "outputs/n1/val_eval_s442_2026-11-28T194455Z/a0.1_s442",
+  "started_utc": "2026-12-05T17:27:51Z"
+}

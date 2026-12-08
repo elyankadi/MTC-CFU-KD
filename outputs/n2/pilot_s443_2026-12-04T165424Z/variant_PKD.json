@@ -1,0 +1,53 @@
+{
+  "rounds_log": [
+    {
+      "acc_D": 0.7697453048623617,
+      "acc_V": 0.6979166666666666,
+      "k_hat": 558,
+      "k_raw": 558.3958333333335,
+      "loss_first": 1.8631963729858398,
+      "loss_last": 0.1073087602853775,
+      "n_selected": 558,
+      "plan": "m0",
+      "plan_s": 0.061686999863013625,
+      "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+      "skipped": false,
+      "steps": 400,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 3.7464246000163257,
+    "peak_gpu_gb": 1.088297984,
+    "plan": 0.061686999863013625,
+    "recovery": 50.11484870011918,
+    "uploads": 0.0
+  },
+  "state_sha256": {
+    "1": "74ebe74b2a94d8c746fc6f700bdbb6abc98cf003d5406c03a08ae5cab3050138",
+    "2": "760a4fb752d3248265e01bbcba7c9ca761cf584344c0c08763515e1e894490b0",
+    "3": "ffd0da405b64a0bdaae8b7f59cb5d9c8120984e57d82f0a2887067026d0b04fd",
+    "6": "3816b6a5101e46d01d867426d302646d539211782d4725efb2aec79b4a5981da",
+    "11": "12177aed088808e9587c43d31c5dc0b0ad690817438c7a042647943c99d78373",
+    "16": "7587f83bafb9f27d3534cf31ba32eb6fd7e565a143f5bd5c170ce483b61441a7",
+    "21": "882b55f3d84efb48001601552fd2779b5733c1850fb7c5d7e6ffe9b9b86ddc16"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "PKD",
+    "note": "preservation by KL to M0 on D_u minus S",
+    "plans": [
+      "m0"
+    ],
+    "preserve": "kd",
+    "rounds": [
+      1
+    ],
+    "steps": [
+      400
+    ],
+    "total": 21
+  }
+}

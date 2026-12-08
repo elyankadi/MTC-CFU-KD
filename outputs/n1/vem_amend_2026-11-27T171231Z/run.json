@@ -1,0 +1,37 @@
+{
+  "cap_s": 1050.0,
+  "preflight": {
+    "auth": {
+      "authorized_by": "Elyan (session approval, 27 Nov 2026)",
+      "gpu_cap_hours": 0.3,
+      "note": "Bounded development-only amendment after the VEM-INFEASIBLE pilot; post hoc; original outcome preserved.",
+      "schema": 1,
+      "seeds": [
+        401,
+        402,
+        421,
+        426
+      ],
+      "spec_sha256": "e949b348b6384832f8d5f7683a52c9af4322f09065d95014d24f022d26eedf61",
+      "stage": "n1_vem_amend"
+    },
+    "checks": {
+      "data": "{'data_batch_1': 'c99cafc152244af753f735de768cd75f', 'data_batch_2': 'd4bba439e000b95fd0a9bffe97cbabec', 'data_batch_3': '54ebc095f3ab1f0389bbae665268c751', 'data_batch_4': '634d18415352ddfa80567beed471001a', 'data_batch_5': '482c414d41f54cd18b22e5b47cb7c3cb', 'test_batch': '40351d587109b95175f43aff81a1287e', 'batches.meta': '5ff9c542aee3614f3951f8cda6e48888'}",
+      "gpu": {
+        "gpu": "NVIDIA RTX A4500",
+        "memory_used_mib": 851
+      },
+      "reboot": {
+        "checked": true
+      }
+    },
+    "code": {
+      "git_commit": "c6361f0adb904b6a5bc33cb4b38041a904aece94",
+      "git_dirty": false,
+      "snapshot_scope": "src/**/*.py + configs/*.json",
+      "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+    },
+    "spec_sha256": "e949b348b6384832f8d5f7683a52c9af4322f09065d95014d24f022d26eedf61"
+  },
+  "started_utc": "2026-11-27T17:12:31Z"
+}

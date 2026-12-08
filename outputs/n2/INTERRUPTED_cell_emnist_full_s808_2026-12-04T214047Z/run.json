@@ -1,0 +1,46 @@
+{
+  "adapter": {
+    "classes": 26,
+    "data_sha256": {
+      "test.npz": "67f7adbbc49cfd0c317776030eed40c19cca05e6ee2d5a18e4d7d6d4a4de348f",
+      "train.npz": "39a86b01e8c069a18b2d52097a9e813d34a70d852805dd45d8c5de37ba9edc5b"
+    },
+    "dataset": "emnist_full",
+    "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/emnist_full",
+    "model": "two_layer_native",
+    "n_test": 20800,
+    "n_train": 124800,
+    "normalization": [
+      0.17222730370192949,
+      0.3309466273149425
+    ]
+  },
+  "code": {
+    "git_commit": "6406f3767d1a2973e15ce4448c58c565ae644f3b",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "emnist_full",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 1.0,
+    "dataset": "emnist_full",
+    "manifest_sha256": "cc3fe386f0d37f825cf54a223824ef24f13f55ed597ba346c40eea15b880fd07",
+    "path": "n2/partitions/emnist_full_alpha1_seed808.json"
+  },
+  "seed": 808,
+  "started_utc": "2026-12-04T21:40:47Z",
+  "variants": [
+    "R1",
+    "R1_K800",
+    "R2_SPLIT",
+    "R2_DOUBLE",
+    "R2_REPLAN",
+    "R2_LATE",
+    "R3_SPLIT",
+    "DC",
+    "PKD",
+    "SRAND"
+  ]
+}

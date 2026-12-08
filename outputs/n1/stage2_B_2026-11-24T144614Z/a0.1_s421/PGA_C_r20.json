@@ -1,0 +1,15 @@
+{
+  "alpha": 0.1,
+  "arm": "PGA_C_r20",
+  "code": {
+    "git_commit": "a3c7a1bc368a1ad547e93d744efd5320bf5a63b4",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "PGA_C_r20.pt",
+  "file_sha256": "344171d6a06b82b5ed0b6b3fa963992549034bbd924f34806b4a50e4832d0582",
+  "manifest_sha256": "e603999594c05ce40968cd0823e4cc1b91ef829ef3b7b32c416cb0484ec4005b",
+  "seed": 421,
+  "weights_sha256": "f273b4676617625f292cb3ddbb93e393e7ace510c0b5f39a7ce889639e67d3d5"
+}

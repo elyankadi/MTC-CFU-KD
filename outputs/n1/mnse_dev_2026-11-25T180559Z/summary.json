@@ -1,0 +1,28 @@
+{
+  "completed": true,
+  "decision": "K0_FAIL",
+  "eta_selected": 0.05,
+  "finished_utc": "2026-11-25T18:15:57Z",
+  "gpu_hours": 0.3294042576110547,
+  "gpu_seconds": 597.6576808998361,
+  "gpu_seconds_cumulative_incl_prior": 1185.8553273997968,
+  "k0": {
+    "pass": false,
+    "per_seed": {
+      "406": {
+        "K0a_first_order_sU_le_0.5": false,
+        "K0b_finite_dLD_pos_and_sfin_le_0.5": false,
+        "K0c_norm_ratio_ge_0.05": true,
+        "K0d_dLR_le_0.25_dLD": true,
+        "pass": false
+      },
+      "407": {
+        "K0a_first_order_sU_le_0.5": false,
+        "K0b_finite_dLD_pos_and_sfin_le_0.5": false,
+        "K0c_norm_ratio_ge_0.05": true,
+        "K0d_dLR_le_0.25_dLD": true,
+        "pass": false
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "CFU",
+  "code": {
+    "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "CFU.pt",
+  "file_sha256": "d4b5e62d5b7b5136f6c560bd6ebf7bef864006eec13bf90641fd43879bc43666",
+  "manifest_sha256": "643b58d11157ebf853598a839dcc7e9c711d03db2c7c221da3f2be744b5146b7",
+  "seed": 724,
+  "weights_sha256": "db2bbd4cd0bad3fb525f81b358cb5d67b418fcc72e858f00dbd50bbdc108c68e"
+}

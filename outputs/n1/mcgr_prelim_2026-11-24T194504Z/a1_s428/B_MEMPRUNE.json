@@ -1,0 +1,9 @@
+{
+  "alpha": 1.0,
+  "arm": "B_MEMPRUNE",
+  "file": "B_MEMPRUNE.pt",
+  "file_sha256": "b028ece07721f1e455353aa6f6d798c74643a45973a63042079f1476ab1627f8",
+  "manifest_sha256": "5c1f2c0f0ebe1ce2480cb09968189d8c1a35b111d6445e3fa70d9a6c4a126f08",
+  "seed": 428,
+  "weights_sha256": "bb1dc30916c0da7cd9b572029215fa67538ce4ea84d750daf79ea5d08320d731"
+}

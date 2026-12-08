@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "PLAIN",
+  "file": "PLAIN.pt",
+  "file_sha256": "2c09ec1c6891179ff4f1fbc74aaf0af3cdb05754a16dfc4fa8c515287ccbf8a3",
+  "manifest_sha256": "cb7c13356e69af673291bfbd4e82dfbaa02e96d608b48152f3bca1f24c5b4686",
+  "seed": 401,
+  "weights_sha256": "bf2b9f6e1c9690f7e9143d00ff122455238e4d8cedc6f4939294686fd46b7412"
+}

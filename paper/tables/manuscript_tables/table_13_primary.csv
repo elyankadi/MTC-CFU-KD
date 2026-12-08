@@ -1,0 +1,5 @@
+Hypothesis,Median Δ [95% CI],One-sided upper bound,Effect size r,W/L/T,Raw p,Holm p,Decision
+H1: non-inferior to N1 (δ = 0.01),"−0.0188 [−0.0479, −0.0084]",−0.0092,−0.673,38/6/0,2.1 × 10⁻⁶,4.1 × 10⁻⁶,supported
+"H2: closer than retained-only, 3 rounds","−0.0587 [−0.1038, −0.0209]",not applicable,−0.935,41/3/0,1.6 × 10⁻¹⁰,4.7 × 10⁻¹⁰,supported
+H4: no excess S2 failures,any S2 failure: 7 vs 2; hard: 3 vs 0 (allowance 2),not applicable,not applicable,"b = 7, c = 2",0.090,0.090,not supported
+"Overall (H1, H2 and H4)",,,,,,,not met

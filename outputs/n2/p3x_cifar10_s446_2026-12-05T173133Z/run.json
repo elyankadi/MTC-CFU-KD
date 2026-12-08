@@ -1,0 +1,52 @@
+{
+  "arms": {
+    "NOPRES": {
+      "beta": 1.0,
+      "name": "NOPRES",
+      "note": "ablation: no preservation term (forget term only)",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "none",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "NOPRES_DMP": {
+      "beta": 1.0,
+      "name": "NOPRES_DMP",
+      "note": "ablation: no preservation, damped estimator",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "none",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "code": {
+    "git_commit": "e680d19d348bf157621eb47737e7b9cfec9716dc",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar10",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.1,
+    "manifest_sha256": "5b75a7867441b5434f87266f2fc7fef0329806d0366a8e3f8ec493e3d1256d1c",
+    "path": "n1/partitions_val/cifar10_alpha0.1_seed446.json"
+  },
+  "seed": 446,
+  "source": "<USER_HOME>/Desktop/FU-WATFA-n1/outputs/n1/val_eval_s446_2026-11-28T212811Z/a0.1_s446",
+  "started_utc": "2026-12-05T17:31:33Z"
+}

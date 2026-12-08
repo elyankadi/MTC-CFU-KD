@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "R1",
+    "FL",
+    "PKD",
+    "DMP",
+    "PKD_DMP",
+    "PKD_FL",
+    "DMP_FL",
+    "PKD_DMP_FL",
+    "DC",
+    "SRAND",
+    "R1_K800",
+    "R2_DOUBLE",
+    "PKD_SRAND",
+    "NOPRES",
+    "NOPRES_DMP"
+  ],
+  "code": {
+    "git_commit": "24803c4b6bf440f485c93d9ce06d569b0ca32166",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "emnist_full",
+  "gpu": "NVIDIA RTX A4500",
+  "gpu_apps_at_start": [
+    "22164, <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
+  "model_bytes": 3448168,
+  "n_clients": 10,
+  "own_pid": 22164,
+  "repeats": 3,
+  "seed": 807,
+  "source": "outputs/n2/cell_emnist_full_s807_2026-12-04T192920Z",
+  "started_utc": "2026-12-05T15:36:59Z"
+}

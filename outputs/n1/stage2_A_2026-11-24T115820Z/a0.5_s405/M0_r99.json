@@ -1,0 +1,16 @@
+{
+  "alpha": 0.5,
+  "arm": "M0_r99",
+  "code": {
+    "git_commit": "6b46aec560b29dad4137435d267d90afedf037aa",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "M0_r99.pt",
+  "file_sha256": "4eb3e29a15d3bc71b7c53c3cf3240d74b63285ee4cadb0d016768ca99e5bd2da",
+  "global_round": 99,
+  "manifest_sha256": "57c6f9001065b3a0a1d28de386c1e7babc79e23ea174d29768e3026718341edd",
+  "seed": 405,
+  "weights_sha256": "941ff2291d1882ab95a11620aec7123d382836cc9142527def532f4e4fb0eec2"
+}

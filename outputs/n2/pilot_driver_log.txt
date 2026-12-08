@@ -1,0 +1,57 @@
+seed 431 exit 3
+
+N2 PILOT STOPPED: StoreError: <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s431_2026-12-04T151149Z\variants.json exists; RC-1 never overwrites a file
+Traceback (most recent call last):
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 258, in <module>
+    try:
+    
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 253, in main
+    r = Run(root, s)
+                  ^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\n2\pilot.py", line 234, in main
+    self.log.line("WARNING: R1 does not reproduce the stored frozen MTC_r20")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\rc1\store.py", line 61, in write_json
+    _atomic_write_bytes(path, data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "<USER_HOME>\Desktop\FU-WATFA-n1\rc1\store.py", line 47, in _atomic_write_bytes
+    raise StoreError(f"{path} exists; RC-1 never overwrites a file")
+rc1.store.StoreError: <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s431_2026-12-04T151149Z\variants.json exists; RC-1 never overwrites a file
+
+
+seed 431 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s431_2026-12-04T151445Z
+
+
+seed 436 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s436_2026-12-04T152622Z
+
+
+seed 441 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s441_2026-12-04T153852Z
+
+
+seed 432 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s432_2026-12-04T155117Z
+
+
+seed 437 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s437_2026-12-04T160509Z
+
+
+seed 442 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s442_2026-12-04T161733Z
+
+
+seed 433 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s433_2026-12-04T163005Z
+
+
+seed 438 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s438_2026-12-04T164205Z
+
+
+seed 443 exit 0
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\pilot_s443_2026-12-04T165424Z
+
+

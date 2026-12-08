@@ -1,0 +1,46 @@
+{
+  "adapter": {
+    "classes": 10,
+    "data_sha256": {
+      "test.npz": "f5152f96907ff959fe3f0b132a9ebba46c50337023750a67e6551d08496e4c8d",
+      "train.npz": "1b0e94f13d6af30104563134a73de353e55d5fb19ba5ed328a710bd0cf21558b"
+    },
+    "dataset": "fmnist_full",
+    "dir": "<USER_HOME>/Desktop/FU-WATFA/data_n2/fmnist_full",
+    "model": "two_layer_native",
+    "n_test": 10000,
+    "n_train": 60000,
+    "normalization": [
+      0.2860405969887955,
+      0.35302424451492254
+    ]
+  },
+  "code": {
+    "git_commit": "6406f3767d1a2973e15ce4448c58c565ae644f3b",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "fmnist_full",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.5,
+    "dataset": "fmnist_full",
+    "manifest_sha256": "df1873cf6204e1c5a06eb453fc4855872121eae425b7261e6a3375865fea09db",
+    "path": "n2/partitions/fmnist_full_alpha0.5_seed806.json"
+  },
+  "seed": 806,
+  "started_utc": "2026-12-04T21:40:46Z",
+  "variants": [
+    "R1",
+    "R1_K800",
+    "R2_SPLIT",
+    "R2_DOUBLE",
+    "R2_REPLAN",
+    "R2_LATE",
+    "R3_SPLIT",
+    "DC",
+    "PKD",
+    "SRAND"
+  ]
+}

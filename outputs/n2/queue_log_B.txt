@@ -1,0 +1,52 @@
+2026-12-04T19:18:48Z START -m n2.phase3 c10 434
+arm R1 ok
+arm FL ok
+arm PKD ok
+arm DMP ok
+arm PKD_DMP ok
+arm PKD_FL ok
+arm DMP_FL ok
+arm PKD_DMP_FL ok
+arm DC ok
+arm SRAND ok
+arm R1_K800 ok
+arm R2_DOUBLE ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3_cifar10_s434_2026-12-04T191851Z
+5Z [B2] START -m n2.phase3 c10 444
+2026-12-04T20:19:45Z c10 434 (original lane B job) finished; starting worker B3
+2026-12-04T20:19:49Z [B3] START -m n2.phase3 c10 435
+2026-12-04T20:40:42Z [B2] EXIT 0 -m n2.phase3 c10 444
+2026-12-04T20:40:42Z [B2] START -m n2.phase3 c10 440
+2026-12-04T20:41:15Z [B1] EXIT 0 -m n2.phase3 c10 439
+2026-12-04T20:41:15Z [B1] START -m n2.phase3 c10 445
+2026-12-04T21:21:17Z [B3] EXIT 0 -m n2.phase3 c10 435
+2026-12-04T21:21:17Z [B3] START -m n2.phase3 c10 446
+2026-12-04T21:37:23Z [B2] EXIT 0 -m n2.phase3 c10 440
+2026-12-04T21:37:23Z [B2] START -m n2.phase3 c10 447
+2026-12-04T21:39:06Z [B1] EXIT 0 -m n2.phase3 c10 445
+2026-12-04T21:39:07Z [B1] START -m n2.phase3 c10 448
+2026-12-04T22:34:18Z [B3] EXIT 0 -m n2.phase3 c10 446
+2026-12-04T22:34:18Z [B3] START -m n2.cfu_variants 431 LP_c04 LP_c08 LP_c11
+2026-12-04T22:56:47Z [B2] EXIT 0 -m n2.phase3 c10 447
+2026-12-04T22:56:48Z [B2] START -m n2.cfu_variants 436 LP_c04 LP_c08 LP_c11
+2026-12-04T22:57:46Z [B1] EXIT 0 -m n2.phase3 c10 448
+2026-12-04T22:57:46Z [B1] START -m n2.cfu_variants 441 LP_c04 LP_c08 LP_c11
+2026-12-04T23:03:41Z [B3] EXIT 0 -m n2.cfu_variants 431 LP_c04 LP_c08 LP_c11
+2026-12-04T23:03:41Z [B3] START -m n2.cfu_variants 432 LP_c04 LP_c08 LP_c11
+2026-12-04T23:24:12Z [B2] EXIT 0 -m n2.cfu_variants 436 LP_c04 LP_c08 LP_c11
+2026-12-04T23:24:12Z [B2] START -m n2.cfu_variants 437 LP_c04 LP_c08 LP_c11
+2026-12-04T23:25:44Z [B1] EXIT 0 -m n2.cfu_variants 441 LP_c04 LP_c08 LP_c11
+2026-12-04T23:25:44Z [B1] START -m n2.cfu_variants 442 LP_c04 LP_c08 LP_c11
+2026-12-04T23:32:05Z [B3] EXIT 0 -m n2.cfu_variants 432 LP_c04 LP_c08 LP_c11
+2026-12-04T23:32:05Z [B3] START -m n2.cfu_variants 433 LP_c04 LP_c08 LP_c11
+2026-12-04T23:53:28Z [B2] EXIT 0 -m n2.cfu_variants 437 LP_c04 LP_c08 LP_c11
+2026-12-04T23:53:28Z [B2] START -m n2.cfu_variants 438 LP_c04 LP_c08 LP_c11
+2026-12-04T23:55:10Z [B1] EXIT 0 -m n2.cfu_variants 442 LP_c04 LP_c08 LP_c11
+2026-12-04T23:55:10Z [B1] START -m n2.cfu_variants 443 LP_c04 LP_c08 LP_c11
+2026-12-05T00:02:10Z [B3] EXIT 0 -m n2.cfu_variants 433 LP_c04 LP_c08 LP_c11
+2026-12-05T00:02:10Z [B3] worker done
+2026-12-05T00:23:33Z [B2] EXIT 0 -m n2.cfu_variants 438 LP_c04 LP_c08 LP_c11
+2026-12-05T00:23:33Z [B2] worker done
+2026-12-05T00:25:37Z [B1] EXIT 0 -m n2.cfu_variants 443 LP_c04 LP_c08 LP_c11
+2026-12-05T00:25:37Z [B1] worker done
+2026-12-05T00:25:37Z LANE B DONE

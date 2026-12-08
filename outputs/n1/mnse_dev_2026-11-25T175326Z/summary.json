@@ -1,0 +1,10 @@
+{
+  "completed": false,
+  "finished_utc": "2026-11-25T18:03:19Z",
+  "gpu_hours": 0.16338823513887796,
+  "gpu_seconds": 588.1976464999607,
+  "stopped": {
+    "message": "Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!",
+    "type": "RuntimeError"
+  }
+}

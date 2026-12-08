@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "AB_NOCW",
+  "file": "AB_NOCW.pt",
+  "file_sha256": "a30f9a0f267cdd2a275fcccadff29938909df7431ba6150ad731e1f078397a73",
+  "manifest_sha256": "57c6f9001065b3a0a1d28de386c1e7babc79e23ea174d29768e3026718341edd",
+  "seed": 405,
+  "weights_sha256": "76461e56a1f1c4b54f234f6769e6082e4ff4117c73e4b44c0a5d2eb525105762"
+}

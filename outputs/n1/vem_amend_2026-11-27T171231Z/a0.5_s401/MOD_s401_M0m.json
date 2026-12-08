@@ -1,0 +1,16 @@
+{
+  "alpha": 0.5,
+  "arm": "MOD_s401_M0m",
+  "code": {
+    "git_commit": "c6361f0adb904b6a5bc33cb4b38041a904aece94",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "MOD_s401_M0m.pt",
+  "file_sha256": "a33079de7973529912f5905ed81b3c21b37137802a667e4e5b40b894ba88624f",
+  "global_round": 100,
+  "manifest_sha256": "cb7c13356e69af673291bfbd4e82dfbaa02e96d608b48152f3bca1f24c5b4686",
+  "seed": 401,
+  "weights_sha256": "bf85ff174604f3d1174c9cf6e2149e25dc4a7a59f1e5dff9cf71ad402e23047a"
+}

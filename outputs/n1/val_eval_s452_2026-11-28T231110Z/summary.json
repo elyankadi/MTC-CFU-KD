@@ -1,0 +1,7 @@
+{
+  "completed": true,
+  "finished_utc": "2026-11-28T23:27:42Z",
+  "gpu_seconds": 991.285727999988,
+  "gpu_seconds_all_validation_runs": 14932.598296301207,
+  "peak_gpu_mem_gb": 1.016548352
+}

@@ -1,0 +1,6 @@
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s434_2026-12-05T000220Z
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s435_2026-12-05T001023Z
+arm PKD_SRAND ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s439_2026-12-05T001833Z

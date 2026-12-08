@@ -43,6 +43,32 @@ These are the commands used to produce the prepared files; they were not re-exec
 
   These paths are used only by development entry points that are not part of the confirmatory study.
 
+## Partitioning procedure
+
+The procedure is implemented in `src/partition.py` (generator) and applied to all four datasets through
+`n2/adapter.py`.
+
+1. **Dirichlet label skew:** for each class c, client shares q_c ~ Dir_K(α) with K = 10 are drawn, the class's
+   shuffled indices are split by multinomial counts Mult(n_c, q_c), and the clients' indices are concatenated.
+   - If any client receives fewer than 100 examples, the whole partition is redrawn from the same random stream.
+   - The number of attempts is recorded in the manifest.
+2. **Held-out split:** each client sets aside a class-stratified 10% held-out split V_k. The exact integer rule
+   (round half up, largest remainder, at least one training example per class) is in the module docstring.
+3. **Departing client:** the departing client is drawn uniformly over the ten clients.
+   - Its share p_u = n_u / Σ_k n_k is recorded in the manifest.
+4. **Random streams:** every random draw uses its own stream, derived from the SHA-256 of (configuration seed,
+   purpose, indices) (`src/seeding.py`). The streams are `partition`, `val_split` and `leaver`.
+5. **Manifests are the reference:** each manifest stores the indices and its own SHA-256, and is locked in a
+   partition lock file.
+   - NumPy samplers can change between versions, so the stored manifests, not regeneration, are the reference.
+   - `src/partition.py` validates a manifest against the dataset labels.
+
+**Seed lists:**
+
+- **Confirmatory:** seeds 811 to 854. The seed table, with each seed's dataset and α, is in `n2/confirm.py` and
+  `n2/N2_CONFIRM_PROTOCOL.md`.
+- **Development and prototype:** their seeds are listed in `data/README.md`.
+
 ## Partitions
 
 - **Released manifests:** the Dirichlet partitions of all 44 confirmatory configurations and of the development
@@ -50,5 +76,7 @@ These are the commands used to produce the prepared files; they were not re-exec
 - **What each manifest gives:** the training and held-out indices of every client and the departing client.
 - **When they were made:** they were generated and locked after the freeze (commit `ba87ed3` of the development
   repository, which changed no frozen file).
-- **Timing benchmark:** the CIFAR-10 development configuration (seed 434) comes from the earlier N1 evaluation pool,
-  and its manifest is not part of this release.
+- **Timing benchmark:** the CIFAR-10 development configuration (seed 434) comes from the earlier N1 evaluation pool;
+  its manifest is released in `n1/partitions_mtc/` (since v1.1.0).
+- **Prototype stage (since v1.1.0):** manifests of the N1 evaluation and the X100 study are in `n1/partitions_mtc`,
+  `n1/partitions_val`, `n1/partitions_v3` and `n1/partitions_x100`, locked in `n1/*_partition_lock.json`.

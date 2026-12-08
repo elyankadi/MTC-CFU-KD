@@ -1,0 +1,24 @@
+{
+  "completed": true,
+  "finished_utc": "2026-11-27T17:25:05Z",
+  "gpu_seconds": 751.58706980024,
+  "inputs_unchanged": true,
+  "marking_status": {
+    "MOD_s401": "MARKED",
+    "MOD_s402": "MARKED",
+    "MOD_s421": "MARKING-FAILED",
+    "MOD_s426": "MARKED",
+    "ORIG_s401": "MARKED",
+    "ORIG_s402": "MARKED",
+    "ORIG_s421": "MARKING-FAILED",
+    "ORIG_s426": "MARKING-FAILED"
+  },
+  "models": {
+    "MOD_s401": "RUN",
+    "MOD_s402": "ORIG_s402",
+    "MOD_s426": "RUN",
+    "ORIG_s401": "RUN",
+    "ORIG_s402": "RUN"
+  },
+  "peak_gpu_mem_gb": 1.315470336
+}

@@ -1,0 +1,9 @@
+arm PKD_DMP ok
+arm PKD_FL ok
+arm DMP_FL ok
+arm PKD_DMP_FL ok
+arm DC ok
+arm SRAND ok
+arm R1_K800 ok
+arm R2_DOUBLE ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3r_emnist_full_s807_2026-12-05T161203Z

@@ -1,0 +1,117 @@
+{
+  "kind": "n1_partition_lock",
+  "manifests": {
+    "421": {
+      "alpha": 0.1,
+      "created_utc": "2026-11-23T20:20:27Z",
+      "file_sha256": "a464e8ad8dc18d34743858de81ec46bad9b5d39c1681bea37b44b538eba31d4d",
+      "generation_attempts": 1,
+      "leaver": "1",
+      "leaver_num_train": 8639,
+      "manifest_sha256": "e603999594c05ce40968cd0823e4cc1b91ef829ef3b7b32c416cb0484ec4005b",
+      "p_u": 0.19197777777777777,
+      "path": "n1/partitions/cifar10_alpha0.1_seed421.json"
+    },
+    "422": {
+      "alpha": 0.1,
+      "created_utc": "2026-11-23T20:20:27Z",
+      "file_sha256": "1c3391b275dcec6c017a54c8f4f0167916498d8bd0353c11b148c356a3dda8fd",
+      "generation_attempts": 1,
+      "leaver": "8",
+      "leaver_num_train": 4176,
+      "manifest_sha256": "2e9688976cc8e98607b096ba7da02b0ab86cb3589003a45f14d81b5ed85a6f04",
+      "p_u": 0.0928020622680504,
+      "path": "n1/partitions/cifar10_alpha0.1_seed422.json"
+    },
+    "423": {
+      "alpha": 0.1,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "4fcce03b3517e71bbe9471c32619f010beee4b0ac877623a8fa1cb387b13f62e",
+      "generation_attempts": 1,
+      "leaver": "2",
+      "leaver_num_train": 10763,
+      "manifest_sha256": "dfb7976852e68b16e90cc61c09ff5ef3e6e5297289880666e08276b1e6abf53b",
+      "p_u": 0.23918309295762127,
+      "path": "n1/partitions/cifar10_alpha0.1_seed423.json"
+    },
+    "424": {
+      "alpha": 0.1,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "0189e52f65db2edeb8d46f392f142aced5f4c4e4d44ee45f4a5c778e8cfb208d",
+      "generation_attempts": 1,
+      "leaver": "6",
+      "leaver_num_train": 2569,
+      "manifest_sha256": "0bb2c93e2fecacce57a9805b9ff8abf399b0e08b46a53c90400cb660468a4c24",
+      "p_u": 0.057090157559056866,
+      "path": "n1/partitions/cifar10_alpha0.1_seed424.json"
+    },
+    "425": {
+      "alpha": 0.1,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "2f5f351b4e2da626dade29e6e97b1c0b3ba96dcf5c640fbd4e282ccc845ad8c9",
+      "generation_attempts": 1,
+      "leaver": "1",
+      "leaver_num_train": 2657,
+      "manifest_sha256": "d4a351869cca670704ce79537bc1204bb66fe3a28761eb184f941881db88f8ce",
+      "p_u": 0.059045756572368276,
+      "path": "n1/partitions/cifar10_alpha0.1_seed425.json"
+    },
+    "426": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "a65eb76f4456474257dbd89e1d0bf3bce6f76dac2e3e884f9c4c560e8c08e4af",
+      "generation_attempts": 1,
+      "leaver": "2",
+      "leaver_num_train": 5377,
+      "manifest_sha256": "4ee5fdc29f4b245108b2e84989aab3b25a21e5dd0ee7216cd18d8b1b1e3e2af1",
+      "p_u": 0.11948623363925247,
+      "path": "n1/partitions/cifar10_alpha1.0_seed426.json"
+    },
+    "427": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "031aaadc26490e7ad7ee83221d8c7eca499d33257a45043dc8e45df095d2eb1c",
+      "generation_attempts": 1,
+      "leaver": "9",
+      "leaver_num_train": 4810,
+      "manifest_sha256": "530b5aa153c11d44dfc8a26d6ed99e61421b4fa2f621044447fa4284fb5b40df",
+      "p_u": 0.10688651363303038,
+      "path": "n1/partitions/cifar10_alpha1.0_seed427.json"
+    },
+    "428": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "a3530835e240efbc5a10c2bc7994a7209220b160fac5304f9a929e10737ed0cd",
+      "generation_attempts": 1,
+      "leaver": "4",
+      "leaver_num_train": 4706,
+      "manifest_sha256": "5c1f2c0f0ebe1ce2480cb09968189d8c1a35b111d6445e3fa70d9a6c4a126f08",
+      "p_u": 0.1045754538788027,
+      "path": "n1/partitions/cifar10_alpha1.0_seed428.json"
+    },
+    "429": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "9e0a5f74c9743c32d721734c4d40109303690bef6c7a4934968039158906502a",
+      "generation_attempts": 1,
+      "leaver": "0",
+      "leaver_num_train": 4779,
+      "manifest_sha256": "443911dea9209d39c392201c77e590329ad1980bc23e375fde5ce763134e8b0b",
+      "p_u": 0.1062,
+      "path": "n1/partitions/cifar10_alpha1.0_seed429.json"
+    },
+    "430": {
+      "alpha": 1.0,
+      "created_utc": "2026-11-23T20:20:28Z",
+      "file_sha256": "b74ac0d7525ce42165b554e74597d19b2139b04434e054454522725f159a3cc5",
+      "generation_attempts": 1,
+      "leaver": "1",
+      "leaver_num_train": 4405,
+      "manifest_sha256": "c8a47fee19ca9149afcc584f806674890f6bbb96950c7fbc593a31268a6317e7",
+      "p_u": 0.0978932396995422,
+      "path": "n1/partitions/cifar10_alpha1.0_seed430.json"
+    }
+  },
+  "registry_sha256": "4f4f1d635febf0c6a0c830c84d48dbd6d877444ace21f2803129b7ec83855e60",
+  "schema": 1
+}

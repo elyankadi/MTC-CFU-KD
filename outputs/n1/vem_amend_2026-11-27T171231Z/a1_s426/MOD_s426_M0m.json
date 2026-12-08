@@ -1,0 +1,16 @@
+{
+  "alpha": 1.0,
+  "arm": "MOD_s426_M0m",
+  "code": {
+    "git_commit": "c6361f0adb904b6a5bc33cb4b38041a904aece94",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "MOD_s426_M0m.pt",
+  "file_sha256": "d3eaf80045f730b7108c4a8a1aa840c049d0386312de629cf8efd30457e13d07",
+  "global_round": 100,
+  "manifest_sha256": "4ee5fdc29f4b245108b2e84989aab3b25a21e5dd0ee7216cd18d8b1b1e3e2af1",
+  "seed": 426,
+  "weights_sha256": "9bcb9064b4ce5a8340d88c484055ebffa49fda73af1bf4b59bdb73f9f74e146f"
+}

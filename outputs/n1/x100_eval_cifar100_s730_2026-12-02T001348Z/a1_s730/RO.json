@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "RO",
+  "code": {
+    "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "RO.pt",
+  "file_sha256": "a4eb313550ef2bd75a54e003433aa481895b79da3298b6a1db94d053e6a4d59d",
+  "manifest_sha256": "bf0bcfd73aa16ac9dbf77eba43bb4e1d0f164d79e151b2f9be80ee71e4623065",
+  "seed": 730,
+  "weights_sha256": "a4067092dbdb57a720820355f5fb8ffa6c7d30352fd0db06077246371dc033a9"
+}

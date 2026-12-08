@@ -1,0 +1,53 @@
+{
+  "rounds_log": [
+    {
+      "acc_D": 0.99,
+      "acc_V": 0.7688073394495413,
+      "k_hat": 1194,
+      "k_raw": 1194.468395174645,
+      "loss_first": 3.629531145095825,
+      "loss_last": 0.04025400057435036,
+      "n_selected": 1194,
+      "plan": "dc",
+      "plan_s": 0.11934249987825751,
+      "selected_sha": "8e15e0fe25d0b7f757b41e32af56827838766672844688d37f71b47429373c08",
+      "skipped": false,
+      "steps": 400,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 3.368415800156072,
+    "peak_gpu_gb": 0.996194304,
+    "plan": 0.11934249987825751,
+    "recovery": 53.414663000032306,
+    "uploads": 0.0
+  },
+  "state_sha256": {
+    "1": "289146034ab9f85eea4c5a5b49fb647ee43add05fdf07a691fc555b6cd8f61b7",
+    "2": "8b2adb96a9e56a2fdb269b5981b321fc7f693ca957cfea75e2789b1d37834656",
+    "3": "f09b42bf21577717adce19d04d57b42bf76272dfd59720316c77c70840400b7e",
+    "6": "3e29f0a23daff17e9b04f06816f22861fd12d38d00884b17089dcca79d8e7350",
+    "11": "c04532d6b4dc70f880e3a06361adf55d3e12093b819f9f7395d1e00ea26bd29c",
+    "16": "e613bba616bc9fdeb27f631441d777994481f8fc9d64e86cec875d396e839430",
+    "21": "6ad08890fac8472514610d5a5d65d27358c934591148e82888adaed781ccc4b3"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "DC",
+    "note": "k-hat_DC (corrected estimator) integrated, global allocation",
+    "plans": [
+      "dc"
+    ],
+    "preserve": "ce",
+    "rounds": [
+      1
+    ],
+    "steps": [
+      400
+    ],
+    "total": 21
+  }
+}

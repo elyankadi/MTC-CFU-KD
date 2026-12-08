@@ -1,0 +1,15 @@
+{
+  "alpha": 1.0,
+  "arm": "PGA_P_r5",
+  "code": {
+    "git_commit": "61cb76207fe832c8a1917814591ff6c22907d8f6",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "PGA_P_r5.pt",
+  "file_sha256": "d75a672a438a3a20af352acac0f6196e8b00f7c2885581090022638636a0878f",
+  "manifest_sha256": "530b5aa153c11d44dfc8a26d6ed99e61421b4fa2f621044447fa4284fb5b40df",
+  "seed": 427,
+  "weights_sha256": "0d39bf9969fed5529fbe81d07f1459bfd6390fd8ae981921c82f5e5b64f94ee0"
+}

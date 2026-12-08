@@ -1,0 +1,9 @@
+{
+  "alpha": 1.0,
+  "arm": "MCGR_P",
+  "file": "MCGR_P.pt",
+  "file_sha256": "e0b343d07e7d1a615e37198d30889a38f0e38dcf8595403f08aeaa76208885cc",
+  "manifest_sha256": "4ee5fdc29f4b245108b2e84989aab3b25a21e5dd0ee7216cd18d8b1b1e3e2af1",
+  "seed": 426,
+  "weights_sha256": "c33547100e1edd91d0d28d535101c59988509c9ea9272b620dcc08c4e9e02cf1"
+}

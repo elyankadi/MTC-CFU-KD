@@ -1,0 +1,15 @@
+{
+  "alpha": 0.1,
+  "arm": "A3_5_mid",
+  "code": {
+    "git_commit": "a3c7a1bc368a1ad547e93d744efd5320bf5a63b4",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "A3_5_mid.pt",
+  "file_sha256": "b7993d20c422a2620910028a70b37b9c8e611251ef95a14d81ac85b9b4fd29e6",
+  "manifest_sha256": "e603999594c05ce40968cd0823e4cc1b91ef829ef3b7b32c416cb0484ec4005b",
+  "seed": 421,
+  "weights_sha256": "8309120c735f2f02d493c9caf43f6bff87a5b9c13594eff76e804615405f8ae7"
+}

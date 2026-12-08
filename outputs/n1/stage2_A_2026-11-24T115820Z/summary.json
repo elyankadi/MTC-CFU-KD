@@ -1,0 +1,64 @@
+{
+  "completed": true,
+  "failures": {},
+  "finished_utc": "2026-11-24T13:16:40Z",
+  "gpu_hours": 1.3023338044999562,
+  "gpu_seconds": 4688.401696199842,
+  "inputs_unchanged": true,
+  "integrity": {
+    "401": {
+      "A3_10_determinism": true,
+      "M0_recompute_equal": true,
+      "init_distinct": true,
+      "manifest": {
+        "file_sha256": "b295dd8b692704577dc920a2651d6da54507e240b86c31e15027a8e22d3dd748",
+        "manifest_sha256": "cb7c13356e69af673291bfbd4e82dfbaa02e96d608b48152f3bca1f24c5b4686",
+        "path": "<USER_HOME>/Desktop/FU-WATFA-n1/rc1/partitions/cifar10_alpha0.5_seed401.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "402": {
+      "M0_recompute_equal": true,
+      "init_distinct": true,
+      "manifest": {
+        "file_sha256": "11883886eb7bd994d4ee231b28dc3cb9b6d6d5513deb4fb9f4533465a70fc123",
+        "manifest_sha256": "c7d3b905d62e315cfa4d995f33b11ec1ffa0a08cb2edb313f403cb3448e63286",
+        "path": "<USER_HOME>/Desktop/FU-WATFA-n1/rc1/partitions/cifar10_alpha0.5_seed402.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "403": {
+      "M0_recompute_equal": true,
+      "init_distinct": true,
+      "manifest": {
+        "file_sha256": "9737143bfae4b06795548c1eb6a993caaeb0156528f4930b00bca7486c0e8fc0",
+        "manifest_sha256": "596686a4ced25867e01caf28f18718b2dc82b597d90a298956b15af66a508d95",
+        "path": "<USER_HOME>/Desktop/FU-WATFA-n1/rc1/partitions/cifar10_alpha0.5_seed403.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "404": {
+      "M0_recompute_equal": true,
+      "init_distinct": true,
+      "manifest": {
+        "file_sha256": "fde5c94a4301892c7e6009b9c57c80308b6ba42ac33b6d83b6589fe5d1babcba",
+        "manifest_sha256": "62c173e28587152232dbda357773210554d442a9f4cd6f4d10911aae290fac10",
+        "path": "<USER_HOME>/Desktop/FU-WATFA-n1/rc1/partitions/cifar10_alpha0.5_seed404.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "405": {
+      "M0_recompute_equal": true,
+      "init_distinct": true,
+      "manifest": {
+        "file_sha256": "33c6c3df3e98b9fea47e7d1c439079a08a1e3dffbb757cf6524b36824c9a44ed",
+        "manifest_sha256": "57c6f9001065b3a0a1d28de386c1e7babc79e23ea174d29768e3026718341edd",
+        "path": "<USER_HOME>/Desktop/FU-WATFA-n1/rc1/partitions/cifar10_alpha0.5_seed405.json"
+      },
+      "uploads_reaggregate_equal": true
+    }
+  },
+  "integrity_ok": true,
+  "kappa_star": 2.0,
+  "process_wall_seconds": 4700.988555599994
+}

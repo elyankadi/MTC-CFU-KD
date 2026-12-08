@@ -1,0 +1,8 @@
+{
+  "M0_train_est_s": 772.315049986355,
+  "fedavg_round_s": 7.72315049986355,
+  "history_all_clients_s": 23.71933769993484,
+  "history_bytes_all_clients": 360000,
+  "history_fraction_of_M0": 0.03071199726116163,
+  "n_train_all_clients": 45000
+}

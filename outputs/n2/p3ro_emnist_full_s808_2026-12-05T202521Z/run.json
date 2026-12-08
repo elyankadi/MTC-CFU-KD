@@ -1,0 +1,12 @@
+{
+  "code": {
+    "git_commit": "af24966d15dc9f069bb20fe1beecea71b13b651c",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "emnist_full",
+  "seed": 808,
+  "source": "outputs/n2/cell_emnist_full_s808_2026-12-05T161131Z",
+  "started_utc": "2026-12-05T20:25:21Z"
+}

@@ -1,0 +1,653 @@
+{
+  "DC": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 1584,
+        "k_raw": 1584.1598775078269,
+        "loss_first": 2.8907716274261475,
+        "loss_last": 0.48548632860183716,
+        "n_selected": 1584,
+        "plan": "dc",
+        "plan_s": 0.18821729999035597,
+        "selected_sha": "5cd75646c5a2146350e1a1f0c6e9713e9a2ae18fc050e62e06776240d12e1ebd",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 3.8694313000887632,
+      "peak_gpu_gb": 1.090783744,
+      "plan": 0.18821729999035597,
+      "recovery": 50.70885229995474,
+      "uploads": 0.0
+    },
+    "state_sha256": {
+      "1": "335c373be5bfa15564b27859cbb07c98f4437ca1a66df4b35f24a58cf5836409",
+      "2": "0ff5f6d3d581cc48b7d946ecdeed38691eeff22205397d683412a0a8f6c0866e",
+      "3": "3dd63cc851594a40baafd29d4ce7e8e018bcc4c98a1282c0aa2e8fcd0d002c72",
+      "6": "ff6a5567e06d132ac074c9ddd0ff3e2fee5287547b53c381101aa50661f00287",
+      "11": "1410154f79d67161c17b5c66dbd69b6762a3ac97fb2cbb8e7fe1264b41eb0b4e",
+      "16": "b500796fbf0bbfeb6e0e3b0c3be22d151da11ec0692c9f1b7e81856e15721ead",
+      "21": "12227ca397701d12a970117bf054c40a65b56c4d75916bf8184ef6216045860e"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "DC",
+      "note": "k-hat_DC (corrected estimator) integrated, global allocation",
+      "plans": [
+        "dc"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "PKD": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 1.8631963729858398,
+        "loss_last": 0.1073087602853775,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 3.7464246000163257,
+      "peak_gpu_gb": 1.088297984,
+      "plan": 0.061686999863013625,
+      "recovery": 50.11484870011918,
+      "uploads": 0.0
+    },
+    "state_sha256": {
+      "1": "74ebe74b2a94d8c746fc6f700bdbb6abc98cf003d5406c03a08ae5cab3050138",
+      "2": "760a4fb752d3248265e01bbcba7c9ca761cf584344c0c08763515e1e894490b0",
+      "3": "ffd0da405b64a0bdaae8b7f59cb5d9c8120984e57d82f0a2887067026d0b04fd",
+      "6": "3816b6a5101e46d01d867426d302646d539211782d4725efb2aec79b4a5981da",
+      "11": "12177aed088808e9587c43d31c5dc0b0ad690817438c7a042647943c99d78373",
+      "16": "7587f83bafb9f27d3534cf31ba32eb6fd7e565a143f5bd5c170ce483b61441a7",
+      "21": "882b55f3d84efb48001601552fd2779b5733c1850fb7c5d7e6ffe9b9b86ddc16"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "PKD",
+      "note": "preservation by KL to M0 on D_u minus S",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "R1": {
+    "reproduces_frozen_MTC_r20": true,
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.15340858697891235,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 3.32386410003528,
+      "peak_gpu_gb": 1.057229312,
+      "plan": 0.061686999863013625,
+      "recovery": 49.84120919997804,
+      "uploads": 3.43937010015361
+    },
+    "state_sha256": {
+      "1": "a14eded47ddfe1c4541ceaf7123bbd0f543e0ca02440f3d22f6cec818c402fbb",
+      "2": "f88ab62d2f250911a854cffbef92a44fcb51c0c5fc9ce6bd3b6aa1b9115630bf",
+      "3": "783542acc50ac9ca8f556ec56fc9f7d71982e0b71b772b5e32092d5fc9edbd14",
+      "6": "bde28e579b220304a67b11d38bde6c36bafd472368cea031cc0d68b05fc078ef",
+      "11": "9ccec475f81d193294f1e604cd7f808c3654083d2c151a2e8dee7067fb06e10e",
+      "16": "f6b7b2209546d79a68465bbb89bf7f91408daf21d68b68c849193d4ddceb93f3",
+      "21": "8974f53812bcbcd16be18cc32528bd97d51bc11d688f3695508987dac03e333c"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R1",
+      "note": "frozen MTC-CFU (1 leaver round, K=400)",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "R1_K800": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.07813838869333267,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 800,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 6.924475400010124,
+      "peak_gpu_gb": 0.589151744,
+      "plan": 0.061686999863013625,
+      "recovery": 49.55193020007573,
+      "uploads": 0.0
+    },
+    "state_sha256": {
+      "1": "dd72a153ffc6f6bf8bf66efa3ceaabc3c4b6f428b83d5016a5406a7e6b22c2e8",
+      "2": "cfbe46c79c1717c4588c3b84765f98a35fdb9edd2f3a775a71bca00baf1d4053",
+      "3": "4fabe9ebc9f35ff2149c75393bf7baa49c56d1a85e766547f9ba1de47b547d09",
+      "6": "f36f808f312b250f5a2b026331543d712a210cf4eb16db33706577031e74433e",
+      "11": "20c4e74446ef1c4deca73556b5b4ef872f956edfacb8c70e20bd385eeedcb15b",
+      "16": "1aaa976ba899af17626f6edd55743897a7efdd030ce6b444a5b489c66a336ead",
+      "21": "4746a20b5a280fe8dc82fc7fd95a062787d66fe9157ec8f4c94550775cf6a766"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R1_K800",
+      "note": "1 round, doubled local steps (compute control for R2_DOUBLE)",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        800
+      ],
+      "total": 21
+    }
+  },
+  "R2_DOUBLE": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.15340858697891235,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 1.2053972482681274,
+        "loss_last": 0.040071647614240646,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 2,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 6.535887700039893,
+      "peak_gpu_gb": 0.591637504,
+      "plan": 0.12337399972602725,
+      "recovery": 47.86551279993728,
+      "uploads": 3.611858099931851
+    },
+    "state_sha256": {
+      "1": "a14eded47ddfe1c4541ceaf7123bbd0f543e0ca02440f3d22f6cec818c402fbb",
+      "2": "a98b53d4fdd5f58b046a4286a493b4a0cbac0fa43dec33420493721ec9de0252",
+      "3": "09c954743d570255fbf8e45fc3d40b0ae3fb35d3be08370c10db58c950968966",
+      "6": "2d1c6e93e71e999543d361b06016ca421951afda013ab65184867f8ce40e6564",
+      "11": "a364e0ea8c8a00e3f8f0e62d3693ea6774bc794c833b6ef30313f0eed6b34f9b",
+      "16": "d01742423f10aad3256f5a7d6f8118ae8abbdce43ee020b5263d3d69c2507a0b",
+      "21": "9f5d43dd23e1a2bc13169b075d4382bcce4b1fda87794b5362d549769ee16c31"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R2_DOUBLE",
+      "note": "2 rounds, doubled steps",
+      "plans": [
+        "m0",
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        2
+      ],
+      "steps": [
+        400,
+        400
+      ],
+      "total": 21
+    }
+  },
+  "R2_LATE": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.15340858697891235,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.6678672498070491,
+        "acc_V": 0.6203703703703703,
+        "k_hat": 369,
+        "k_raw": 369.240740740741,
+        "loss_first": 2.4201855659484863,
+        "loss_last": 0.14513395726680756,
+        "n_selected": 369,
+        "plan": "replan",
+        "plan_s": 0.0726566999219358,
+        "selected_sha": "c4a54d7bae8412877b87c316b634129fa15a0c9760625fd6fe1125356c102361",
+        "skipped": false,
+        "steps": 400,
+        "t": 11,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 7.572225199779496,
+      "peak_gpu_gb": 1.088297984,
+      "plan": 0.13434369978494942,
+      "recovery": 49.60177540010773,
+      "uploads": 3.0172562999650836
+    },
+    "state_sha256": {
+      "1": "a14eded47ddfe1c4541ceaf7123bbd0f543e0ca02440f3d22f6cec818c402fbb",
+      "2": "f88ab62d2f250911a854cffbef92a44fcb51c0c5fc9ce6bd3b6aa1b9115630bf",
+      "3": "783542acc50ac9ca8f556ec56fc9f7d71982e0b71b772b5e32092d5fc9edbd14",
+      "6": "bde28e579b220304a67b11d38bde6c36bafd472368cea031cc0d68b05fc078ef",
+      "11": "b93aa60c841be0ddfd4c9cfabcf10b98b828f8496036f08532ad6fb60b9d09a4",
+      "16": "937ae9666786f0914906d7eb60807a151a50862bc3a982e6e89c9f70c3e3eb5e",
+      "21": "2d39227cb7ae56ece49bbe5418f8360f93866a578360d4fd19cf01eb08eb5427"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R2_LATE",
+      "note": "2nd round after 9 recovery rounds",
+      "plans": [
+        "m0",
+        "replan"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        11
+      ],
+      "steps": [
+        400,
+        400
+      ],
+      "total": 21
+    }
+  },
+  "R2_REPLAN": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.15340858697891235,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.6389246205299717,
+        "acc_V": 0.59375,
+        "k_hat": 351,
+        "k_raw": 351.18749999999983,
+        "loss_first": 4.922895431518555,
+        "loss_last": 0.03443574905395508,
+        "n_selected": 351,
+        "plan": "replan",
+        "plan_s": 0.07612990005873144,
+        "selected_sha": "29195a8609b7ea334c64217fafb607c91360a481607d2aa306a30bed6b94bd66",
+        "skipped": false,
+        "steps": 400,
+        "t": 2,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 6.946344000054523,
+      "peak_gpu_gb": 1.088297984,
+      "plan": 0.13781689992174506,
+      "recovery": 49.11801930004731,
+      "uploads": 0.0
+    },
+    "state_sha256": {
+      "1": "a14eded47ddfe1c4541ceaf7123bbd0f543e0ca02440f3d22f6cec818c402fbb",
+      "2": "9ef9613d577858f6a65aeaa0ecb8b84d18b66d16af32f5692a8edb58a08318b3",
+      "3": "3f348a51b4c1e81ea4d324fd7f66e4a0c1c38a1d96aa4ef2d0e96b8e8c530cba",
+      "6": "7eab4a8650b847f932df42c383d48e266a543607d4855028b14ca1a293a3dd6a",
+      "11": "fa87262dde5f701e65b867bcb28ee1d549e59cf89ddc48b2d1219f582554fdcc",
+      "16": "ea7a6fe8dcb85c7eb17b8dedca43034668d904a51b34c69dc281ebca7102a57c",
+      "21": "a883ba489d8d0b6b1a29d6f3b989e858fef3a0da1d054bc9c48d26dcd7347af5"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R2_REPLAN",
+      "note": "2nd round re-estimates k, S, targets",
+      "plans": [
+        "m0",
+        "replan"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        2
+      ],
+      "steps": [
+        400,
+        400
+      ],
+      "total": 21
+    }
+  },
+  "R2_SPLIT": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.23188355565071106,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 200,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 1.5411607027053833,
+        "loss_last": 0.11503317952156067,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 200,
+        "t": 2,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 3.1111958001274616,
+      "peak_gpu_gb": 0.591637504,
+      "plan": 0.12337399972602725,
+      "recovery": 48.06606770004146,
+      "uploads": 3.297562199877575
+    },
+    "state_sha256": {
+      "1": "fc9866a18e96f9232e31078d63b85de4e7c685469121351aaf62444160788ee1",
+      "2": "669b6bfde8a6678fa02299e7cf65af5dfef6d5374811928f9d6fd30c8716715d",
+      "3": "69c0913a1557e2d3ee0ce1034dfa8dda8439e59883f452bc276905d5dfde7c54",
+      "6": "864e5aa33494f1d18e278f791f20bf1a82d0ea3a7b621a1da6e5400a2dfc70d8",
+      "11": "8429e7576aca245714dac1ca2ede4f6bf594af57a853fd1a4f817f37e16f30f2",
+      "16": "dc70e02eeae4d5c9dd6e3546ceb4a1e96fa2d50f1b126f9531704fe8cb7aa5ca",
+      "21": "6f081cf9ad236d83474f1e29f6b3038c76d8bb820f8d19c0eb406b3fc9511563"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R2_SPLIT",
+      "note": "2 rounds, same total steps",
+      "plans": [
+        "m0",
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        2
+      ],
+      "steps": [
+        200,
+        200
+      ],
+      "total": 21
+    }
+  },
+  "R3_SPLIT": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.394643783569336,
+        "loss_last": 0.44834238290786743,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 133,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 1.5913058519363403,
+        "loss_last": 0.1851782500743866,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 133,
+        "t": 2,
+        "used_forget": true,
+        "used_preserve": true
+      },
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 2.909806251525879,
+        "loss_last": 0.12610039114952087,
+        "n_selected": 558,
+        "plan": "m0",
+        "plan_s": 0.061686999863013625,
+        "selected_sha": "a5ea16f329494458de23a5e9b814c2cae7700d16b20f670554184456804e61a8",
+        "skipped": false,
+        "steps": 134,
+        "t": 3,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 3.3691798001527786,
+      "peak_gpu_gb": 0.591637504,
+      "plan": 0.18506099958904088,
+      "recovery": 45.21590909990482,
+      "uploads": 6.240647200029343
+    },
+    "state_sha256": {
+      "1": "835e11072f14ea1112cf64d1497edad295e04ef8ef202143d61652a21fcbe68a",
+      "2": "89120e4e2e39d05f53759a76e5e0b542e7fc28a48a01acc7d9135ec6a57b8846",
+      "3": "485711ae833346ec16700972671adf1c6f23501ee223b8dcde63b1901ad7f9ca",
+      "6": "311704bf9548f8f8e0954bd9c2457153704c5c4851f37c5b5b243367f894e045",
+      "11": "80e78383281ae4cecd207da8ece441b921c3dab083f36fcd45dfa025215e9c62",
+      "16": "1308cc7b781ac9ae6bfdc784aa341dc8265c888456899d90a46cdbdd5cdd1da7",
+      "21": "6608b5b38727d326b928ba80280622643fc17ff070f294d33ebbe1bbcbe15a59"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "R3_SPLIT",
+      "note": "3 rounds, same total steps",
+      "plans": [
+        "m0",
+        "m0",
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "steps": [
+        133,
+        133,
+        134
+      ],
+      "total": 21
+    }
+  },
+  "SRAND": {
+    "rounds_log": [
+      {
+        "acc_D": 0.7697453048623617,
+        "acc_V": 0.6979166666666666,
+        "k_hat": 558,
+        "k_raw": 558.3958333333335,
+        "loss_first": 5.789264678955078,
+        "loss_last": 0.4736579954624176,
+        "n_selected": 558,
+        "plan": "random",
+        "plan_s": 0.11514119990170002,
+        "selected_sha": "d7f74a8ed014ef912e59b33dcd87869c733b5ea7f53fe587773c2d27ff8c3427",
+        "skipped": false,
+        "steps": 400,
+        "t": 1,
+        "used_forget": true,
+        "used_preserve": true
+      }
+    ],
+    "seconds": {
+      "leaver": 4.471963600022718,
+      "peak_gpu_gb": 1.090783744,
+      "plan": 0.11514119990170002,
+      "recovery": 50.40324850007892,
+      "uploads": 0.0
+    },
+    "state_sha256": {
+      "1": "fb946d3c48597aa54434dd46f483e4c75476e3338b4beecd6904f0983ecd3446",
+      "2": "76bf274faaad1a904134dc0b9f586ec399bfb58e46c354dc4f783c218329bd09",
+      "3": "e85c6ff8fc385e2aef0677ef0ced28432b338446da105d29cc5094ac9acd913a",
+      "6": "3317e14b2902b71d44af84858a6795dbff77d80a2fb73952165a606abd24411b",
+      "11": "985a351befeefb28e0d3d10fd9de9d2a5eea1412d64afc558a9dd9b944103c78",
+      "16": "b94816172a61f45eae0a93257148247c201df7790e7e29f395c6cc156b2c3071",
+      "21": "d405fffc5597d4b5ac3e01dcbfa05d8e1d4cf5c215966f8a613b6bf7dc530070"
+    },
+    "variant": {
+      "beta": 1.0,
+      "name": "SRAND",
+      "note": "selection control: k-hat random members of C",
+      "plans": [
+        "random"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  }
+}

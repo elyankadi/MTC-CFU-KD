@@ -1,0 +1,12 @@
+{
+  "code": {
+    "git_commit": "80d97b2b41cc9508011bf4cc400932dbdebd99ea",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "fmnist_full",
+  "seed": 806,
+  "source": "outputs/n2/cell_fmnist_full_s806_2026-12-04T214046Z",
+  "started_utc": "2026-12-05T00:17:00Z"
+}

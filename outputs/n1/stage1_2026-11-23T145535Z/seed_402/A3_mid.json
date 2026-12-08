@@ -1,0 +1,14 @@
+{
+  "arm": "A3_mid",
+  "code": {
+    "git_commit": "bcaec67c17bd685786f7a4335f5650867d5a54ae",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "A3_mid.pt",
+  "file_sha256": "89e99726c2ddf60ae30c80db1400e269f2b08b0bc71fa9592638ca43a3b2d86b",
+  "manifest_sha256": "c7d3b905d62e315cfa4d995f33b11ec1ffa0a08cb2edb313f403cb3448e63286",
+  "seed": 402,
+  "weights_sha256": "538f3f7d28c9b2acfbede5d12f55ec4f788b7671edb9cfd2d2cf64ba4931f74b"
+}

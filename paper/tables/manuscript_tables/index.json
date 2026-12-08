@@ -1,0 +1,57 @@
+[
+ {
+  "table": 9,
+  "file": "table_09_datasets.csv",
+  "caption": "Table 9. Datasets, models and confirmatory configurations. Training examples are partitioned among ten clients, each of which keeps a stratified 10% held-out split; the official test set is used only for evaluation."
+ },
+ {
+  "table": 10,
+  "file": "table_10_fl_config.csv",
+  "caption": "Table 10. Federated training configuration shared by all methods."
+ },
+ {
+  "table": 11,
+  "file": "table_11_methods.csv",
+  "caption": "Table 11. Evaluated methods. Rounds count federated rounds after the removal request; transfers follow Eq. (30) for full participation of ten clients."
+ },
+ {
+  "table": 12,
+  "file": "table_12_hypotheses.csv",
+  "caption": "Table 12. Hypotheses and analyses frozen before the confirmatory stage. Primary tests are Holm-corrected within the primary family (three tests); secondary tests within the secondary family (23 tests)."
+ },
+ {
+  "table": 13,
+  "file": "table_13_primary.csv",
+  "caption": "Table 13. Primary family (44 configurations; Holm correction over H1, H2 and H4). Δ: paired difference in |g| (Eq. ({eq:pairdiff})); r: rank-biserial correlation; W/L/T: configurations in which MTC-CFU-KD was closer, further or tied; for H4, b and c are the discordant counts of the McNemar test. Raw and Holm-adjusted p-values are shown separately."
+ },
+ {
+  "table": 14,
+  "file": "table_14_per_dataset.csv",
+  "caption": "Table 14. Results by dataset (secondary family; Holm-adjusted p-values within the family). Columns 3 to 5: median |g|. For H1 and H2: median paired difference Δ, W/L/T counts, one-sided upper bound (H1) and Holm-adjusted p."
+ },
+ {
+  "table": 15,
+  "file": "table_15_baselines.csv",
+  "caption": "Table 15. All evaluated methods over the 44 configurations (descriptive except where Tables 13 and 17 give tests). W/L/T: configurations closer to, further from or tied with N1 in |g|. Utility columns: median differences from A^(1) in retained held-out and test accuracy. S2: configurations with any or with a hard failure. MIA: median attack AUC and median per-configuration distance from the AUC of A^(1)."
+ },
+ {
+  "table": 16,
+  "file": "table_16_s2_failures.csv",
+  "caption": "Table 16. Every S2 failure of MTC-CFU-KD and N1 in the 44 configurations. Value: accuracy of the unlearned model; replicate mean: mean over the retraining replicates used by S2; τ_m: tolerance pooled by dataset; shortfall: distance below the threshold (replicate mean minus τ_m)."
+ },
+ {
+  "table": 17,
+  "file": "table_17_components.csv",
+  "caption": "Table 17. Component and variant analyses at the frozen budgets (secondary family; raw and Holm-adjusted p-values). Rows on single components compare MTC-CFU-KD with a variant that changes one element at T=3: two-sided Wilcoxon tests on |g| and two-sided exact McNemar tests on S2 failures. Variant rows: non-inferiority tests as for H1 and one-sided McNemar tests as for H4. S2 b/c: configurations failing only under MTC-CFU-KD or its variant / only under the comparator."
+ },
+ {
+  "table": 18,
+  "file": "table_18_efficiency.csv",
+  "caption": "Table 18. Measured post-request time in seconds on the exclusive GPU for one development configuration per dataset: medians with [minimum, maximum] of three repetitions; retraining measured once. Pre-request logging: median time for all ten clients and its share of the estimated training time of M_0. Speed-up: N1 time divided by MTC-CFU-KD (3 rounds) time."
+ },
+ {
+  "table": 19,
+  "file": "table_19_synthesis.csv",
+  "caption": "Table 19. Research questions, frozen analyses and outcomes."
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "seeds": [],
+ "summary": {
+  "R1": {
+   "n": 0,
+   "median_abs_g": NaN,
+   "median_tow": NaN,
+   "median_mia": NaN,
+   "median_mia_dist": NaN,
+   "median_typ": NaN,
+   "median_d_abs_g_vs_R1": NaN,
+   "wins_abs_g_vs_R1": 0,
+   "median_d_tow_vs_R1": NaN,
+   "wins_tow_vs_R1": 0,
+   "failed_checks": 0,
+   "leaver_rounds": [],
+   "by_alpha": {}
+  }
+ },
+ "median_abs_g_by_checkpoint": {},
+ "rows": []
+}

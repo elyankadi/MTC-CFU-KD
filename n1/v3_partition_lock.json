@@ -1,0 +1,61 @@
+{
+  "kind": "n1_v3_eval_partition_lock",
+  "manifests": {
+    "701": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-29T00:58:41Z",
+      "dataset": "cifar100",
+      "file_sha256": "70c543787605f12b9a068f0a357990a75428b80b1131094689d92d90648fa084",
+      "leaver": "9",
+      "leaver_num_train": 4675,
+      "manifest_sha256": "50cf2a1e70e5094658adf4805b7eeb68ca2cd123f2fe9912af09339ed5b9974c",
+      "p_u": 0.1038911975821685,
+      "path": "n1/partitions_v3/cifar100_alpha0.5_seed701.json"
+    },
+    "702": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-29T00:58:41Z",
+      "dataset": "cifar100",
+      "file_sha256": "6c65092a163216423f9ff1420a6415cb4ab0a8c30c9aad2305503c9d86323c66",
+      "leaver": "2",
+      "leaver_num_train": 4502,
+      "manifest_sha256": "6b5da5682f7580f86ced185452d932d51d04c759c6c91982783e65d871f44243",
+      "p_u": 0.10004444444444445,
+      "path": "n1/partitions_v3/cifar100_alpha0.5_seed702.json"
+    },
+    "703": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-29T00:58:41Z",
+      "dataset": "cifar100",
+      "file_sha256": "b824fb7943c3cb973ba4bf039a55e164aadc279409e5a278693865b75ecc99b0",
+      "leaver": "1",
+      "leaver_num_train": 4735,
+      "manifest_sha256": "e7166fd39a6a8bf503cfa33fa097a13c2b0577c13f5bd52d32d9e8ecba2ee30f",
+      "p_u": 0.10522456054578991,
+      "path": "n1/partitions_v3/cifar100_alpha0.5_seed703.json"
+    },
+    "704": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-29T00:58:41Z",
+      "dataset": "cifar100",
+      "file_sha256": "10f149dc60a9c9ed40fcfb4ae1785a6a230a1af290aedd56d85a8ccd1e57d3dd",
+      "leaver": "5",
+      "leaver_num_train": 4306,
+      "manifest_sha256": "d8ad316f574146672a575469e8bc0ca44ee05c5f7929c08c526d88e8182cfc36",
+      "p_u": 0.09569314191741855,
+      "path": "n1/partitions_v3/cifar100_alpha0.5_seed704.json"
+    },
+    "705": {
+      "alpha": 0.5,
+      "created_utc": "2026-11-29T00:58:42Z",
+      "dataset": "cifar100",
+      "file_sha256": "735436b7333662b2c4548dddbc278135945c11424e593789dbf8da20a77b5b17",
+      "leaver": "8",
+      "leaver_num_train": 4765,
+      "manifest_sha256": "35a3c0052f294a43a05201657dced63086fd953e659e2fc383f0f2d6201b02c7",
+      "p_u": 0.10589124202760061,
+      "path": "n1/partitions_v3/cifar100_alpha0.5_seed705.json"
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,7 @@
+Comparison,Median Δ [95% CI],W/L/T,Raw p,Holm p,S2 b/c,Raw p (S2),Holm p (S2)
+Confidence-history vs random selection,"−0.0257 [−0.0499, −0.0139]",34/8/2,3.6 × 10⁻⁶,6.5 × 10⁻⁵,1/3,0.625,1.000
+Damped vs uncorrected size estimate,"−0.0049 [−0.0104, −0.0013]",32/10/2,3.7 × 10⁻⁴,0.0045,3/1,0.625,1.000
+Distillation vs cross-entropy anchor,"−0.0029 [−0.0098, −0.0006]",31/12/1,0.0091,0.082,3/2,1.000,1.000
+Distillation anchor vs no anchor,"−0.0042 [−0.0173, −0.0007]",29/15/0,0.061,0.485,1/5,0.219,1.000
+1-round variant vs N1 (non-inferiority),"−0.0377 [−0.0970, −0.0168]",37/7/0,1.1 × 10⁻⁶,2.0 × 10⁻⁵,35/0,2.9 × 10⁻¹¹,6.7 × 10⁻¹⁰
+Adaptive-stop variant vs N1 (non-inferiority),"−0.0041 [−0.0066, −0.0020]",32/12/0,5.0 × 10⁻⁸,1.1 × 10⁻⁶,2/2,0.688,1.000

@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "AB_GATEONLY",
+  "file": "AB_GATEONLY.pt",
+  "file_sha256": "5c749b875ea8b38e9b7f70399880e89ff0bb255e299404d5b2d5410b7a978a3e",
+  "manifest_sha256": "62c173e28587152232dbda357773210554d442a9f4cd6f4d10911aae290fac10",
+  "seed": 404,
+  "weights_sha256": "ff9779025ae409e62729c34ac7ec32c28b89541feb30c8cbaaee0f23a47f83fd"
+}

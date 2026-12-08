@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "LP_c04": {
+      "cell": "c04",
+      "label_prior": true
+    },
+    "LP_c08": {
+      "cell": "c08",
+      "label_prior": true
+    },
+    "LP_c11": {
+      "cell": "c11",
+      "label_prior": true
+    }
+  },
+  "code": {
+    "git_commit": "174286f2801dbee7270845d7d8bf7a4c6572b8f9",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "seed": 438,
+  "source_cell": "outputs/n1/mtc_eval_s438_2026-11-28T020518Z/a1_s438",
+  "started_utc": "2026-12-04T23:53:32Z"
+}

@@ -1,0 +1,9 @@
+Setting,Value
+Clients; participation,"K=10; all clients in every round, in ascending client order"
+Original training,T_l=100 FedAvg rounds from a seeded initialization
+Local training,"one epoch of SGD, learning rate 0.01, momentum 0.9, no dampening or Nesterov momentum, batch size 64 (last batch kept), no weight decay, no gradient clipping, constant learning rate, optimizer state reset every round"
+Aggregation,"weights n_k/n over participating clients (training examples only), accumulated in double precision"
+Data handling,no augmentation; 10% stratified held-out split per client; official test set for evaluation only
+Confidence logging,"rounds 5, 10, 15, …, 100 (20 logged rounds); see the paragraph below Table 10"
+Exact retraining,"nine retained clients, same recipe, 100 rounds, three replicates A^(1), A^(2), A^(3)"
+Numerical settings,"float32 training without mixed precision, deterministic kernels, TF32 disabled"

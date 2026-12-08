@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "AB_NOBOUND",
+  "file": "AB_NOBOUND.pt",
+  "file_sha256": "f33ace55e19b0b7fd18bfeeb84193b2a83f979d231a218c112c67ba0229a0681",
+  "manifest_sha256": "cb7c13356e69af673291bfbd4e82dfbaa02e96d608b48152f3bca1f24c5b4686",
+  "seed": 401,
+  "weights_sha256": "ea9ec43707cdd0e761aed5d7c115ff2baa17aaba830db618f6668f7f93e9d7f7"
+}

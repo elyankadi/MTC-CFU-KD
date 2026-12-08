@@ -1,0 +1,82 @@
+{
+  "alpha": 1.0,
+  "dataset": "cifar100",
+  "gpu": "NVIDIA RTX A4500",
+  "preflight": {
+    "auth": {
+      "alpha": {
+        "711-720": 0.1,
+        "721-730": 1.0
+      },
+      "authorized_by": "Elyan (session approval of Option C core, 1 Dec 2026)",
+      "dataset": "cifar100",
+      "excluded": [
+        "A2",
+        "ablations"
+      ],
+      "gpu_cap_hours": 12.0,
+      "methods": [
+        "MTC-CFU (frozen)",
+        "CFU (reconstruction c01)",
+        "RO",
+        "PGA",
+        "FedOSD (adapted)",
+        "FedMemPrune (adapted)"
+      ],
+      "note": "Extension of the evaluation of frozen MTC-CFU; no tuning, no algorithm change, no outcome-dependent stopping. Additional GPU time requires the authors' approval.",
+      "references": [
+        "A100",
+        "B100",
+        "C100"
+      ],
+      "schema": 1,
+      "seeds": [
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730
+      ],
+      "spec_sha256": "fb2e8a49052ac9bb9c26ec7dbac4404b40caf7de33ef83842737aaef2c1d3bdf",
+      "stage": "n1_extended_cifar100_X100"
+    },
+    "checks": {
+      "data": "{'data_batch_1': 'af47ed3a3d24246653b770512c610ebc03d74bb0e114b503ba0b67af6510ad8c', 'data_batch_2': 'aed763d133a1816a3088ce22b9e65846317110d8d9c93fda36f103483ae4f276', 'data_batch_3': '7e51666b9f3c1d5315500cf8e3092df30039f07cfdb0e776ac28cc30da541c81', 'data_batch_4': '482c1583fe2e81b55c954bcfa1b002417a2bb46242910e488e964bd7919ee7bd', 'data_batch_5': 'cdb1217653f362c7f27e5b58980a94cb89508959c1a9fc35533879b0a3fd2f9f', 'test_batch': 'e7f59d940dae02607786d66986325b26bfa5387f4a496623b9c9386e98f66a87'}",
+      "free_gb": 903.0,
+      "gpu": {
+        "gpu": "NVIDIA RTX A4500",
+        "memory_used_mib": 954
+      },
+      "reboot": {
+        "checked": true
+      }
+    },
+    "code": {
+      "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+      "git_dirty": false,
+      "snapshot_scope": "src/**/*.py + configs/*.json",
+      "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+    },
+    "gpu_spent_before_s": 16115.489981299266,
+    "spec_sha256": "fb2e8a49052ac9bb9c26ec7dbac4404b40caf7de33ef83842737aaef2c1d3bdf"
+  },
+  "seed": 725,
+  "started_utc": "2026-12-01T19:42:41Z",
+  "torch": "2.10.0+cu128",
+  "x100_spec_sha256": "fb2e8a49052ac9bb9c26ec7dbac4404b40caf7de33ef83842737aaef2c1d3bdf"
+}

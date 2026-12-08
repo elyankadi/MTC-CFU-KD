@@ -1,0 +1,215 @@
+{
+  "arms": {
+    "DC": {
+      "beta": 1.0,
+      "name": "DC",
+      "note": "corrected estimator (reference)",
+      "plans": [
+        "dc"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "DMP": {
+      "beta": 1.0,
+      "name": "DMP",
+      "note": "damped estimator k_mix",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "DMP_FL": {
+      "beta": 1.0,
+      "name": "DMP_FL",
+      "note": "",
+      "plans": [
+        "mix_fl"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "FL": {
+      "beta": 1.0,
+      "name": "FL",
+      "note": "final-loss selection",
+      "plans": [
+        "m0_fl"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "PKD": {
+      "beta": 1.0,
+      "name": "PKD",
+      "note": "KD preservation",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "PKD_DMP": {
+      "beta": 1.0,
+      "name": "PKD_DMP",
+      "note": "",
+      "plans": [
+        "mix"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "PKD_DMP_FL": {
+      "beta": 1.0,
+      "name": "PKD_DMP_FL",
+      "note": "",
+      "plans": [
+        "mix_fl"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "PKD_FL": {
+      "beta": 1.0,
+      "name": "PKD_FL",
+      "note": "",
+      "plans": [
+        "m0_fl"
+      ],
+      "preserve": "kd",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "R1": {
+      "beta": 1.0,
+      "name": "R1",
+      "note": "frozen MTC-CFU",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "R1_K800": {
+      "beta": 1.0,
+      "name": "R1_K800",
+      "note": "control: compute",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        800
+      ],
+      "total": 21
+    },
+    "R2_DOUBLE": {
+      "beta": 1.0,
+      "name": "R2_DOUBLE",
+      "note": "control: participation",
+      "plans": [
+        "m0",
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1,
+        2
+      ],
+      "steps": [
+        400,
+        400
+      ],
+      "total": 21
+    },
+    "SRAND": {
+      "beta": 1.0,
+      "name": "SRAND",
+      "note": "control: random selection",
+      "plans": [
+        "random"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "code": {
+    "git_commit": "1af452a3b0c27de5dac391c7adba2cbcef379fea",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar10",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.1,
+    "manifest_sha256": "78460aaedd1fc458fcddfc9abf1160c39349414b7801c2ad9a709ee179447651",
+    "path": "n1/partitions_val/cifar10_alpha0.1_seed448.json"
+  },
+  "seed": 448,
+  "source": "<USER_HOME>/Desktop/FU-WATFA-n1/outputs/n1/val_eval_s448_2026-11-28T222409Z/a0.1_s448",
+  "started_utc": "2026-12-04T21:39:11Z"
+}

@@ -1,0 +1,63 @@
+{
+  "completed": true,
+  "failures": {},
+  "finished_utc": "2026-11-24T19:08:40Z",
+  "gpu_hours": 2.1478122219722233,
+  "gpu_seconds": 7732.123999100004,
+  "inputs_unchanged": true,
+  "integrity": {
+    "426": {
+      "init_distinct": true,
+      "manifest": {
+        "alpha": 1.0,
+        "file_sha256": "a65eb76f4456474257dbd89e1d0bf3bce6f76dac2e3e884f9c4c560e8c08e4af",
+        "manifest_sha256": "4ee5fdc29f4b245108b2e84989aab3b25a21e5dd0ee7216cd18d8b1b1e3e2af1",
+        "path": "n1/partitions/cifar10_alpha1.0_seed426.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "427": {
+      "init_distinct": true,
+      "manifest": {
+        "alpha": 1.0,
+        "file_sha256": "031aaadc26490e7ad7ee83221d8c7eca499d33257a45043dc8e45df095d2eb1c",
+        "manifest_sha256": "530b5aa153c11d44dfc8a26d6ed99e61421b4fa2f621044447fa4284fb5b40df",
+        "path": "n1/partitions/cifar10_alpha1.0_seed427.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "428": {
+      "init_distinct": true,
+      "manifest": {
+        "alpha": 1.0,
+        "file_sha256": "a3530835e240efbc5a10c2bc7994a7209220b160fac5304f9a929e10737ed0cd",
+        "manifest_sha256": "5c1f2c0f0ebe1ce2480cb09968189d8c1a35b111d6445e3fa70d9a6c4a126f08",
+        "path": "n1/partitions/cifar10_alpha1.0_seed428.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "429": {
+      "init_distinct": true,
+      "manifest": {
+        "alpha": 1.0,
+        "file_sha256": "9e0a5f74c9743c32d721734c4d40109303690bef6c7a4934968039158906502a",
+        "manifest_sha256": "443911dea9209d39c392201c77e590329ad1980bc23e375fde5ce763134e8b0b",
+        "path": "n1/partitions/cifar10_alpha1.0_seed429.json"
+      },
+      "uploads_reaggregate_equal": true
+    },
+    "430": {
+      "init_distinct": true,
+      "manifest": {
+        "alpha": 1.0,
+        "file_sha256": "b74ac0d7525ce42165b554e74597d19b2139b04434e054454522725f159a3cc5",
+        "manifest_sha256": "c8a47fee19ca9149afcc584f806674890f6bbb96950c7fbc593a31268a6317e7",
+        "path": "n1/partitions/cifar10_alpha1.0_seed430.json"
+      },
+      "uploads_reaggregate_equal": true
+    }
+  },
+  "integrity_ok": true,
+  "kappa_star": 2.0,
+  "process_wall_seconds": 7739.803442600009
+}

@@ -1,0 +1,1167 @@
+{
+  "order": [
+    "k10_t1",
+    "k10_t2",
+    "k10_t5",
+    "k5_t1",
+    "k5_t2",
+    "k5_t5",
+    "k20_t1",
+    "k20_t2",
+    "k20_t5"
+  ],
+  "per_seed": {
+    "401": {
+      "k10_t1": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.3617106877160363,
+          "depth_mean": 0.46418441797462745,
+          "flags": [],
+          "m_audit": 164,
+          "m_ctrl": 165,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.0,
+          "d_test": 0.0025000000000000577
+        },
+        "m": 329,
+        "m0m_sha256": "d4066d1ea36fd8f340d0ec01cbe128c3592a1bbe8312f2a59427456abee21a52",
+        "m_audit": 164,
+        "m_ctrl": 165,
+        "marking_stats": {
+          "mean_loss": 0.29606766482398017,
+          "passes": 1,
+          "steps": 66
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 420,
+        "y_tilde": 1
+      },
+      "k10_t2": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.3692581854983783,
+          "depth_mean": 0.4675262957736835,
+          "flags": [],
+          "m_audit": 164,
+          "m_ctrl": 165,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.0006616674018526947,
+          "d_test": 0.0020000000000000018
+        },
+        "m": 329,
+        "m0m_sha256": "ef9da6e958921afff65b6380f956fc7ad68d22ed05f102e572fdb32b6b2eecc6",
+        "m_audit": 164,
+        "m_ctrl": 165,
+        "marking_stats": {
+          "mean_loss": 0.23786276369938666,
+          "passes": 2,
+          "steps": 132
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 420,
+        "y_tilde": 1
+      },
+      "k10_t5": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.5259336778891943,
+          "depth_mean": 0.6266564822790591,
+          "flags": [],
+          "m_audit": 164,
+          "m_ctrl": 165,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.00044111160123505577,
+          "d_test": 0.0010000000000000009
+        },
+        "m": 329,
+        "m0m_sha256": "2fe02be7317bd29130cba72d30c6df9fd1dd50483fc03f97e91a1cdab61ee74a",
+        "m_audit": 164,
+        "m_ctrl": 165,
+        "marking_stats": {
+          "mean_loss": 0.13820380203867003,
+          "passes": 5,
+          "steps": 330
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 420,
+        "y_tilde": 1
+      },
+      "k20_t1": {
+        "cls": 9,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 526,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 839,
+        "structural_ok": false,
+        "y_tilde": 9
+      },
+      "k20_t2": {
+        "cls": 9,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 526,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 839,
+        "structural_ok": false,
+        "y_tilde": 9
+      },
+      "k20_t5": {
+        "cls": 9,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 526,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 839,
+        "structural_ok": false,
+        "y_tilde": 9
+      },
+      "k5_t1": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.25632320200697806,
+          "depth_mean": 0.3886066987620505,
+          "flags": [],
+          "m_audit": 91,
+          "m_ctrl": 91,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": -0.0006616674018526947,
+          "d_test": 0.000500000000000056
+        },
+        "m": 182,
+        "m0m_sha256": "bf85ff174604f3d1174c9cf6e2149e25dc4a7a59f1e5dff9cf71ad402e23047a",
+        "m_audit": 91,
+        "m_ctrl": 91,
+        "marking_stats": {
+          "mean_loss": 0.20259358796617338,
+          "passes": 1,
+          "steps": 66
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 210,
+        "y_tilde": 1
+      },
+      "k5_t2": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.2864169525733595,
+          "depth_mean": 0.4070948835821071,
+          "flags": [],
+          "m_audit": 91,
+          "m_ctrl": 91,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": -0.0035288928098808903,
+          "d_test": 0.0016000000000000458
+        },
+        "m": 182,
+        "m0m_sha256": "e7dea4e1f9f8aebea02cb102da643cee2724b35efaa1d3f11e79c87ef06f0d91",
+        "m_audit": 91,
+        "m_ctrl": 91,
+        "marking_stats": {
+          "mean_loss": 0.17756129682220426,
+          "passes": 2,
+          "steps": 132
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 210,
+        "y_tilde": 1
+      },
+      "k5_t5": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 0.3386220480332304,
+          "depth_mean": 0.469807477287771,
+          "flags": [],
+          "m_audit": 91,
+          "m_ctrl": 91,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 9,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": -0.001985002205557973,
+          "d_test": 0.0020999999999999908
+        },
+        "m": 182,
+        "m0m_sha256": "28a9a1c4aae838d67c4756f0fe9ab5909bb1f9020ec1f7eee7c1b05ff547f88a",
+        "m_audit": 91,
+        "m_ctrl": 91,
+        "marking_stats": {
+          "mean_loss": 0.10606738974684758,
+          "passes": 5,
+          "steps": 330
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 210,
+        "y_tilde": 1
+      }
+    },
+    "402": {
+      "k10_t1": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 324,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 587,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k10_t2": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 324,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 587,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k10_t5": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 324,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 587,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t1": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 541,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1174,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t2": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 541,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1174,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t5": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 541,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1174,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k5_t1": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 1.5155988692688893,
+          "depth_mean": 1.7914780114941995,
+          "flags": [],
+          "m_audit": 96,
+          "m_ctrl": 97,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 2,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": -0.0018390804597702148,
+          "d_test": -0.0034000000000000696
+        },
+        "m": 193,
+        "m0m_sha256": "c95a14f7bd9b6d2e9157e6105ebf4beb84695fba905300e081ed9ebc21816bcb",
+        "m_audit": 96,
+        "m_ctrl": 97,
+        "marking_stats": {
+          "mean_loss": 0.2979972010881369,
+          "passes": 1,
+          "steps": 92
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 294,
+        "y_tilde": 0
+      },
+      "k5_t2": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 1.5981405283048278,
+          "depth_mean": 1.8796152557279846,
+          "flags": [],
+          "m_audit": 96,
+          "m_ctrl": 97,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 2,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.00505747126436773,
+          "d_test": -0.0038000000000000256
+        },
+        "m": 193,
+        "m0m_sha256": "e304398d3c3cc8498da24dc7f2f00616dfa8003b1b6467a2a392cf21a121dc98",
+        "m_audit": 96,
+        "m_ctrl": 97,
+        "marking_stats": {
+          "mean_loss": 0.21493361707541972,
+          "passes": 2,
+          "steps": 184
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 294,
+        "y_tilde": 0
+      },
+      "k5_t5": {
+        "checks": {
+          "codes": [],
+          "depth_lb": 1.6056987152399422,
+          "depth_mean": 1.8659132860760785,
+          "flags": [],
+          "m_audit": 96,
+          "m_ctrl": 97,
+          "ok": true,
+          "structural_ok": true
+        },
+        "cls": 2,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.002988505747126391,
+          "d_test": -0.0030999999999999917
+        },
+        "m": 193,
+        "m0m_sha256": "f1d5c8252c1f9411e26bc7bcc7639179073f3fce80a426ef70dc0e6a14c14537",
+        "m_audit": 96,
+        "m_ctrl": 97,
+        "marking_stats": {
+          "mean_loss": 0.10132516038616773,
+          "passes": 5,
+          "steps": 460
+        },
+        "p1_ok": true,
+        "p2_ok": true,
+        "pool": 294,
+        "y_tilde": 0
+      }
+    },
+    "421": {
+      "k10_t1": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.2254211771969972,
+          "depth_mean": -0.17745560408904065,
+          "flags": [],
+          "m_audit": 423,
+          "m_ctrl": 423,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.02524752475247527,
+          "d_test": 0.006099999999999994
+        },
+        "m": 846,
+        "m0m_sha256": "7b2c2d69b4ea7fdbb21c1a6e27b53bb44d9abea79d883f32115f2a2c2a4d286d",
+        "m_audit": 423,
+        "m_ctrl": 423,
+        "marking_stats": {
+          "mean_loss": 0.206335943624755,
+          "passes": 1,
+          "steps": 135
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 864,
+        "y_tilde": 3
+      },
+      "k10_t2": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.22221240009824836,
+          "depth_mean": -0.17335751073645447,
+          "flags": [],
+          "m_audit": 423,
+          "m_ctrl": 423,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.027722772277227747,
+          "d_test": 0.011900000000000022
+        },
+        "m": 846,
+        "m0m_sha256": "09f78a787064cab37b89efbac633df433ace708385ca9bde365ab24ddf4a15c3",
+        "m_audit": 423,
+        "m_ctrl": 423,
+        "marking_stats": {
+          "mean_loss": 0.17395762106961488,
+          "passes": 2,
+          "steps": 270
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 864,
+        "y_tilde": 3
+      },
+      "k10_t5": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.13771558484385216,
+          "depth_mean": -0.08536250327958177,
+          "flags": [],
+          "m_audit": 423,
+          "m_ctrl": 423,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.027722772277227747,
+          "d_test": 0.00990000000000002
+        },
+        "m": 846,
+        "m0m_sha256": "bab398bbd7c90e93f80d9f35cd10f32bc4eac6b0ec42dfb2708274545027d0bf",
+        "m_audit": 423,
+        "m_ctrl": 423,
+        "marking_stats": {
+          "mean_loss": 0.11360558908316724,
+          "passes": 5,
+          "steps": 675
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 864,
+        "y_tilde": 3
+      },
+      "k20_t1": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.06992403435325927,
+          "depth_mean": -0.0412588103974005,
+          "flags": [],
+          "m_audit": 836,
+          "m_ctrl": 836,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.034405940594059436,
+          "d_test": 0.005400000000000071
+        },
+        "m": 1672,
+        "m0m_sha256": "1ba883b463658125dada5ff890675dd0e99f7fad2fd17f3d3290a7bf0ddb59c8",
+        "m_audit": 836,
+        "m_ctrl": 836,
+        "marking_stats": {
+          "mean_loss": 0.25627579153901875,
+          "passes": 1,
+          "steps": 135
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 1728,
+        "y_tilde": 3
+      },
+      "k20_t2": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.22682893623555556,
+          "depth_mean": -0.19925564500234225,
+          "flags": [],
+          "m_audit": 836,
+          "m_ctrl": 836,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.030940594059405968,
+          "d_test": 0.008199999999999985
+        },
+        "m": 1672,
+        "m0m_sha256": "39a47c71058c79edfd4c03fe1155326ba78774e7530c2ea96d0d85195a758dfe",
+        "m_audit": 836,
+        "m_ctrl": 836,
+        "marking_stats": {
+          "mean_loss": 0.2179460150034136,
+          "passes": 2,
+          "steps": 270
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 1728,
+        "y_tilde": 3
+      },
+      "k20_t5": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.15488456307297463,
+          "depth_mean": -0.1238149439990664,
+          "flags": [],
+          "m_audit": 836,
+          "m_ctrl": 836,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.02945544554455448,
+          "d_test": 0.00990000000000002
+        },
+        "m": 1672,
+        "m0m_sha256": "481e2e68d8ddc6d8b1ced21ccac1e66974dca9088b9a21bbcca5d1b7b87d3c2f",
+        "m_audit": 836,
+        "m_ctrl": 836,
+        "marking_stats": {
+          "mean_loss": 0.15948591091274344,
+          "passes": 5,
+          "steps": 675
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 1728,
+        "y_tilde": 3
+      },
+      "k5_t1": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.32428263115700123,
+          "depth_mean": -0.24473415308594437,
+          "flags": [],
+          "m_audit": 211,
+          "m_ctrl": 211,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.02648514851485151,
+          "d_test": 0.012800000000000034
+        },
+        "m": 422,
+        "m0m_sha256": "3afa6a8ad565f2f3be772a5534f1074fe2b47ca18ddc3614320cad832bd5cd52",
+        "m_audit": 211,
+        "m_ctrl": 211,
+        "marking_stats": {
+          "mean_loss": 0.1533761878398395,
+          "passes": 1,
+          "steps": 135
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 432,
+        "y_tilde": 3
+      },
+      "k5_t2": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.19282305830421503,
+          "depth_mean": -0.12730037897150692,
+          "flags": [],
+          "m_audit": 211,
+          "m_ctrl": 211,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.029207920792079234,
+          "d_test": 0.014900000000000024
+        },
+        "m": 422,
+        "m0m_sha256": "975e93ff3973bfa693f85788d045f0d2c60c07f4a827fad26cc4e6c1adea4b7b",
+        "m_audit": 211,
+        "m_ctrl": 211,
+        "marking_stats": {
+          "mean_loss": 0.1356831835765042,
+          "passes": 2,
+          "steps": 270
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 432,
+        "y_tilde": 3
+      },
+      "k5_t5": {
+        "checks": {
+          "codes": [
+            "SHALLOW_MARKING",
+            "DEPTH_NOT_SIGNIFICANT"
+          ],
+          "depth_lb": -0.2546953806246786,
+          "depth_mean": -0.1689792547776307,
+          "flags": [],
+          "m_audit": 211,
+          "m_ctrl": 211,
+          "ok": false,
+          "structural_ok": true
+        },
+        "cls": 5,
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "cost": {
+          "d_r_val": 0.028217821782178243,
+          "d_test": 0.013299999999999979
+        },
+        "m": 422,
+        "m0m_sha256": "90f1f258acfd83791ca90d7dc2838909d08ef7a252da39cb0d0547c116534407",
+        "m_audit": 211,
+        "m_ctrl": 211,
+        "marking_stats": {
+          "mean_loss": 0.09691136259864186,
+          "passes": 5,
+          "steps": 675
+        },
+        "p1_ok": false,
+        "p2_ok": true,
+        "pool": 432,
+        "y_tilde": 3
+      }
+    },
+    "426": {
+      "k10_t1": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 246,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 538,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k10_t2": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 246,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 538,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k10_t5": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 10,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 246,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 538,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t1": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 413,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1076,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t2": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 413,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1076,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k20_t5": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 20,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 413,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 1076,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k5_t1": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 1,
+          "zeta": 0.1
+        },
+        "m": 135,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 269,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k5_t2": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 2,
+          "zeta": 0.1
+        },
+        "m": 135,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 269,
+        "structural_ok": false,
+        "y_tilde": 2
+      },
+      "k5_t5": {
+        "cls": 2,
+        "codes": [
+          "LABEL_NOT_ERRONEOUS"
+        ],
+        "config": {
+          "batch_size": 64,
+          "delta_mark": 0.1,
+          "kappa_pct": 5,
+          "m_min": 10,
+          "n_boot": 5000,
+          "n_checkpoints": 4,
+          "t_ft": 5,
+          "zeta": 0.1
+        },
+        "m": 135,
+        "p1_ok": false,
+        "p2_ok": false,
+        "pool": 269,
+        "structural_ok": false,
+        "y_tilde": 2
+      }
+    }
+  },
+  "selected": null
+}

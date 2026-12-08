@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite the article below once it is published."
 title: "MTC-CFU-KD: reproducibility release"
 type: software
-version: "1.0.0-manuscript"
+version: "1.1.0"
 license: MIT
 repository-code: "https://github.com/elyankadi/MTC-CFU-KD"
 url: "https://github.com/elyankadi/MTC-CFU-KD"

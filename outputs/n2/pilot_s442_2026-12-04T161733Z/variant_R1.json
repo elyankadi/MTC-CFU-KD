@@ -1,0 +1,54 @@
+{
+  "reproduces_frozen_MTC_r20": true,
+  "rounds_log": [
+    {
+      "acc_D": 0.8822372733231374,
+      "acc_V": 0.7642436149312377,
+      "k_hat": 540,
+      "k_raw": 540.0569744597249,
+      "loss_first": 2.0181665420532227,
+      "loss_last": 0.10228422284126282,
+      "n_selected": 540,
+      "plan": "m0",
+      "plan_s": 0.050305600045248866,
+      "selected_sha": "9291e56bbf89e4d90792e474a2266ed8ae1d4aaf0af3ef86708035d715d5fb4c",
+      "skipped": false,
+      "steps": 400,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 3.4059515001717955,
+    "peak_gpu_gb": 0.931400192,
+    "plan": 0.050305600045248866,
+    "recovery": 54.07807160005905,
+    "uploads": 3.3413002998568118
+  },
+  "state_sha256": {
+    "1": "4c80641bd1276006fc053393113e43a690a3d76d34c6d622202f2a458ea65f7a",
+    "2": "0d508a6573d3138ddfc99a7153edf05af7739afe21ccc5205d889b52b0a43c63",
+    "3": "0659374fb71e03fd8d85fe227f8037f8bd4b41b64334cf492a0d1d4dda0388d7",
+    "6": "6324d587f1f6f70e1a3059b91edadcf7b801deb1f32136476fb53e037e92cc86",
+    "11": "300168b46fcabe0f32f835e41a76bd00c0c4d886c6b70934d499cdc9d9f3bb71",
+    "16": "e7d9bc216081b41fbbe4f700718b8a076bfdc69bc4b39d38bc27cde3fc54190c",
+    "21": "cff62042defbb77c60af1af87ade2e8946745c3ca7b7477ed83862dddb997914"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "R1",
+    "note": "frozen MTC-CFU (1 leaver round, K=400)",
+    "plans": [
+      "m0"
+    ],
+    "preserve": "ce",
+    "rounds": [
+      1
+    ],
+    "steps": [
+      400
+    ],
+    "total": 21
+  }
+}

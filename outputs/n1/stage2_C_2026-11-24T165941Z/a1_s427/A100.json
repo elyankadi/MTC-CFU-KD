@@ -1,0 +1,21 @@
+{
+  "alpha": 1.0,
+  "arm": "A100",
+  "code": {
+    "git_commit": "61cb76207fe832c8a1917814591ff6c22907d8f6",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "A100.pt",
+  "file_sha256": "393b44e0c4311ae99fa894432cbd2fb87c01ef0ec8a7334b870b54df54d4b60a",
+  "global_round": 100,
+  "manifest_sha256": "530b5aa153c11d44dfc8a26d6ed99e61421b4fa2f621044447fa4284fb5b40df",
+  "provenance": {
+    "kind": "retrain_a",
+    "seed": 427,
+    "theta_init_sha256": "78bf280617f9132920127a9801cbc85b88a4d27f9fe9174ecfce87c046a7f22f"
+  },
+  "seed": 427,
+  "weights_sha256": "9af5ac4d265102beb3923544287ff7ba580147e30c64b0b402aace7f9f5d0cd2"
+}

@@ -1,0 +1,52 @@
+{
+  "arms": {
+    "DMP_FL": {
+      "beta": 1.0,
+      "name": "DMP_FL",
+      "note": "",
+      "plans": [
+        "mix_fl"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    },
+    "R1": {
+      "beta": 1.0,
+      "name": "R1",
+      "note": "frozen MTC-CFU",
+      "plans": [
+        "m0"
+      ],
+      "preserve": "ce",
+      "rounds": [
+        1
+      ],
+      "steps": [
+        400
+      ],
+      "total": 21
+    }
+  },
+  "code": {
+    "git_commit": "0af048bd8a750d750f1935aebc003bb5f8217cb4",
+    "git_dirty": true,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar10",
+  "gpu": "NVIDIA RTX A4500",
+  "manifest": {
+    "alpha": 0.5,
+    "manifest_sha256": "7a88712989a1c4213f8e720b6d35abb5026b204b1dab2f3672ddbc326869aa87",
+    "path": "n1/partitions_mtc/cifar10_alpha0.5_seed434.json"
+  },
+  "seed": 434,
+  "source": "<USER_HOME>/Desktop/FU-WATFA-n1/outputs/n1/mtc_eval_s434_2026-11-27T233155Z/a0.5_s434",
+  "started_utc": "2026-12-04T17:41:58Z"
+}

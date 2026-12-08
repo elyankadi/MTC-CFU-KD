@@ -1,0 +1,81 @@
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+<USER_HOME>\Desktop\FU-WATFA-n1\src\calibrate.py:154: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log["L"].append(float(L))
+adapter cifar100 100 <USER_HOME>/Desktop/FU-WATFA/data_v3/cifar100-batches-py
+X100 driver stop: all seeds done or missing

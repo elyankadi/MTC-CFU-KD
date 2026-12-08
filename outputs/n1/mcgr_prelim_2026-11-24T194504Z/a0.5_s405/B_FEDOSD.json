@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "B_FEDOSD",
+  "file": "B_FEDOSD.pt",
+  "file_sha256": "557f0371d09f569ae2ab648d6f9a73ff0a2c14d24774d98b549cdbe1473f88ac",
+  "manifest_sha256": "57c6f9001065b3a0a1d28de386c1e7babc79e23ea174d29768e3026718341edd",
+  "seed": 405,
+  "weights_sha256": "618f4f27dad2a1d0536d39d7d50be1d08694b761d17c2d89c206c5c6512ea8aa"
+}

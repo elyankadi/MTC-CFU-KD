@@ -1,0 +1,14 @@
+{
+  "arm": "A3",
+  "code": {
+    "git_commit": "bcaec67c17bd685786f7a4335f5650867d5a54ae",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "A3.pt",
+  "file_sha256": "747883366f3cf943e4ff1f3e6919067451b9524b2e22f72aacd5a272807d5923",
+  "manifest_sha256": "c7d3b905d62e315cfa4d995f33b11ec1ffa0a08cb2edb313f403cb3448e63286",
+  "seed": 402,
+  "weights_sha256": "afb3bf5a172fd33a63ad0a6fc00a1778a5e53f45dcdd8d1250eb84cf2618ee3e"
+}

@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "arm": "AB_NOGATE",
+  "file": "AB_NOGATE.pt",
+  "file_sha256": "591aee34f0a549a3eadc0963d6c822e399ecf7103c2d1b45084c45a93455c414",
+  "manifest_sha256": "57c6f9001065b3a0a1d28de386c1e7babc79e23ea174d29768e3026718341edd",
+  "seed": 405,
+  "weights_sha256": "e749ebea69eaa8fcf8ecea3133893075dfbde462e6c735f46f94cce7db791658"
+}

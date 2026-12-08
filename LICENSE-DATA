@@ -7,6 +7,8 @@ Commons Attribution 4.0 International License (CC BY 4.0):
 
   - outputs/      per-configuration results, logs and timing records
   - results/      output of the frozen statistical analysis
+  - data/         data dictionary, stage manifest and summary tables of the
+                  prototype and development stages
   - paper/        manuscript tables, figures and their data files
                   (the Python scripts in paper/ are code and fall under LICENSE)
   - docs/, README.md and the Markdown specification and protocol files in n2/

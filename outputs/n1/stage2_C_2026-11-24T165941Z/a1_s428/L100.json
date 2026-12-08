@@ -1,0 +1,17 @@
+{
+  "alpha": 1.0,
+  "arm": "L100",
+  "code": {
+    "git_commit": "61cb76207fe832c8a1917814591ff6c22907d8f6",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "L100.pt",
+  "file_sha256": "2c0112f8036674a55063c49f98b3c61404bff73dbf3f5f880faf9247f4847b10",
+  "global_round": 100,
+  "kind": "leaver_upload",
+  "manifest_sha256": "5c1f2c0f0ebe1ce2480cb09968189d8c1a35b111d6445e3fa70d9a6c4a126f08",
+  "seed": 428,
+  "weights_sha256": "f46044a79c7ab7ef8f845bc52df8e4882fd6c259c750043eecb1c1b05894572f"
+}

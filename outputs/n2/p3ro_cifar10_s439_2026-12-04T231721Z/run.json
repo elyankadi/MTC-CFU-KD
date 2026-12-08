@@ -1,0 +1,12 @@
+{
+  "code": {
+    "git_commit": "174286f2801dbee7270845d7d8bf7a4c6572b8f9",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "dataset": "cifar10",
+  "seed": 439,
+  "source": "<USER_HOME>/Desktop/FU-WATFA-n1/outputs/n1/mtc_eval_s439_2026-11-28T024247Z/a1_s439",
+  "started_utc": "2026-12-04T23:17:21Z"
+}

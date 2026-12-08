@@ -1,0 +1,73 @@
+{
+  "rounds_log": [
+    {
+      "acc_D": 0.8822372733231374,
+      "acc_V": 0.7642436149312377,
+      "k_hat": 540,
+      "k_raw": 540.0569744597249,
+      "loss_first": 2.0181665420532227,
+      "loss_last": 0.10228422284126282,
+      "n_selected": 540,
+      "plan": "m0",
+      "plan_s": 0.050305600045248866,
+      "selected_sha": "9291e56bbf89e4d90792e474a2266ed8ae1d4aaf0af3ef86708035d715d5fb4c",
+      "skipped": false,
+      "steps": 400,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    },
+    {
+      "acc_D": 0.8263054402447018,
+      "acc_V": 0.7288801571709234,
+      "k_hat": 446,
+      "k_raw": 445.91552062868374,
+      "loss_first": 3.6982154846191406,
+      "loss_last": 0.059906505048274994,
+      "n_selected": 446,
+      "plan": "replan",
+      "plan_s": 0.06885480019263923,
+      "selected_sha": "8c2020220a005ecbd25e3e9d8dbc8e1327ae0e3765911531ac3ba541483507ba",
+      "skipped": false,
+      "steps": 400,
+      "t": 2,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 7.376567099941894,
+    "peak_gpu_gb": 0.962468864,
+    "plan": 0.1191604002378881,
+    "recovery": 51.927928700111806,
+    "uploads": 0.0
+  },
+  "state_sha256": {
+    "1": "4c80641bd1276006fc053393113e43a690a3d76d34c6d622202f2a458ea65f7a",
+    "2": "6fc560b8f8b4d96ad4d48d32d75f5ed65a37da8432fc61eb805f79df17c8ed72",
+    "3": "ef6d0bddaf33125623f6a49c0c83267e24460abdc3f083fe288b565a6275774f",
+    "6": "e5adf9a4e1d1059f3a6c45b52cd1ce9dadeb86dde8189e5b0be75faf3605504c",
+    "11": "970d5bb27088f91e4a898d32164cfc11b5cd628f324254a38f6b18850c0d4be5",
+    "16": "91d5355cb91ffd5f71d9bc13969dd4eb08868263990a427c1f89718857bc008a",
+    "21": "f830e958fc7e3b931df1170c77871d36a6c0e4f687d60defec7bc5a37c4f4cce"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "R2_REPLAN",
+    "note": "2nd round re-estimates k, S, targets",
+    "plans": [
+      "m0",
+      "replan"
+    ],
+    "preserve": "ce",
+    "rounds": [
+      1,
+      2
+    ],
+    "steps": [
+      400,
+      400
+    ],
+    "total": 21
+  }
+}

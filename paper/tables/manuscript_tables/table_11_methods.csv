@@ -1,0 +1,13 @@
+Method,Role,Status,Rounds,Description and settings
+MTC-CFU-KD,proposed (primary),frozen implementation,3,"Section 4 and Table 6; one round with the departing client, two retained-only recovery rounds"
+"MTC-CFU-KD, 1 round",secondary variant,frozen,1,"incorporation round only, no recovery"
+"MTC-CFU-KD, adaptive stop",secondary variant,frozen,6 to 21,stops at the first round t ≥ 6 at which the lowest retained training loss so far improved by less than 5% over the last three rounds; otherwise 21 rounds
+N1,initial prototype,frozen,21,"uncorrected size hatκ, cross-entropy preservation, 20 recovery rounds"
+Component variants,ablations,frozen code paths,1 and 3,cross-entropy anchor; no anchor; random selection from C; uncorrected size hatκ (one change each)
+Retained-only training,matched-budget control,shared recipe,"1, 3, 20",FedAvg rounds of the retained clients from M_0 without any unlearning step
+Exact retraining,reference,shared recipe,100,"three replicates; A^(1) is the reference, A^(2) and A^(3) measure retraining variability"
+CFU,published baseline,reconstructed,20,"contrastive fine-tuning by the requesting client and server-side calibration with data-free distillation, all clients in every round; γ=0.2, learning rate 0.001, 50 steps (pre-declared selection rule)"
+"CFU, sensitivity setting",sensitivity check,reconstructed,20,"as CFU with γ=0.8, learning rate 0.01, 500 steps (largest values of the grid)"
+PGA,published baseline,reimplemented,1 or 1 + 20,"projected gradient ascent by the departing client with κ^*=2, evaluated without recovery and after 20 retained-only rounds"
+FedOSD*,published baseline,adapted,1 + 20,PGA output followed by 20 retained-only rounds with projection of each aggregate away from M_0; the unlearning loss of FedOSD is not used
+FedMemPrune*,published baseline,adapted,20,"reset of the 40% of parameters with the smallest retained-data gradient saliency, then 20 retained-only rounds with the shared recipe"

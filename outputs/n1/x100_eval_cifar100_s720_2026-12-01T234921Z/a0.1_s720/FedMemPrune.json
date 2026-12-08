@@ -1,0 +1,15 @@
+{
+  "alpha": 0.1,
+  "arm": "FedMemPrune",
+  "code": {
+    "git_commit": "c6f7a85e87efad6b634889e5643cac46c1d40159",
+    "git_dirty": false,
+    "snapshot_scope": "src/**/*.py + configs/*.json",
+    "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+  },
+  "file": "FedMemPrune.pt",
+  "file_sha256": "2decc96c958fe9c53544c3168e735224aa0b2b247fcc2054692fe0867004b997",
+  "manifest_sha256": "68575760e3e0f811540e92f0acbc53f8b65c0f2307c8e98d5024143d05db957f",
+  "seed": 720,
+  "weights_sha256": "8cff12baf9ad4d8e8fcdcccd54df4c7b52b01ce7f16f55bba8bb18416e86948a"
+}

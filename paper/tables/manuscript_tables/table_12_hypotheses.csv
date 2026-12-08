@@ -1,0 +1,10 @@
+Label,Statement,Test and decision rule,Family
+H1,MTC-CFU-KD (3 rounds) is non-inferior to N1 (21 rounds) in |g|,"one-sided Wilcoxon on Δ-δ, δ=0.01; Holm-adjusted p < 0.05 and one-sided 95% bootstrap upper bound of the median of Δ below δ",primary
+H2,MTC-CFU-KD is closer to retraining than retained-only training with 3 rounds,one-sided Wilcoxon of Δ<0; Holm-adjusted p < 0.05,primary
+H4,no excess utility loss relative to N1,"exact one-sided McNemar on any S2 failure not rejected after Holm correction, and excess of hard failures at most 2 of 44",primary
+Per dataset,H1 and H2 within each dataset (8 tests),as H1 and H2,secondary
+H3,non-inferiority to reconstructed CFU (2 tests),"as H1 with CFU as comparator, plus two-sided superiority test",secondary
+Variants,"1-round variant versus N1: H1, H2 and H4 analogues; adaptive-stop variant: H1 and H4 analogues (5 tests)","as H1, H2 and H4",secondary
+Components,"anchor (2 comparisons), selection and size estimate at T=3 (8 tests)",two-sided Wilcoxon on |g|; two-sided exact McNemar on S2 failures,secondary
+H5,no excess over-forgetting relative to N1,decision rule on counts: configurations with g<-0.03 under MTC-CFU-KD at most those of N1 plus 2,secondary (no test)
+Descriptive,"results by α; PGA, FedOSD*, FedMemPrune*; membership inference; efficiency; S2 with tolerances pooled by dataset and α","medians, interquartile ranges, Hodges-Lehmann shifts, rank-biserial correlations, win, loss and tie counts",none

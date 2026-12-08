@@ -42,8 +42,11 @@ confirmatory protocol is `n2/N2_CONFIRM_PROTOCOL.md`.
   (`docs/PROVENANCE.md`). The frozen files are identical to the freeze, which `tools/verify_release.py` checks.
 - **Development history:** this public repository starts a new history. The development history is not published
   because it contains personal and internal material. `docs/PROVENANCE.md` explains the mapping.
-- **Manuscript version:** the release tag `v1.0.0-manuscript` identifies the version that corresponds to the
-  manuscript results.
+- **Releases:**
+  - `v1.0.0-manuscript` contains the confirmatory study.
+  - `v1.1.0` adds the prototype, development and exploratory result data, the data dictionary, the manuscript tables
+    as CSV and `tools/verify_prestudy.py`. Its code, frozen files and confirmatory results are unchanged.
+  - The manuscript cites `v1.1.0`.
 
 ## 4. Repository layout
 
@@ -58,11 +61,17 @@ confirmatory protocol is `n2/N2_CONFIRM_PROTOCOL.md`.
 | `n2/data_lock.json`, `n1/v3_data_lock.json` | SHA-256 of the prepared dataset files; the `dir` fields must be set locally (`docs/DATA.md`) |
 | `outputs/n2c/c_*` | Per-configuration result files of the 44 admitted confirmatory configurations (metrics, selected sizes, signals, hashes of the saved models; no checkpoints) |
 | `outputs/n2c/INCOMPLETE_*`, `progress_log.txt`, `*.sh` | Records of the failed and void attempts and the execution queue |
-| `outputs/n2/timing_*` | The four exclusive-GPU timing runs used in the manuscript |
+| `outputs/n2/timing_*_2026-12-06*` | The four exclusive-GPU timing runs used in the manuscript |
+| `outputs/n2/` (other) | Development-stage raw outputs (pilot, phase 3, CFU calibration, Fashion-MNIST and EMNIST development configurations, 5 December component benchmark) |
+| `outputs/n1/` | Prototype-stage raw outputs (N1 evaluation, X100 study) and exploratory precursor runs |
+| `n1/partitions_*`, `n1/*_partition_lock.json` | Partition manifests and locks of the prototype stage |
+| `data/` | Data dictionary (`data/README.md`), stage manifest, prototype and development summary tables |
+| `paper/tables/manuscript_tables/` | Tables 9 to 19 of the manuscript as CSV |
 | `results/confirmatory/` | Output of the frozen analysis `n2.conf_analysis` (`conf_results.json`, `conf_rows.csv`, `conf_tables.md`) |
 | `paper/tables/` | Extraction of every manuscript number (`make_results_tables_v2.py`, `results_numbers_v2.json`), the supplementary table of all frozen statistical tests, the S2 failure details and the timing details |
 | `paper/figures/` | Figures 2 to 8 (PNG and PDF), their source data (CSV) and the generating script |
 | `tools/verify_release.py` | Verification of hashes, imports and recomputation of all statistics |
+| `tools/verify_prestudy.py` | Recomputation of the prototype and development summaries from the raw outputs |
 | `docs/` | Environment, data, reproduction, baselines, statistics, provenance and release notes |
 
 ## 5. Computing environment
@@ -111,6 +120,18 @@ This command:
 - recomputes every number used in Sections 6 and 7 of the manuscript.
 
 Expected output: seven lines starting with `[PASS]`. This command was executed successfully for the release.
+
+```
+python tools/verify_prestudy.py
+```
+
+This command reruns the prototype and development analyses from the released raw outputs:
+- the X100 statistics, including the estimator comparison cited in Section 5.5;
+- the development phase-3 rows and sensitivity tables;
+- the CFU calibration study.
+
+It compares each result with the released summaries. Expected output: four `[PASS]` lines. The data and the
+experimental stages are described in `data/README.md`.
 
 ## 8. Reproducing the statistics, tables and figures
 
@@ -183,7 +204,7 @@ driver versions is not guaranteed.
 
 ## 14. Citation
 
-See `CITATION.cff`. The bibliographic entry will be updated once the manuscript is published.
+See `CITATION.cff`. Cite release `v1.1.0` together with the article. The bibliographic entry will be updated once the manuscript is published.
 
 ## 15. License
 

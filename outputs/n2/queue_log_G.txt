@@ -1,0 +1,43 @@
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s434_2026-12-05T161135Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s435_2026-12-05T162552Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s439_2026-12-05T164019Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s440_2026-12-05T165321Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s444_2026-12-05T170609Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s445_2026-12-05T171848Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s446_2026-12-05T173133Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s447_2026-12-05T174347Z
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_cifar10_s448_2026-12-05T175523Z
+arm PKD_SRAND ok
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_fmnist_full_s805_2026-12-05T180543Z
+arm PKD_SRAND ok
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_fmnist_full_s806_2026-12-05T182030Z
+arm PKD_SRAND ok
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_emnist_full_s807_2026-12-05T183513Z
+arm PKD_SRAND ok
+arm NOPRES ok
+arm NOPRES_DMP ok
+done <USER_HOME>\Desktop\FU-WATFA-n1\outputs\n2\p3x_emnist_full_s808_2026-12-05T192810Z

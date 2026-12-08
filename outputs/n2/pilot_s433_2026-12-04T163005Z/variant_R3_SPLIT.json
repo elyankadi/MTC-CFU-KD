@@ -1,0 +1,93 @@
+{
+  "rounds_log": [
+    {
+      "acc_D": 0.9643863694593902,
+      "acc_V": 0.8339100346020761,
+      "k_hat": 1018,
+      "k_raw": 1018.4982698961933,
+      "loss_first": 2.427717685699463,
+      "loss_last": 0.3583184778690338,
+      "n_selected": 1018,
+      "plan": "m0",
+      "plan_s": 0.06094140000641346,
+      "selected_sha": "d935c32dbc69372f91c17deb7b4f5ac21fa5f7bd79fa9f15c03699fbc864ff7a",
+      "skipped": false,
+      "steps": 133,
+      "t": 1,
+      "used_forget": true,
+      "used_preserve": true
+    },
+    {
+      "acc_D": 0.9643863694593902,
+      "acc_V": 0.8339100346020761,
+      "k_hat": 1018,
+      "k_raw": 1018.4982698961933,
+      "loss_first": 0.1815422773361206,
+      "loss_last": 0.0928192287683487,
+      "n_selected": 1018,
+      "plan": "m0",
+      "plan_s": 0.06094140000641346,
+      "selected_sha": "d935c32dbc69372f91c17deb7b4f5ac21fa5f7bd79fa9f15c03699fbc864ff7a",
+      "skipped": false,
+      "steps": 133,
+      "t": 2,
+      "used_forget": true,
+      "used_preserve": true
+    },
+    {
+      "acc_D": 0.9643863694593902,
+      "acc_V": 0.8339100346020761,
+      "k_hat": 1018,
+      "k_raw": 1018.4982698961933,
+      "loss_first": 0.8601123094558716,
+      "loss_last": 0.06314080953598022,
+      "n_selected": 1018,
+      "plan": "m0",
+      "plan_s": 0.06094140000641346,
+      "selected_sha": "d935c32dbc69372f91c17deb7b4f5ac21fa5f7bd79fa9f15c03699fbc864ff7a",
+      "skipped": false,
+      "steps": 134,
+      "t": 3,
+      "used_forget": true,
+      "used_preserve": true
+    }
+  ],
+  "seconds": {
+    "leaver": 3.4956726003438234,
+    "peak_gpu_gb": 0.60476928,
+    "plan": 0.18282420001924038,
+    "recovery": 44.08969960012473,
+    "uploads": 6.581912899855524
+  },
+  "state_sha256": {
+    "1": "741569eb3c0207af0f20cf50893d8df80401003cc9cede6195df9b5a470c348b",
+    "2": "a31b64671488a52cbedf81c4f782f7928db52fef244c798556cf596119a1af44",
+    "3": "806f81385997353b93e89fbbbd99195f60ca3a74690f3908ade614a2bbbf8803",
+    "6": "a776b7b35147c7b3111054efd0e0223a95820fda82badda32c4e280437058db5",
+    "11": "e5cb75199a2a1d77b548463d444dfb69e7a3516cbc32a1fce478d9e24bf86b77",
+    "16": "41e43a2d5773703d137eaf918c4bab403a51bdfe242117247c63c0cce335d786",
+    "21": "cecc05d9fe97426dafb383233525fda0d9cae0d55333b7df062ec32851824a79"
+  },
+  "variant": {
+    "beta": 1.0,
+    "name": "R3_SPLIT",
+    "note": "3 rounds, same total steps",
+    "plans": [
+      "m0",
+      "m0",
+      "m0"
+    ],
+    "preserve": "ce",
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "steps": [
+      133,
+      133,
+      134
+    ],
+    "total": 21
+  }
+}

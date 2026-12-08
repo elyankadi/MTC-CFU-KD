@@ -1,0 +1,47 @@
+{
+  "dataset": "cifar100",
+  "gpu": "NVIDIA RTX A4500",
+  "preflight": {
+    "auth": {
+      "authorized_by": "Elyan (session approval of V3, 28 Nov 2026 ~19:30 UTC)",
+      "code_commit_at_freeze": "f93ded1",
+      "dataset": "cifar100",
+      "gpu_cap_hours_V3": 2.6,
+      "note": "Dataset chosen mechanically by the frozen VALIDATION_SPEC sec. 4 rule; no tuning on pilot or independent seeds.",
+      "schema": 1,
+      "seeds": [
+        701,
+        702,
+        703,
+        704,
+        705
+      ],
+      "shared_validation_pool_hours": 9.0,
+      "spec_sha256": "6aee69f38507ed26a3ec8889f0c15cf6a79437c803b0d3c0bd5bf6452a2dc570",
+      "stage": "n1_external_validation_V3",
+      "v3_spec_sha256": "6aee69f38507ed26a3ec8889f0c15cf6a79437c803b0d3c0bd5bf6452a2dc570"
+    },
+    "checks": {
+      "data": "{'data_batch_1': 'af47ed3a3d24246653b770512c610ebc03d74bb0e114b503ba0b67af6510ad8c', 'data_batch_2': 'aed763d133a1816a3088ce22b9e65846317110d8d9c93fda36f103483ae4f276', 'data_batch_3': '7e51666b9f3c1d5315500cf8e3092df30039f07cfdb0e776ac28cc30da541c81', 'data_batch_4': '482c1583fe2e81b55c954bcfa1b002417a2bb46242910e488e964bd7919ee7bd', 'data_batch_5': 'cdb1217653f362c7f27e5b58980a94cb89508959c1a9fc35533879b0a3fd2f9f', 'test_batch': 'e7f59d940dae02607786d66986325b26bfa5387f4a496623b9c9386e98f66a87'}",
+      "free_gb": 903.5,
+      "gpu": {
+        "gpu": "NVIDIA RTX A4500",
+        "memory_used_mib": 792
+      },
+      "reboot": {
+        "checked": true
+      }
+    },
+    "code": {
+      "git_commit": "e5c0c677c2a35c56c65e922dc80ec1b99c92696b",
+      "git_dirty": false,
+      "snapshot_scope": "src/**/*.py + configs/*.json",
+      "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+    },
+    "gpu_spent_before_s": 26254.46101400198,
+    "spec_sha256": "6aee69f38507ed26a3ec8889f0c15cf6a79437c803b0d3c0bd5bf6452a2dc570"
+  },
+  "seed": 705,
+  "started_utc": "2026-11-29T03:01:42Z",
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,531 @@
+{
+  "arms": {
+    "AB_GATEONLY": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": true,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": false,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "AB_NOBOUND": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": false,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": true,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": true,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "AB_NOCW": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": false,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": true,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": true,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "AB_NOGATE": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": false,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": true,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "B_FEDCARE": [
+      "PGA_r0",
+      "fedcare",
+      null
+    ],
+    "B_FEDOSD": [
+      "PGA_r0",
+      "fedosd",
+      null
+    ],
+    "B_MEMPRUNE": [
+      "M0",
+      "memprune",
+      null
+    ],
+    "MCGR_P": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": true,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": true,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "MCGR_W": [
+      "w_ref",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": true,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": true,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ],
+    "PLAIN": [
+      "PGA_r0",
+      "mcgr",
+      {
+        "bounded": true,
+        "class_reweight": true,
+        "direction": "orth",
+        "eta_c": 0.05,
+        "gate": false,
+        "guard": 0.02,
+        "halvings": 2,
+        "k_max": 3,
+        "n_boot": 200,
+        "restore": false,
+        "s": 0.1,
+        "z": 2.0
+      }
+    ]
+  },
+  "cap_s": 5340.0,
+  "gpu": "NVIDIA RTX A4500",
+  "plan": [
+    [
+      0.5,
+      401,
+      "PLAIN"
+    ],
+    [
+      0.5,
+      401,
+      "MCGR_P"
+    ],
+    [
+      0.5,
+      402,
+      "MCGR_P"
+    ],
+    [
+      0.5,
+      403,
+      "MCGR_P"
+    ],
+    [
+      0.5,
+      404,
+      "MCGR_P"
+    ],
+    [
+      0.5,
+      405,
+      "MCGR_P"
+    ],
+    [
+      1.0,
+      426,
+      "MCGR_P"
+    ],
+    [
+      1.0,
+      427,
+      "MCGR_P"
+    ],
+    [
+      1.0,
+      428,
+      "MCGR_P"
+    ],
+    [
+      1.0,
+      429,
+      "MCGR_P"
+    ],
+    [
+      1.0,
+      430,
+      "MCGR_P"
+    ],
+    [
+      0.5,
+      401,
+      "MCGR_W"
+    ],
+    [
+      0.5,
+      402,
+      "MCGR_W"
+    ],
+    [
+      0.5,
+      403,
+      "MCGR_W"
+    ],
+    [
+      0.5,
+      404,
+      "MCGR_W"
+    ],
+    [
+      0.5,
+      405,
+      "MCGR_W"
+    ],
+    [
+      1.0,
+      426,
+      "MCGR_W"
+    ],
+    [
+      1.0,
+      427,
+      "MCGR_W"
+    ],
+    [
+      1.0,
+      428,
+      "MCGR_W"
+    ],
+    [
+      1.0,
+      429,
+      "MCGR_W"
+    ],
+    [
+      1.0,
+      430,
+      "MCGR_W"
+    ],
+    [
+      0.5,
+      401,
+      "B_FEDOSD"
+    ],
+    [
+      0.5,
+      402,
+      "B_FEDOSD"
+    ],
+    [
+      0.5,
+      403,
+      "B_FEDOSD"
+    ],
+    [
+      0.5,
+      404,
+      "B_FEDOSD"
+    ],
+    [
+      0.5,
+      405,
+      "B_FEDOSD"
+    ],
+    [
+      1.0,
+      426,
+      "B_FEDOSD"
+    ],
+    [
+      1.0,
+      427,
+      "B_FEDOSD"
+    ],
+    [
+      1.0,
+      428,
+      "B_FEDOSD"
+    ],
+    [
+      1.0,
+      429,
+      "B_FEDOSD"
+    ],
+    [
+      1.0,
+      430,
+      "B_FEDOSD"
+    ],
+    [
+      0.5,
+      401,
+      "B_FEDCARE"
+    ],
+    [
+      0.5,
+      402,
+      "B_FEDCARE"
+    ],
+    [
+      0.5,
+      403,
+      "B_FEDCARE"
+    ],
+    [
+      0.5,
+      404,
+      "B_FEDCARE"
+    ],
+    [
+      0.5,
+      405,
+      "B_FEDCARE"
+    ],
+    [
+      1.0,
+      426,
+      "B_FEDCARE"
+    ],
+    [
+      1.0,
+      427,
+      "B_FEDCARE"
+    ],
+    [
+      1.0,
+      428,
+      "B_FEDCARE"
+    ],
+    [
+      1.0,
+      429,
+      "B_FEDCARE"
+    ],
+    [
+      1.0,
+      430,
+      "B_FEDCARE"
+    ],
+    [
+      0.5,
+      401,
+      "B_MEMPRUNE"
+    ],
+    [
+      0.5,
+      402,
+      "B_MEMPRUNE"
+    ],
+    [
+      0.5,
+      403,
+      "B_MEMPRUNE"
+    ],
+    [
+      0.5,
+      404,
+      "B_MEMPRUNE"
+    ],
+    [
+      0.5,
+      405,
+      "B_MEMPRUNE"
+    ],
+    [
+      1.0,
+      426,
+      "B_MEMPRUNE"
+    ],
+    [
+      1.0,
+      427,
+      "B_MEMPRUNE"
+    ],
+    [
+      1.0,
+      428,
+      "B_MEMPRUNE"
+    ],
+    [
+      1.0,
+      429,
+      "B_MEMPRUNE"
+    ],
+    [
+      1.0,
+      430,
+      "B_MEMPRUNE"
+    ],
+    [
+      0.5,
+      401,
+      "AB_NOGATE"
+    ],
+    [
+      0.5,
+      402,
+      "AB_NOGATE"
+    ],
+    [
+      0.5,
+      403,
+      "AB_NOGATE"
+    ],
+    [
+      0.5,
+      404,
+      "AB_NOGATE"
+    ],
+    [
+      0.5,
+      405,
+      "AB_NOGATE"
+    ],
+    [
+      0.5,
+      401,
+      "AB_GATEONLY"
+    ],
+    [
+      0.5,
+      402,
+      "AB_GATEONLY"
+    ],
+    [
+      0.5,
+      403,
+      "AB_GATEONLY"
+    ],
+    [
+      0.5,
+      404,
+      "AB_GATEONLY"
+    ],
+    [
+      0.5,
+      405,
+      "AB_GATEONLY"
+    ],
+    [
+      0.5,
+      401,
+      "AB_NOCW"
+    ],
+    [
+      0.5,
+      402,
+      "AB_NOCW"
+    ],
+    [
+      0.5,
+      403,
+      "AB_NOCW"
+    ],
+    [
+      0.5,
+      404,
+      "AB_NOCW"
+    ],
+    [
+      0.5,
+      405,
+      "AB_NOCW"
+    ],
+    [
+      0.5,
+      401,
+      "AB_NOBOUND"
+    ],
+    [
+      0.5,
+      402,
+      "AB_NOBOUND"
+    ],
+    [
+      0.5,
+      403,
+      "AB_NOBOUND"
+    ],
+    [
+      0.5,
+      404,
+      "AB_NOBOUND"
+    ],
+    [
+      0.5,
+      405,
+      "AB_NOBOUND"
+    ]
+  ],
+  "preflight": {
+    "auth": {
+      "authorized_by": "Elyan Al Kadi (project lead), explicit approval in session",
+      "authorized_on": "2026-11-24",
+      "gpu_cap_hours": 1.5,
+      "note": "Preliminary go/no-go evaluation of MCGR only. No confirmation stage; seeds 441-460 and 201-210 not authorized.",
+      "schema": 1,
+      "seeds": [
+        401,
+        402,
+        403,
+        404,
+        405,
+        426,
+        427,
+        428,
+        429,
+        430
+      ],
+      "spec_sha256": "ce98e18a974138de2e9060b3123d20b9cac5f10001b85948346736402a4cfd58",
+      "stage": "N1-MCGR-prelim"
+    },
+    "head": "1ce38c1433b473fe814b0b02dcd320e95381a8a1",
+    "spec_sha256": "ce98e18a974138de2e9060b3123d20b9cac5f10001b85948346736402a4cfd58"
+  },
+  "started_utc": "2026-11-24T19:45:07Z",
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,58 @@
+{
+  "base_cfu_config": {
+    "cfu_config_sha256": "77df0d8d7315b2c51f58f05ebd5fa6f69ab1753fea5703586a9fad220da24326",
+    "cfu_recipe_sha256": "9d96ee0a86615956ef15c59730df975226f863f4751229f47f25b01dd2ddc82a",
+    "file_sha256": "a3b8fd327c31d4081a3153d19d93329ee7da181677f42072758577631943646f",
+    "path": "configs/cfu_dev.json"
+  },
+  "cap_s": 2640.0,
+  "cfu_config": {
+    "calibration.gamma": 0.2,
+    "calibration.lr": 0.001,
+    "calibration.steps": 50,
+    "cfu_config_sha256": "b164237619358cdcab766109e6608dd3d594929ecab88aacbf662161bdd9dc28",
+    "cfu_recipe_sha256": "2d88850f9f3999d64b1926e7b23cd2dc48a01cb4635f3d2f44023d325378bf59",
+    "config_name": "rc1_c01",
+    "generator.steps": 200
+  },
+  "gpu": "NVIDIA RTX A4500",
+  "preflight": {
+    "auth": {
+      "authorized_by": "Elyan (session approval, 27 Nov 2026)",
+      "code_commit": "19b73d8",
+      "gpu_cap_hours": 0.75,
+      "note": "Development feasibility pilot only; kappa_EM/T_ft selected on these seeds; no independent validation. CFU sees marker images (part of D_u, per VeriFi and independence test I5) but no marker metadata or evidence.",
+      "schema": 1,
+      "seeds": [
+        401,
+        402,
+        421,
+        426
+      ],
+      "spec_sha256": "cac8dd2816ed12b79e0ca2f43822cd685066398e0dfbdb367556226ab628d972",
+      "stage": "n1_vem_pilot"
+    },
+    "checks": {
+      "data": "{'data_batch_1': 'c99cafc152244af753f735de768cd75f', 'data_batch_2': 'd4bba439e000b95fd0a9bffe97cbabec', 'data_batch_3': '54ebc095f3ab1f0389bbae665268c751', 'data_batch_4': '634d18415352ddfa80567beed471001a', 'data_batch_5': '482c414d41f54cd18b22e5b47cb7c3cb', 'test_batch': '40351d587109b95175f43aff81a1287e', 'batches.meta': '5ff9c542aee3614f3951f8cda6e48888'}",
+      "free_gb": 888.1,
+      "gpu": {
+        "gpu": "NVIDIA RTX A4500",
+        "memory_used_mib": 930
+      },
+      "reboot": {
+        "checked": true
+      }
+    },
+    "code": {
+      "git_commit": "142ce1576c7c609ba2b5b5287ca978143942f05c",
+      "git_dirty": false,
+      "snapshot_scope": "src/**/*.py + configs/*.json",
+      "snapshot_sha256": "423751b640f1f9d39d8d2e5e434a34a72f58d754c1197d5d4f9f129e40c9bccd"
+    },
+    "prior_runs": [],
+    "spec_sha256": "cac8dd2816ed12b79e0ca2f43822cd685066398e0dfbdb367556226ab628d972",
+    "unit_tests": "pass"
+  },
+  "started_utc": "2026-11-27T16:58:30Z",
+  "torch": "2.10.0+cu128"
+}

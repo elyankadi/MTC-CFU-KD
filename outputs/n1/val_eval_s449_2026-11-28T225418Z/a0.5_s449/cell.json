@@ -1,0 +1,18 @@
+{
+  "alpha": 0.5,
+  "cell_type": "estimator",
+  "leaver": "0",
+  "manifest": {
+    "alpha": 0.5,
+    "manifest_sha256": "54578b551bf7287023123eb96cd54aeb4edcfc49777847d47c15d842bc9cb856",
+    "path": "n1/partitions_val/cifar10_alpha0.5_seed449.json"
+  },
+  "n_u": 5340,
+  "p_u": 0.11866666666666667,
+  "seed": 449,
+  "timing": {
+    "A100_s": 318.20366490003653,
+    "B100_s": 315.77419649995863,
+    "M0_s": 364.5645191000076
+  }
+}
