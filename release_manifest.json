@@ -1253,5 +1253,16 @@
    "released_sha256": "dc402f55ed84e9c78ff34d3a225eb6a36064421661e7ab7a2552c2a55e490afa"
   }
  },
- "source_commit": "8cc10ce19a580ca1624c940eee4de0187ca53b54"
+ "source_commit": "8cc10ce19a580ca1624c940eee4de0187ca53b54",
+ "modified": {
+  "rc1/integrity.py": {
+   "original_sha256": "d0142fa5afedd432a0be106d21ff3928df3c3a55b2b3cc069d4e1a9fe4d97023",
+   "released_sha256": "6395c55707caec16dca3145b67b1446838a5196500d14402b9d31e3eee497c77",
+   "reason": "portable VALIDATED_REPO (repository root, overridable with MTC_VALIDATED_REPO)"
+  }
+ },
+ "license": {
+  "code": "MIT (LICENSE)",
+  "results_and_documentation": "CC BY 4.0 (LICENSE-DATA)"
+ }
 }

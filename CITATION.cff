@@ -3,6 +3,9 @@ message: "If you use this code or these results, please cite the article below o
 title: "MTC-CFU-KD: reproducibility release"
 type: software
 version: "1.0.0-manuscript"
+license: MIT
+repository-code: "https://github.com/elyankadi/MTC-CFU-KD"
+url: "https://github.com/elyankadi/MTC-CFU-KD"
 authors:
   - family-names: "Al Kadi"
     given-names: "Elyan"

@@ -33,16 +33,15 @@ These are the commands used to produce the prepared files; they were not re-exec
 
 ## Absolute paths in the code
 
-Three code files contain absolute paths of the original workstation:
+- **`rc1/integrity.py` (portable):** `VALIDATED_REPO`, the directory that holds `data/cifar-10-batches-py`, is the
+  repository root by default. Set the environment variable `MTC_VALIDATED_REPO` to use another directory. In the
+  development copy, this was an absolute path of the original workstation that resolved to the same directory.
+- **Frozen files (unchanged):** two frozen files still contain absolute paths of the original workstation, and they
+  are released unchanged so that the recorded hashes stay valid:
+  - `n1/stage2.py`: development log and sealed-run directories;
+  - `n1/mtc_eval.py`: a development trajectory directory.
 
-- `rc1/integrity.py`: `VALIDATED_REPO`, the location of CIFAR-10;
-- `n1/stage2.py`: development log and sealed-run directories;
-- `n1/mtc_eval.py`: a development trajectory directory.
-
-Two of these files belong to the frozen file set, so they are released unchanged in order to keep the recorded
-hashes valid. Only `VALIDATED_REPO` matters for rerunning confirmatory configurations. Set it locally, or recreate
-that directory layout. The other paths are used only by development entry points that are not part of the
-confirmatory study.
+  These paths are used only by development entry points that are not part of the confirmatory study.
 
 ## Partitions
 

@@ -1,0 +1,24 @@
+Results, tables, figures and documentation of MTC-CFU-KD
+
+Copyright (c) 2026 Elyan Al Kadi, Aya Darwich and Mohamed Watfa
+
+The following material in this repository is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0):
+
+  - outputs/      per-configuration results, logs and timing records
+  - results/      output of the frozen statistical analysis
+  - paper/        manuscript tables, figures and their data files
+                  (the Python scripts in paper/ are code and fall under LICENSE)
+  - docs/, README.md and the Markdown specification and protocol files in n2/
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, provided that you give
+appropriate credit (cite the article listed in CITATION.cff), provide a link to
+the license and indicate whether changes were made.
+
+All source code, configuration files and scripts are licensed under the MIT
+License in the file LICENSE. Third-party attributions are listed in
+THIRD_PARTY_NOTICES.md. The datasets are not redistributed and remain under
+their own terms.

@@ -29,7 +29,9 @@ from pathlib import Path
 
 from rc1 import BASE_COMMIT
 
-VALIDATED_REPO = Path(r"C:\Users\HPZ4-05-Adm01\Desktop\FU-WATFA")
+# Release change (v1.0.0-manuscript): the original workstation path was replaced by the repository root,
+# overridable with MTC_VALIDATED_REPO. On the original workstation both resolve to the same directory.
+VALIDATED_REPO = Path(os.environ.get("MTC_VALIDATED_REPO", Path(__file__).resolve().parents[1]))
 DATA_DIR = VALIDATED_REPO / "data" / "cifar-10-batches-py"
 PARTITION_LOCK = Path("rc1/partition_lock.json")
 RC1_PARTITIONS = Path("rc1/partitions")

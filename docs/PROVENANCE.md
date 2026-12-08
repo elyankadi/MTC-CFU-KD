@@ -13,8 +13,8 @@
 
 ## What was copied, and how
 
-- **Code:** every code file is byte-identical to the development repository at the source commit, and the 24 frozen
-  files are identical to the freeze. `tools/verify_release.py` checks the frozen files, and `release_manifest.json`
+- **Code:** every code file is byte-identical to the development repository at the source commit, except
+  `rc1/integrity.py`, and the 24 frozen files are identical to the freeze. `tools/verify_release.py` checks the frozen files, and `release_manifest.json`
   lists the SHA-256 of every copied file.
 - **Code that changed after the freeze:** only the reporting scripts (`n2/conf_analysis.py`, `n2/conf_figures.py`,
   `n2/verify_*.py`) were edited after the freeze. These edits changed no rule, margin, safeguard or test.
@@ -25,8 +25,12 @@
   - these are 63 files: `run.json` records, timing records, queue scripts, the progress log, data locks and the
     manuscript number file;
   - `release_manifest.json` (field `redacted`) records the original and released SHA-256 of each.
-- **Not redacted:** the three code files with absolute paths (`docs/DATA.md`) are released unchanged, because two of
-  them belong to the frozen file set.
+- **Portability change:** in `rc1/integrity.py`, which is not frozen, the absolute workstation path of
+  `VALIDATED_REPO` is replaced by the repository root (overridable with `MTC_VALIDATED_REPO`). `release_manifest.json`
+  (field `modified`) records the original and released SHA-256. The module only checks the environment before a run
+  and does not affect any computation.
+- **Not redacted:** the two frozen code files with absolute paths (`docs/DATA.md`) are released unchanged, so that the
+  frozen hashes stay valid.
 
 ## Execution history of the confirmatory study
 

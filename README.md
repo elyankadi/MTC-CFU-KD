@@ -37,8 +37,9 @@ confirmatory protocol is `n2/N2_CONFIRM_PROTOCOL.md`.
   2026-12-05 22:00:36 UTC).
 - **Recorded hashes:** their SHA-256 hashes are in `n2/FREEZE.json`.
 - **This release:** the code is copied byte for byte from the development repository at commit
-  `8cc10ce` (see `release_manifest.json`). The frozen files are identical to the freeze, which
-  `tools/verify_release.py` checks.
+  `8cc10ce` (see `release_manifest.json`), with one exception: `rc1/integrity.py`, which is not frozen, reads the
+  data location from the repository root instead of an absolute path of the original workstation
+  (`docs/PROVENANCE.md`). The frozen files are identical to the freeze, which `tools/verify_release.py` checks.
 - **Development history:** this public repository starts a new history. The development history is not published
   because it contains personal and internal material. `docs/PROVENANCE.md` explains the mapping.
 - **Manuscript version:** the release tag `v1.0.0-manuscript` identifies the version that corresponds to the
@@ -48,7 +49,7 @@ confirmatory protocol is `n2/N2_CONFIRM_PROTOCOL.md`.
 
 | Path | Content |
 |---|---|
-| `src/`, `rc1/`, `n1/`, `n2/` | Python code (federated training, retraining, N1 prototype, MTC-CFU-KD, baselines, evaluation, analysis); byte-identical to the development repository |
+| `src/`, `rc1/`, `n1/`, `n2/` | Python code (federated training, retraining, N1 prototype, MTC-CFU-KD, baselines, evaluation, analysis); byte-identical to the development repository except `rc1/integrity.py` (portable data path) |
 | `configs/` | Federated training, retraining and CFU configuration files |
 | `n2/FREEZE.json` | SHA-256 of the 24 frozen files |
 | `n2/N2_SPEC.md`, `n2/N2_CONFIRM_PROTOCOL.md` | Frozen algorithm specification and confirmatory protocol (internal, not publicly preregistered) |
@@ -186,5 +187,8 @@ See `CITATION.cff`. The bibliographic entry will be updated once the manuscript 
 
 ## 15. License
 
-No license has been chosen yet: it requires confirmation by the authors and their institution. Until a `LICENSE`
-file is added, all rights are reserved by the authors. Third-party attributions are in `THIRD_PARTY_NOTICES.md`.
+- **Code:** all source code, configuration files and scripts are released under the MIT License (`LICENSE`).
+- **Results and documentation:** the results, tables, figures and documentation are released under the Creative
+  Commons Attribution 4.0 International License (`LICENSE-DATA`).
+- **Third parties:** attributions are in `THIRD_PARTY_NOTICES.md`. The datasets are not redistributed and keep their
+  own terms.
